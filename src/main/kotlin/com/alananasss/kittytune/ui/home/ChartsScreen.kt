@@ -31,6 +31,7 @@ import com.alananasss.kittytune.core.pluralStr
 import com.alananasss.kittytune.core.str
 import com.alananasss.kittytune.data.SessionManager
 import com.alananasss.kittytune.domain.Track
+import com.alananasss.kittytune.ui.common.PageHeader
 import com.alananasss.kittytune.ui.common.ScrollableLazyColumn as LazyColumn
 import com.alananasss.kittytune.ui.common.TrackArtistClick
 import com.alananasss.kittytune.ui.common.rememberFilteredTracks
@@ -135,34 +136,11 @@ internal fun ChartsContent(
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Row(
-                    modifier = contentWidth.heightIn(min = 56.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    // Same badge language as the home shelves, so the charts page opens like every other section.
-                    Box(
-                        modifier = Modifier
-                            .size(42.dp)
-                            .clip(RoundedCornerShape(14.dp))
-                            .background(MaterialTheme.colorScheme.primaryContainer),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Rounded.TrendingUp,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                            modifier = Modifier.size(22.dp),
-                        )
-                    }
-                    Spacer(Modifier.width(12.dp))
-                    Text(
-                        text = str("home_charts"),
-                        style = MaterialTheme.typography.headlineMedium,
-                        fontWeight = FontWeight.ExtraBold,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                }
+                PageHeader(
+                    title = str("home_charts"),
+                    icon = Icons.AutoMirrored.Rounded.TrendingUp,
+                    modifier = contentWidth,
+                )
                 SongChart(
                     kind = kind,
                     genre = genre,

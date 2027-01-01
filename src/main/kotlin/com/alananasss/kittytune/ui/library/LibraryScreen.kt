@@ -35,6 +35,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.input.pointer.PointerButton
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.alananasss.kittytune.core.BackHandler
+import com.alananasss.kittytune.ui.common.PageHeader
 import com.alananasss.kittytune.ui.common.escapeDismisses
 import com.alananasss.kittytune.ui.common.TrackArtistClick
 import androidx.compose.ui.platform.LocalFocusManager
@@ -281,6 +282,12 @@ fun LibraryScreen(
                         .statusBarsPadding()
                         .padding(top = 16.dp, bottom = 8.dp)
                 ) {
+                    PageHeader(
+                        title = str("nav_library"),
+                        icon = Icons.Rounded.LibraryMusic,
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
+                    )
+
                     // offline banner
                     if (libraryViewModel.isOfflineMode) {
                         Row(

@@ -9,6 +9,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.onClick
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.text.BasicTextField
+import com.alananasss.kittytune.ui.common.PageHeader
 import com.alananasss.kittytune.ui.common.ScrollableLazyColumn as LazyColumn
 import com.alananasss.kittytune.ui.common.TrackArtistClick
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -170,53 +171,45 @@ fun HistoryScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
-        // Desktop Top Bar
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 24.dp, end = 24.dp, top = 20.dp, bottom = 12.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            if (onBackClick != null) {
-                IconButton(shapes = IconButtonDefaults.shapes(), onClick = onBackClick, modifier = Modifier.padding(end = 8.dp)) {
+        PageHeader(
+            title = str("history_title"),
+            icon = Icons.Rounded.History,
+            modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = 20.dp, bottom = 12.dp),
+            leading = if (onBackClick != null) {
+                {
+                    IconButton(shapes = IconButtonDefaults.shapes(), onClick = onBackClick, modifier = Modifier.padding(end = 8.dp)) {
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = str("btn_back")
+                        )
+                    }
+                }
+            } else null,
+            actions = {
+                val hasItems = if (currentTab == HistoryTab.TRACKS) {
+                    historyViewModel.tracksHistory.isNotEmpty()
+                } else {
+                    historyViewModel.contextsHistory.isNotEmpty()
+                }
+
+                if (hasItems) {
+                    IconButton(shapes = IconButtonDefaults.shapes(), onClick = { showClearDialog = true }) {
+                        Icon(
+                            imageVector = Icons.Rounded.DeleteOutline,
+                            contentDescription = str("btn_clear"),
+                            tint = MaterialTheme.colorScheme.error
+                        )
+                    }
+                }
+
+                IconButton(shapes = IconButtonDefaults.shapes(), onClick = { historyViewModel.loadData(forceRefresh = true) }) {
                     Icon(
-                        imageVector = Icons.AutoMirrored.Rounded.ArrowBack,
-                        contentDescription = str("btn_back")
+                        imageVector = Icons.Rounded.Refresh,
+                        contentDescription = str("btn_retry")
                     )
                 }
-            }
-
-            Text(
-                text = str("history_title"),
-                style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.Bold),
-                color = MaterialTheme.colorScheme.onBackground
-            )
-
-            Spacer(Modifier.weight(1f))
-
-            val hasItems = if (currentTab == HistoryTab.TRACKS) {
-                historyViewModel.tracksHistory.isNotEmpty()
-            } else {
-                historyViewModel.contextsHistory.isNotEmpty()
-            }
-
-            if (hasItems) {
-                IconButton(shapes = IconButtonDefaults.shapes(), onClick = { showClearDialog = true }) {
-                    Icon(
-                        imageVector = Icons.Rounded.DeleteOutline,
-                        contentDescription = str("btn_clear"),
-                        tint = MaterialTheme.colorScheme.error
-                    )
-                }
-            }
-
-            IconButton(shapes = IconButtonDefaults.shapes(), onClick = { historyViewModel.loadData(forceRefresh = true) }) {
-                Icon(
-                    imageVector = Icons.Rounded.Refresh,
-                    contentDescription = str("btn_retry")
-                )
-            }
-        }
+            },
+        )
 
         // Desktop Search & Tab controls toolbar (FlowRow wraps gracefully on smaller window sizes)
         FlowRow(

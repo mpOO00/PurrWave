@@ -11,6 +11,7 @@ import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.*
+import com.alananasss.kittytune.ui.common.PageHeader
 import com.alananasss.kittytune.ui.common.ScrollableLazyColumn as LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -73,9 +74,9 @@ fun TagScreen(
             Column {
                 TopAppBar(
                     title = {
-                        Text(
-                            "#${tagName.uppercase()}",
-                            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold)
+                        PageHeader(
+                            title = "#${tagName.uppercase()}",
+                            icon = Icons.Rounded.Tag,
                         )
                     },
                     colors = TopAppBarDefaults.topAppBarColors(

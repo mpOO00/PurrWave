@@ -9,6 +9,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.onClick
 import androidx.compose.foundation.layout.*
+import com.alananasss.kittytune.ui.common.PageHeader
 import com.alananasss.kittytune.ui.common.ScrollableLazyColumn as LazyColumn
 import com.alananasss.kittytune.ui.common.TrackArtistClick
 import com.alananasss.kittytune.ui.common.horizontalMouseSwipe
@@ -37,7 +38,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil3.compose.AsyncImage
 import com.alananasss.kittytune.core.AppInstance
@@ -76,10 +76,9 @@ fun NewReleasesScreen(
         topBar = {
             LargeTopAppBar(
                 title = {
-                    Text(
-                        str("explorer_new_releases"),
-                        fontWeight = FontWeight.ExtraBold,
-                        letterSpacing = (-0.5).sp
+                    PageHeader(
+                        title = str("explorer_new_releases"),
+                        icon = Icons.Rounded.NewReleases,
                     )
                 },
                 scrollBehavior = scrollBehavior,
