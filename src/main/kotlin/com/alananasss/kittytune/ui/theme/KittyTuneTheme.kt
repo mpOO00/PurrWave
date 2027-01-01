@@ -29,6 +29,7 @@ fun KittyTuneTheme(content: @Composable () -> Unit) {
         com.alananasss.kittytune.core.Strings.appLanguage = themePrefs.appLanguage
     }
 
+    val uiDensity by prefs.uiDensityFlow().collectAsState(initial = prefs.getUiDensity())
     val keyColor = ThemeState.previewKeyColor ?: themePrefs.keyColor
     val font = themePrefs.font
     val appFont = themePrefs.appFont
@@ -76,7 +77,8 @@ fun KittyTuneTheme(content: @Composable () -> Unit) {
         )
 
         androidx.compose.runtime.CompositionLocalProvider(
-            androidx.compose.foundation.LocalScrollbarStyle provides scrollbarStyle
+            androidx.compose.foundation.LocalScrollbarStyle provides scrollbarStyle,
+            LocalUiDensity provides uiDensity,
         ) {
             // Every window is themed once, at its root, which is exactly the scope an ambient clock needs.
             com.alananasss.kittytune.ui.common.ProvideAmbientClock(content)

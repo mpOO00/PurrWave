@@ -36,7 +36,12 @@ internal fun buildSettingsSearchIndex(
             highlightKey = fontSearchKey(font),
             icon = Icons.Rounded.TextFields,
             groupKey = "pref_font",
-            aliases = if (font is AppFont.UserFile) listOf(font.fileName) else emptyList(),
+            aliases = when (font) {
+                is AppFont.UserFile -> listOf(font.fileName)
+                // The bundled font used to be called KittyTune Flex; the old name still finds it.
+                AppFont.Flex -> listOf("KittyTune Flex")
+                else -> emptyList()
+            },
             displayTitle = if (font == AppFont.Default) null else AppFonts.nameOf(font),
         )
     }
@@ -74,6 +79,7 @@ internal fun buildSettingsSearchCatalog(os: String): List<SettingsSearchEntry> =
 
     controls(DISPLAY.place) {
         control("pref_zoom_level", "pref_zoom_level_sub", aliases = listOf("scale", "font size", "text size", "interface scaling"))
+        control("pref_density_title", "pref_density_sub", aliases = listOf("density", "compact", "comfortable", "spacious", "плотность", "компактный", "просторный"))
         control(
             "pref_font",
             icon = Icons.Rounded.TextFields, aliases = listOf("app font", "typeface", "typography", "police application", "typographie", "шрифт"),
@@ -404,7 +410,11 @@ internal fun buildSettingsSearchCatalog(os: String): List<SettingsSearchEntry> =
     }
     controls(MINI_PLAYER.place) {
         control("mini_player_content_mode")
-        control("mini_player_style_elongated", "mini_player_style_elongated_desc")
+        control(
+            "mini_player_style",
+            "mini_player_style_desc",
+            aliasKeys = listOf("mini_player_style_elongated_desc", "mini_player_style_standard", "mini_player_style_lyrics_card"),
+        )
         control("mini_player_transparent_bg", "mini_player_transparent_bg_desc")
         control("mini_player_hover_illumination", "mini_player_hover_illumination_desc")
         control(

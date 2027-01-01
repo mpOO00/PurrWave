@@ -50,13 +50,14 @@ fun getSettingsShape(groupSize: Int, index: Int): Shape {
 
 @Composable
 fun SettingsGroupTitle(title: String, modifier: Modifier = Modifier) {
+    val spacing = com.alananasss.kittytune.ui.theme.LocalUiDensity.current.spacingScale
     Text(
         text = title,
         style = MaterialTheme.typography.titleMedium,
         color = MaterialTheme.colorScheme.primary,
         fontWeight = FontWeight.Bold,
         modifier = modifier
-            .padding(start = 8.dp, bottom = 12.dp, top = 24.dp)
+            .padding(start = 8.dp, bottom = (12f * spacing).dp, top = (24f * spacing).dp)
             .animateContentSize(alignment = Alignment.TopStart)
     )
 }
@@ -68,10 +69,11 @@ fun SettingsGroup(
     horizontalPadding: androidx.compose.ui.unit.Dp = 16.dp,
     titleHighlightKey: String? = null,
 ) {
+    val spacing = com.alananasss.kittytune.ui.theme.LocalUiDensity.current.spacingScale
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(horizontal = horizontalPadding, vertical = 8.dp)
+            .padding(horizontal = horizontalPadding, vertical = (8f * spacing).dp)
     ) {
         if (title != null) {
             SettingsGroupTitle(title, Modifier.settingHighlight(titleHighlightKey))
@@ -79,7 +81,7 @@ fun SettingsGroup(
 
         Column(
             modifier = Modifier.clip(RoundedCornerShape(24.dp)),
-            verticalArrangement = Arrangement.spacedBy(2.dp)
+            verticalArrangement = Arrangement.spacedBy((2f * spacing).dp)
         ) {
             items.forEachIndexed { index, itemContent ->
                 itemContent(getSettingsShape(items.size, index))
@@ -122,6 +124,7 @@ fun SettingsItem(
     enabled: Boolean = true,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
+    val uiDensity = com.alananasss.kittytune.ui.theme.LocalUiDensity.current
 
     val baseColor = MaterialTheme.colorScheme.surfaceContainerHigh
 
@@ -155,13 +158,13 @@ fun SettingsItem(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .heightIn(min = 76.dp)
-                .padding(horizontal = 16.dp, vertical = 12.dp),
+                .heightIn(min = (76f * uiDensity.rowHeightScale).dp)
+                .padding(horizontal = 16.dp, vertical = (12f * uiDensity.spacingScale).dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             if (rowMark != null) {
                 Surface(
-                    modifier = Modifier.size(42.dp),
+                    modifier = Modifier.size((42f * uiDensity.iconScale).dp),
                     shape = CircleShape,
                     color = MaterialTheme.colorScheme.secondaryContainer
                 ) {
@@ -169,12 +172,12 @@ fun SettingsItem(
                         Icon(
                             painter = rowMark,
                             contentDescription = null,
-                            modifier = Modifier.size(24.dp),
+                            modifier = Modifier.size((24f * uiDensity.iconScale).dp),
                             tint = MaterialTheme.colorScheme.onSecondaryContainer
                         )
                     }
                 }
-                Spacer(modifier = Modifier.width(16.dp))
+                Spacer(modifier = Modifier.width((16f * uiDensity.spacingScale).dp))
             }
 
             Column(
@@ -376,21 +379,22 @@ fun SplitSettingsItem(
             .alpha(if (enabled) 1f else 0.42f)
             .settingHighlight(highlightKey, shape)
     ) {
+        val uiDensity = com.alananasss.kittytune.ui.theme.LocalUiDensity.current
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .heightIn(min = 76.dp),
+                .heightIn(min = (76f * uiDensity.rowHeightScale).dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Row(
                 modifier = Modifier
                     .weight(1f)
-                    .padding(horizontal = 16.dp, vertical = 12.dp),
+                    .padding(horizontal = 16.dp, vertical = (12f * uiDensity.spacingScale).dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 if (icon != null) {
                     Surface(
-                        modifier = Modifier.size(42.dp),
+                        modifier = Modifier.size((42f * uiDensity.iconScale).dp),
                         shape = CircleShape,
                         color = MaterialTheme.colorScheme.secondaryContainer
                     ) {
@@ -398,12 +402,12 @@ fun SplitSettingsItem(
                             Icon(
                                 imageVector = icon,
                                 contentDescription = null,
-                                modifier = Modifier.size(24.dp),
+                                modifier = Modifier.size((24f * uiDensity.iconScale).dp),
                                 tint = MaterialTheme.colorScheme.onSecondaryContainer
                             )
                         }
                     }
-                    Spacer(modifier = Modifier.width(16.dp))
+                    Spacer(modifier = Modifier.width((16f * uiDensity.spacingScale).dp))
                 }
 
                 Column(modifier = Modifier.weight(1f)) {

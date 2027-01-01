@@ -197,6 +197,7 @@ fun MiniLyricsPlayerWindow(
     val prefsSnapshot by Prefs.flow.collectAsState()
     val blankWhenIdle = remember(prefsSnapshot) { prefs.getMiniPlayerBlankWhenIdle() }
     val isElongated = miniPlayerStyle == MiniPlayerStyle.ELONGATED
+val isLyricsCard = miniPlayerStyle == MiniPlayerStyle.LYRICS_CARD
 
     val minW = if (isElongated) PlayerPreferences.MINI_PLAYER_ELONGATED_MIN_WIDTH else PlayerPreferences.MINI_PLAYER_MIN_WIDTH
     val maxW = if (isElongated) PlayerPreferences.MINI_PLAYER_ELONGATED_MAX_WIDTH else PlayerPreferences.MINI_PLAYER_MAX_WIDTH
@@ -546,11 +547,13 @@ fun MiniLyricsPlayerWindow(
                                     MiniLyricsContent(
                                         viewModel = viewModel,
                                         windowHeight = windowState.size.height,
-                                        contentMode = contentMode,
-                                        showCover = showCover,
+                                        // The lyrics card is text only: lyrics take the whole card, the cover
+                                        // steps aside and the controls only show up under the pointer.
+                                        contentMode = if (isLyricsCard) MiniPlayerContentMode.LYRICS else contentMode,
+                                        showCover = showCover && !isLyricsCard,
                                         showPlayback = showPlayback,
                                         showAdditional = showAdditional,
-                                        controlsOnHover = controlsOnHover,
+                                        controlsOnHover = controlsOnHover || isLyricsCard,
                                         showProgress = showProgress && !progressFill,
                                         smoothPosition = smoothPosition,
                                         transparentBg = transparentBg,

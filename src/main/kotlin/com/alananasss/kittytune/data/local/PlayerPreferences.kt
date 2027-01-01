@@ -27,7 +27,17 @@ import com.alananasss.kittytune.data.lyrics.clients.PaxsenixClient
 
 enum class AppThemeMode { SYSTEM, LIGHT, DARK }
 enum class StartDestination { HOME, LIBRARY }
-enum class MiniPlayerStyle { STANDARD, ELONGATED }
+enum class MiniPlayerStyle { STANDARD, ELONGATED, LYRICS_CARD }
+
+/**
+ * How tight the interface is laid out: spacing, row heights and icon tiles grow from compact to spacious.
+ * This is not zoom: text keeps its size, only the air around it changes.
+ */
+enum class UiDensity(val spacingScale: Float, val rowHeightScale: Float, val iconScale: Float) {
+    COMPACT(0.78f, 0.84f, 0.9f),
+    COMFORTABLE(1f, 1f, 1f),
+    SPACIOUS(1.24f, 1.18f, 1.08f),
+}
 
 /** What the mini player shows in its text area. */
 enum class MiniPlayerContentMode { AUTO, TITLE_AND_ARTIST, LYRICS, BOTH }
@@ -722,6 +732,7 @@ class PlayerPreferences {
         private const val KEY_DISCORD_STATUS_DISPLAY = "discord_status_display"
         private const val KEY_CUSTOM_FONT_ENABLED = "custom_font_enabled"
         private const val KEY_UI_SCALE = "ui_scale_preference"
+        private const val KEY_UI_DENSITY = "ui_density_preference"
         private const val KEY_FONT_WGHT = "font_wght"
         private const val KEY_FONT_WDTH = "font_wdth"
         private const val KEY_FONT_SLNT = "font_slnt"
@@ -1189,6 +1200,13 @@ class PlayerPreferences {
     fun getUiScale(): Float = Prefs.getFloat(KEY_UI_SCALE, 1.0f).coerceIn(0.7f, 1.3f)
     fun setUiScale(scale: Float) = Prefs.putFloat(KEY_UI_SCALE, scale.coerceIn(0.7f, 1.3f))
     fun uiScaleFlow(): Flow<Float> = Prefs.floatFlow(KEY_UI_SCALE, 1.0f).map { it?.coerceIn(0.7f, 1.3f) ?: 1.0f }
+
+    fun getUiDensity(): UiDensity {
+        val name = Prefs.getString(KEY_UI_DENSITY, UiDensity.COMFORTABLE.name)
+        return UiDensity.entries.firstOrNull { it.name == name } ?: UiDensity.COMFORTABLE
+    }
+    fun setUiDensity(density: UiDensity) = Prefs.putString(KEY_UI_DENSITY, density.name)
+    fun uiDensityFlow(): Flow<UiDensity> = Prefs.flow.map { getUiDensity() }.distinctUntilChanged()
 
     fun getAppLanguage(): AppLanguage {
         val code = Prefs.getString(KEY_APP_LANGUAGE, AppLanguage.SYSTEM.code)

@@ -5246,4 +5246,17 @@
     <string name="playlist_copied">%1$s hozzáadva a könyvtáradhoz</string>
     <string name="playlist_copy_failed">Nem sikerült másolni a listát. Próbáld újra később.</string>
     <string name="playlist_copy_offline">Ellenőrizd az internetkapcsolatot.</string>
+    <string name="shortcut_edit_hint">Kattints egy gyorsbillentyűre az átírásához</string>
+    <string name="shortcut_capture_title">Nyomj egy billentyűt ehhez: „%1$s“</string>
+    <string name="shortcut_capture_cancel">Esc — mégse</string>
+    <string name="shortcut_key_unsupported">Ez a billentyű nem használható — válassz betűt, nyilat vagy a Szóközt</string>
+    <string name="shortcut_reset">Összes visszaállítása</string>
+    <string name="pref_density_title">Felület sűrűsége</string>
+    <string name="pref_density_sub">Mennyire levegős a felület</string>
+    <string name="density_compact">Kompakt</string>
+    <string name="density_default">Kényelmes</string>
+    <string name="density_spacious">Tágas</string>
+    <string name="mini_player_style_desc">A mini lejátszó formája</string>
+    <string name="mini_player_style_standard">Kártya</string>
+    <string name="mini_player_style_lyrics_card">Csak a dalszöveg</string>
 </resources>

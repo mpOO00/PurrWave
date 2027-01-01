@@ -58,8 +58,10 @@ fun DisplaySettingsPage() {
     var appFont by remember { mutableStateOf(com.alananasss.kittytune.ui.theme.AppFont.parse(prefs.getAppFont())) }
     val appIconVariant by prefs.appIconVariantFlow().collectAsState(initial = prefs.getAppIconVariant())
     val uiScale by prefs.uiScaleFlow().collectAsState(initial = prefs.getUiScale())
+    val uiDensity by prefs.uiDensityFlow().collectAsState(initial = prefs.getUiDensity())
 
     var showTitleBarDialog by remember { mutableStateOf(false) }
+    var showDensityDialog by remember { mutableStateOf(false) }
     var showIconDialog by remember { mutableStateOf(false) }
     var showFontDialog by remember { mutableStateOf(false) }
     var showFontAxesDialog by remember { mutableStateOf(false) }
@@ -84,6 +86,15 @@ fun DisplaySettingsPage() {
     if (showIconDialog) AppIconDialog(prefs, appIconVariant) { showIconDialog = false }
     if (showFontAxesDialog) FontAxesDialog(prefs) { showFontAxesDialog = false }
     if (showScaleDialog) UiScaleDialog(prefs, uiScale) { showScaleDialog = false }
+    if (showDensityDialog) {
+        ChoiceDialog(
+            title = str("pref_density_title"),
+            options = UiDensity.entries.map { it to str(uiDensityLabelKey(it)) },
+            selected = uiDensity,
+            onSelect = { prefs.setUiDensity(it) },
+            onDismiss = { showDensityDialog = false },
+        )
+    }
     if (showFontDialog) {
         FontPickerDialog(
             current = appFont,
@@ -122,6 +133,16 @@ fun DisplaySettingsPage() {
             add { shape ->
                 SettingsItem(
                     shape = shape,
+                    title = str("pref_density_title"),
+                    highlightKey = "pref_density_title",
+                    subtitle = str("pref_density_sub"),
+                    trailingText = str(uiDensityLabelKey(uiDensity)),
+                    onClick = { showDensityDialog = true },
+                )
+            }
+            add { shape ->
+                SettingsItem(
+                    shape = shape,
                     title = str("pref_font"),
                     highlightKey = "pref_font",
                     subtitle = fontLabel(appFont),
@@ -141,6 +162,12 @@ fun DisplaySettingsPage() {
             }
         },
     )
+}
+
+private fun uiDensityLabelKey(density: UiDensity): String = when (density) {
+    UiDensity.COMPACT -> "density_compact"
+    UiDensity.COMFORTABLE -> "density_default"
+    UiDensity.SPACIOUS -> "density_spacious"
 }
 
 @Composable

@@ -226,6 +226,10 @@ class MiniLyricsPlayerTest {
             prefs.setMiniPlayerStyle(MiniPlayerStyle.ELONGATED)
             assertEquals(MiniPlayerStyle.ELONGATED, prefs.getMiniPlayerStyle())
 
+            // Toggle to the text-only lyrics card
+            prefs.setMiniPlayerStyle(MiniPlayerStyle.LYRICS_CARD)
+            assertEquals(MiniPlayerStyle.LYRICS_CARD, prefs.getMiniPlayerStyle())
+
             // Toggle to standard
             prefs.setMiniPlayerStyle(MiniPlayerStyle.STANDARD)
             assertEquals(MiniPlayerStyle.STANDARD, prefs.getMiniPlayerStyle())

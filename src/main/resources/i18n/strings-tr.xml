@@ -5248,4 +5248,17 @@
     <string name="playlist_copied">%1$s kitaplığına eklendi</string>
     <string name="playlist_copy_failed">Çalma listesi kopyalanamadı. Daha sonra tekrar dene.</string>
     <string name="playlist_copy_offline">İnternet bağlantını kontrol et.</string>
+    <string name="shortcut_edit_hint">Yeniden atamak için bir kısayola tıklayın</string>
+    <string name="shortcut_capture_title">“%1$s” için bir tuşa basın</string>
+    <string name="shortcut_capture_cancel">Esc — iptal</string>
+    <string name="shortcut_key_unsupported">Bu tuş kullanılamaz — bir harf, ok veya Boşluk seçin</string>
+    <string name="shortcut_reset">Tümünü sıfırla</string>
+    <string name="pref_density_title">Arayüz yoğunluğu</string>
+    <string name="pref_density_sub">Arayüzün ne kadar ferah göründüğü</string>
+    <string name="density_compact">Kompakt</string>
+    <string name="density_default">Rahat</string>
+    <string name="density_spacious">Geniş</string>
+    <string name="mini_player_style_desc">Mini oynatıcının biçimi</string>
+    <string name="mini_player_style_standard">Kart</string>
+    <string name="mini_player_style_lyrics_card">Sadece şarkı sözü</string>
 </resources>

@@ -5300,4 +5300,17 @@
     <string name="playlist_copied">%1$s добавлен в медиатеку</string>
     <string name="playlist_copy_failed">Не удалось скопировать плейлист. Попробуйте позже.</string>
     <string name="playlist_copy_offline">Проверьте подключение к интернету.</string>
+    <string name="shortcut_edit_hint">Нажмите на сочетание, чтобы переназначить его</string>
+    <string name="shortcut_capture_title">Нажмите клавишу для «%1$s»</string>
+    <string name="shortcut_capture_cancel">Esc — отмена</string>
+    <string name="shortcut_key_unsupported">Эта клавиша не подходит — выберите букву, стрелку или пробел</string>
+    <string name="shortcut_reset">Сбросить всё</string>
+    <string name="pref_density_title">Плотность интерфейса</string>
+    <string name="pref_density_sub">Насколько просторным выглядит интерфейс</string>
+    <string name="density_compact">Компактная</string>
+    <string name="density_default">Обычная</string>
+    <string name="density_spacious">Просторная</string>
+    <string name="mini_player_style_desc">Форма мини-плеера</string>
+    <string name="mini_player_style_standard">Карточка</string>
+    <string name="mini_player_style_lyrics_card">Только текст песни</string>
 </resources>

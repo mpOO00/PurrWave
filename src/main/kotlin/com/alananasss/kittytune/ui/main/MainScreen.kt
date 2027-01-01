@@ -451,6 +451,11 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
 
     var showShortcutsDialog by remember { mutableStateOf(false) }
     var showWhatsNew by remember { mutableStateOf(WhatsNew.pending) }
+    // The shortcut editor writes bindings to prefs; the key handler reads the latest map through this state.
+    val shortcutPrefsTick by com.alananasss.kittytune.core.Prefs.flow.collectAsState()
+    val shortcutBindingsState = androidx.compose.runtime.rememberUpdatedState(
+        remember(shortcutPrefsTick) { com.alananasss.kittytune.core.ShortcutBindings.load(playerPrefs) }
+    )
 
     // Sync the user's SoundCloud followings into the local DB at app startup.
     // This enables the social proof "liked by" feature in the player to correctly
@@ -468,9 +473,12 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
             if (event.type == KeyEventType.KeyDown) {
                 if (com.alananasss.kittytune.core.TextInputTracker.isFocused()) return@collect
 
+                val bindingsNow = shortcutBindingsState.value
                 val debounceNow = System.currentTimeMillis()
-                // Mute must respond to every deliberate rapid tap; OS key-repeat while holding M is filtered in Main.kt.
-                if (event.key != Key.M && debounceNow - lastShortcutTime < 250 && event.key == lastShortcutKey) return@collect
+                val muteBinding = bindingsNow[com.alananasss.kittytune.core.ShortcutAction.MUTE]
+                val isMuteKey = muteBinding != null && muteBinding.key == event.key && muteBinding.shift == event.isShiftPressed
+                // Mute must respond to every deliberate rapid tap; OS key-repeat while holding it is filtered in Main.kt.
+                if (!isMuteKey && debounceNow - lastShortcutTime < 250 && event.key == lastShortcutKey) return@collect
                 lastShortcutTime = debounceNow
                 lastShortcutKey = event.key
 
@@ -499,22 +507,23 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
                 }
 
                 val isGSequence = (now - gPressedTime) < 1000 // 1 second window
-                
                 if (isGSequence && noModifiers) {
-                    when (event.key) {
-                        Key.L -> navController.navigate("playlist_detail/likes")
-                        Key.C -> navController.navigate("home") // Actually, navigating to library root? I'll use home for now. Or maybe there is no library route, Sidebar has it.
-                        Key.H -> navController.navigate("history")
-                        Key.S -> navController.navigate("feed")
-                        Key.P -> {
+                    val action = com.alananasss.kittytune.core.ShortcutBindings.matchSequence(bindingsNow, event.key)
+                    when (action) {
+                        com.alananasss.kittytune.core.ShortcutAction.NAV_LIKES -> navController.navigate("playlist_detail/likes")
+                        com.alananasss.kittytune.core.ShortcutAction.NAV_LIBRARY -> navController.navigate("home")
+                        com.alananasss.kittytune.core.ShortcutAction.NAV_HISTORY -> navController.navigate("history")
+                        com.alananasss.kittytune.core.ShortcutAction.NAV_FEED -> navController.navigate("feed")
+                        com.alananasss.kittytune.core.ShortcutAction.NAV_PROFILE -> {
                             val selfId = playerViewModel.currentUserId.takeIf { it != 0L }?.toString()
                             if (selfId != null) navController.navigate("profile/$selfId")
                         }
+                        else -> Unit
                     }
                     gPressedTime = 0L
                     return@collect
                 }
-                
+
                 gPressedTime = 0L
 
                 if (!isCtrl && !isAlt && !isMeta) {
@@ -541,40 +550,30 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
                     }
                 }
 
-                if (isShift && noModifiers.not()) {
-                    // Only shift pressed
-                    if (isShift && !isCtrl && !isAlt && !isMeta) {
-                        when (event.key) {
-                            Key.DirectionRight -> playerViewModel.playNext()
-                            Key.DirectionLeft -> playerViewModel.smartPrevious()
-                            Key.L -> playerViewModel.toggleRepeatMode()
-                            Key.S -> playerViewModel.toggleShuffle()
-                            Key.DirectionDown -> playerViewModel.volumeDown()
-                            Key.DirectionUp -> playerViewModel.volumeUp()
-                        }
-                    }
-                } else if (noModifiers) {
-                    when (event.key) {
-                        Key.Spacebar -> playerViewModel.togglePlayPause()
-                        Key.DirectionRight -> playerViewModel.seekTo((playerViewModel.uiCurrentPosition + 5000).coerceAtMost(playerViewModel.uiDuration))
-                        Key.DirectionLeft -> playerViewModel.seekTo((playerViewModel.uiCurrentPosition - 5000).coerceAtLeast(0))
-                        Key.L -> playerViewModel.toggleLike()
-                        Key.R -> {
+                if (!isCtrl && !isAlt && !isMeta) {
+                    val action = com.alananasss.kittytune.core.ShortcutBindings.matchSingle(bindingsNow, event.key, isShift)
+                    when (action) {
+                        com.alananasss.kittytune.core.ShortcutAction.PLAY_PAUSE -> playerViewModel.togglePlayPause()
+                        com.alananasss.kittytune.core.ShortcutAction.NEXT_TRACK -> playerViewModel.playNext()
+                        com.alananasss.kittytune.core.ShortcutAction.PREV_TRACK -> playerViewModel.smartPrevious()
+                        com.alananasss.kittytune.core.ShortcutAction.SEEK_FORWARD -> playerViewModel.seekTo((playerViewModel.uiCurrentPosition + 5000).coerceAtMost(playerViewModel.uiDuration))
+                        com.alananasss.kittytune.core.ShortcutAction.SEEK_BACKWARD -> playerViewModel.seekTo((playerViewModel.uiCurrentPosition - 5000).coerceAtLeast(0))
+                        com.alananasss.kittytune.core.ShortcutAction.SHUFFLE -> playerViewModel.toggleShuffle()
+                        com.alananasss.kittytune.core.ShortcutAction.REPEAT -> playerViewModel.toggleRepeatMode()
+                        com.alananasss.kittytune.core.ShortcutAction.VOL_UP -> playerViewModel.volumeUp()
+                        com.alananasss.kittytune.core.ShortcutAction.VOL_DOWN -> playerViewModel.volumeDown()
+                        com.alananasss.kittytune.core.ShortcutAction.MUTE -> playerViewModel.toggleMute()
+                        com.alananasss.kittytune.core.ShortcutAction.LIKE -> playerViewModel.toggleLike()
+                        com.alananasss.kittytune.core.ShortcutAction.REPOST -> {
                             playerViewModel.uiCurrentTrack?.let { playerViewModel.repostTrack(it, null) }
                         }
-                        Key.S -> {
-                            navController.navigate("home")
-                            homeViewModel.activateSearch()
-                        }
-                        Key.M -> playerViewModel.toggleMute()
-                        Key.P -> {
+                        com.alananasss.kittytune.core.ShortcutAction.NOW_PLAYING -> {
                             val track = playerViewModel.uiCurrentTrack
                             if (track != null) {
                                 navController.navigate("track_detail/${track.id}")
                             }
                         }
-                        Key.H -> showShortcutsDialog = true
-                        Key.Q -> {
+                        com.alananasss.kittytune.core.ShortcutAction.QUEUE -> {
                             if (showNowPlayingPanel && nowPlayingTab == NowPlayingTab.QUEUE) {
                                 showNowPlayingPanel = false
                                 playerPrefs.setRightPanelOpen(false)
@@ -584,6 +583,12 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
                                 nowPlayingTab = NowPlayingTab.QUEUE
                             }
                         }
+                        com.alananasss.kittytune.core.ShortcutAction.SEARCH -> {
+                            navController.navigate("home")
+                            homeViewModel.activateSearch()
+                        }
+                        com.alananasss.kittytune.core.ShortcutAction.SHOW_SHORTCUTS -> showShortcutsDialog = true
+                        else -> Unit
                     }
                 }
             }

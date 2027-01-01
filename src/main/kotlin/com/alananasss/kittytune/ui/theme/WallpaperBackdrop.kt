@@ -55,15 +55,18 @@ object PanelLook {
     private val prefs = PlayerPreferences()
     var corners by mutableStateOf(prefs.getPanelCorners())
         private set
-    var gap by mutableStateOf(prefs.getPanelGap())
+    var gap by mutableStateOf(scaledGap(prefs.getPanelGap(), prefs.getUiDensity()))
         private set
+
+    private fun scaledGap(base: Int, density: com.alananasss.kittytune.data.local.UiDensity): Int =
+        kotlin.math.round(base * density.spacingScale).toInt().coerceAtLeast(2)
 
     @Composable
     internal fun Follow() {
         LaunchedEffect(Unit) {
-            Prefs.flow.map { prefs.getPanelCorners() to prefs.getPanelGap() }.distinctUntilChanged().collect { (round, space) ->
+            Prefs.flow.map { Triple(prefs.getPanelCorners(), prefs.getPanelGap(), prefs.getUiDensity()) }.distinctUntilChanged().collect { (round, space, density) ->
                 corners = round
-                gap = space
+                gap = scaledGap(space, density)
             }
         }
     }

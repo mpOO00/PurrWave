@@ -5257,4 +5257,17 @@
     <string name="playlist_copied">%1$s ajoutée à ta bibliothèque</string>
     <string name="playlist_copy_failed">Impossible de copier la playlist. Réessaie plus tard.</string>
     <string name="playlist_copy_offline">Vérifie ta connexion à Internet.</string>
+    <string name="shortcut_edit_hint">Cliquez sur un raccourci pour le modifier</string>
+    <string name="shortcut_capture_title">Appuyez sur une touche pour « %1$s »</string>
+    <string name="shortcut_capture_cancel">Esc — annuler</string>
+    <string name="shortcut_key_unsupported">Cette touche ne convient pas — choisissez une lettre, une flèche ou la barre d'espace</string>
+    <string name="shortcut_reset">Tout réinitialiser</string>
+    <string name="pref_density_title">Densité de l'interface</string>
+    <string name="pref_density_sub">À quel point l'interface est aérée</string>
+    <string name="density_compact">Compacte</string>
+    <string name="density_default">Confortable</string>
+    <string name="density_spacious">Spacieuse</string>
+    <string name="mini_player_style_desc">Forme du mini-lecteur</string>
+    <string name="mini_player_style_standard">Carte</string>
+    <string name="mini_player_style_lyrics_card">Paroles uniquement</string>
 </resources>

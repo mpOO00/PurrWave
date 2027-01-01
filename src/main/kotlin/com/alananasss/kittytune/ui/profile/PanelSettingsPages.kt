@@ -502,6 +502,12 @@ private fun miniPlayerControlsSideLabel(side: MiniPlayerControlsSide): String = 
     MiniPlayerControlsSide.END -> str("full_player_align_right")
 }
 
+private fun miniPlayerStyleLabel(style: MiniPlayerStyle): String = when (style) {
+    MiniPlayerStyle.STANDARD -> str("mini_player_style_standard")
+    MiniPlayerStyle.ELONGATED -> str("mini_player_style_elongated")
+    MiniPlayerStyle.LYRICS_CARD -> str("mini_player_style_lyrics_card")
+}
+
 /** Player and lyrics → Mini player: the same grouped cards as every other settings page. */
 @Composable
 fun MiniPlayerSettingsPage() {
@@ -537,9 +543,18 @@ fun MiniPlayerSettingsPage() {
     SettingsGroup(
         title = str("mini_player_section_look"),
         items = buildList {
-            add(toggle("mini_player_style_elongated", style == MiniPlayerStyle.ELONGATED) {
-                prefs.setMiniPlayerStyle(if (it) MiniPlayerStyle.ELONGATED else MiniPlayerStyle.STANDARD)
-            })
+            add { shape ->
+                MiniPlayerSegmentedSettingsCard(
+                    shape = shape,
+                    title = str("mini_player_style"),
+                    subtitle = str("mini_player_style_desc"),
+                    highlightKey = "mini_player_style",
+                    options = MiniPlayerStyle.entries,
+                    selected = style,
+                    onSelect = { prefs.setMiniPlayerStyle(it) },
+                    labelProvider = ::miniPlayerStyleLabel,
+                )
+            }
             add(toggle("mini_player_transparent_bg", remember(snapshot) { prefs.getMiniPlayerTransparentBg() }) { prefs.setMiniPlayerTransparentBg(it) })
             add(toggle("mini_player_hover_illumination", remember(snapshot) { prefs.getMiniPlayerHoverIllumination() }) { prefs.setMiniPlayerHoverIllumination(it) })
             add { shape ->
@@ -651,13 +666,14 @@ private fun MiniPlayerSettingsItems(prefs: PlayerPreferences) {
 
     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
         MiniPlayerSectionTitle(str("mini_player_section_look"))
-        SwitchRow(
-            title = str("mini_player_style_elongated"),
-            subtitle = str("mini_player_style_elongated_desc"),
-            checked = style == MiniPlayerStyle.ELONGATED,
-        ) {
-            prefs.setMiniPlayerStyle(if (style == MiniPlayerStyle.ELONGATED) MiniPlayerStyle.STANDARD else MiniPlayerStyle.ELONGATED)
-        }
+        MiniPlayerSegmentedRow(
+            title = str("mini_player_style"),
+            subtitle = str("mini_player_style_desc"),
+            options = MiniPlayerStyle.entries,
+            selected = style,
+            onSelect = { prefs.setMiniPlayerStyle(it) },
+            labelProvider = ::miniPlayerStyleLabel,
+        )
         SwitchRow(str("mini_player_transparent_bg"), transparentBg, str("mini_player_transparent_bg_desc")) {
             prefs.setMiniPlayerTransparentBg(!transparentBg)
         }
