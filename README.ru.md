@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Лавандовый кот в наушниках с хвостом в форме звуковой волны](docs/art/site/og-image.png)
+
 PurrWave — музыкальный плеер для SoundCloud и локальной медиатеки на Windows, macOS и Linux. Это форк KittyTune Desktop, созданного alananasss и участниками проекта. [Исходный проект](https://github.com/alan7383/KittyTuneDesktop)
 
 ## Возможности

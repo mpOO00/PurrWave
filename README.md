@@ -2,6 +2,8 @@
 
 [Русский](README.ru.md)
 
+![A lavender cat wearing headphones, with a mint sound-wave tail and floating records](docs/art/site/og-image.png)
+
 PurrWave is an open-source player for SoundCloud and local music on Windows, macOS, and Linux. It is a GPL-3.0 fork of KittyTune Desktop by alananasss and contributors. [Upstream project](https://github.com/alan7383/KittyTuneDesktop)
 
 PurrWave adds its own icon, violet theme, profile directory, update channel, editable shortcuts, interface density controls, and audio presets. [Fork changes](CHANGES.md) · [Roadmap](ROADMAP.md) · [Build guide](docs/BUILDING.md)
