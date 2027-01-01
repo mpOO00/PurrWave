@@ -249,7 +249,7 @@ internal object LinuxWorkingSet {
 
     internal fun isPermanent(path: String, appDir: String): Boolean {
         val name = path.substringAfterLast('/')
-        if (path.startsWith("$appDir/")) return name == "KittyTune" || name.contains(".so")
+        if (path.startsWith("$appDir/")) return name == "PurrWave" || name.contains(".so")
         return SYSTEM_LIBRARIES.any(name::startsWith)
     }
 

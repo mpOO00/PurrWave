@@ -92,7 +92,7 @@ object AppFonts {
     /** A display name for the picker and the settings row. */
     fun nameOf(font: AppFont): String = when (font) {
         AppFont.Default -> ""
-        AppFont.Flex -> "KittyTune Flex"
+        AppFont.Flex -> "PurrWave Flex"
         is AppFont.System -> font.family
         is AppFont.UserFile -> font.fileName.substringBeforeLast('.')
     }

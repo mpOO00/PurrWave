@@ -37,13 +37,13 @@ internal object LinuxAudioIntegration {
         // PIPEWIRE_ALSA is documented by PipeWire's client.conf(5). Keep user tuning.
         val existing = nativeEnvironment("PIPEWIRE_ALSA").orEmpty().trim().removeSurrounding("{", "}")
         val id = LinuxAppIdHelper.APP_ID
-        environment("PIPEWIRE_ALSA", "{ $existing application.name=KittyTune application.id=$id " +
+        environment("PIPEWIRE_ALSA", "{ $existing application.name=PurrWave application.id=$id " +
             "application.icon-name=$id application.process.id=$processId node.name=$id.playback.$processId " +
-            "media.name=KittyTune media.role=Music }")
+            "media.name=PurrWave media.role=Music }")
         // Also covers systems using ALSA's PulseAudio plugin instead of PipeWire's plugin.
-        mapOf("application.name" to "KittyTune", "application.id" to id,
+        mapOf("application.name" to "PurrWave", "application.id" to id,
             "application.icon_name" to id, "application.process.id" to processId,
-            "media.name" to "KittyTune", "media.role" to "music").forEach { (key, value) ->
+            "media.name" to "PurrWave", "media.role" to "music").forEach { (key, value) ->
             environment("PULSE_PROP_$key", value)
         }
         initialized = true

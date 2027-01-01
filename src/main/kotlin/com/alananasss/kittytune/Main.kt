@@ -143,9 +143,9 @@ private fun declareAppIdentity() {
     fun default(key: String, value: String) {
         if (System.getProperty(key) == null) System.setProperty(key, value)
     }
-    default("nucleus.app.id", "KittyTune")
-    default("nucleus.app.name", "KittyTune")
-    default("nucleus.app.vendor", "KittyTune")
+    default("nucleus.app.id", "PurrWave")
+    default("nucleus.app.name", "PurrWave")
+    default("nucleus.app.vendor", "PurrWave")
     default("nucleus.app.version", BuildConfig.VERSION_NAME)
     default("nucleus.app.aumid", com.alananasss.kittytune.core.WindowsAppIdHelper.APP_ID)
     default("nucleus.app.linux.desktop.entry.id", com.alananasss.kittytune.core.LinuxAppIdHelper.APP_ID)
@@ -367,7 +367,7 @@ fun main(args: Array<String>) {
         if (currentTrayIcon != null) {
             dev.nucleusframework.tray.Tray(
                 icon = currentTrayIcon,
-                tooltip = "KittyTune",
+                tooltip = "PurrWave",
                 primaryAction = { showMainWindow() },
             ) {
                 val track = playerViewModel.currentTrack
@@ -402,7 +402,7 @@ fun main(args: Array<String>) {
             // there is no `Desktop` about/preferences handler: these items are those handlers.
             val hasTrack = playerViewModel.uiCurrentTrack != null
             dev.nucleusframework.menu.macos.NativeMenuBar {
-                Menu("KittyTune") {
+                Menu("PurrWave") {
                     Item(str("profile_about")) { showMainWindow(); showMacAbout = true }
                     Separator()
                     Item(str("profile_menu_settings"), shortcut = dev.nucleusframework.menu.macos.NativeKeyShortcut(",")) { openSettings() }
@@ -523,7 +523,7 @@ fun main(args: Array<String>) {
                 dev.nucleusframework.application.DecoratedWindow(
                     visible = isWindowVisible,
                     onCloseRequest = mainWindowClose,
-                    title = "KittyTune",
+                    title = "PurrWave",
                     icon = appIcon,
                     state = windowState,
                     minimumSize = mainMinimumSize,
@@ -554,7 +554,7 @@ fun main(args: Array<String>) {
                 dev.nucleusframework.application.Window(
                     visible = isWindowVisible,
                     onCloseRequest = mainWindowClose,
-                    title = "KittyTune",
+                    title = "PurrWave",
                     icon = appIcon,
                     state = windowState,
                     onPreviewKeyEvent = mainPreviewKey,
@@ -747,7 +747,7 @@ private fun MainWindowBody(
                                     com.alananasss.kittytune.utils.StartupTimeline.markOnce("window content drawn")
                                     onMainWindowDrawn()
                                     if (trainStartupCache) {
-                                        println("KittyTune startup cache training finished")
+                                        println("PurrWave startup cache training finished")
                                         onExitApplication()
                                     }
                                 }
@@ -758,7 +758,7 @@ private fun MainWindowBody(
                 ) {
                     Surface {
                         if (System.getProperty("kittytune.splashProbe") == "true") {
-                            androidx.compose.material3.Text("KittyTune")
+                            androidx.compose.material3.Text("PurrWave")
                         } else {
                             AppRouter(playerViewModel = playerViewModel)
                         }
@@ -777,7 +777,7 @@ private fun MainWindowBody(
                             if (!isAppFullScreen) {
                                 WindowsCustomTitleBar(
                                     window = window,
-                                    title = "KittyTune",
+                                    title = "PurrWave",
                                     appIcon = appIcon,
                                     style = windowsTitleBarStyle,
                                 )

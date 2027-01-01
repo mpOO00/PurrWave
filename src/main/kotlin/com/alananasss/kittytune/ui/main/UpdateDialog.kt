@@ -263,14 +263,14 @@ fun UpdateDialog(
                             modifier = Modifier.size(28.dp)
                         )
                         Text(
-                            text = (release?.versionName ?: release?.tagName ?: "KittyTune").removePrefix("v"),
+                            text = (release?.versionName ?: release?.tagName ?: "PurrWave").removePrefix("v"),
                             style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
                             color = MaterialTheme.colorScheme.primary
                         )
                     }
 
                     Text(
-                        text = "KittyTune ${(release?.versionName ?: release?.tagName ?: "").removePrefix("v")}",
+                        text = "PurrWave ${(release?.versionName ?: release?.tagName ?: "").removePrefix("v")}",
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                         color = MaterialTheme.colorScheme.onSurface
                     )
@@ -326,7 +326,7 @@ fun UpdateDialog(
                             if (UpdateManager.isRunningOnNix()) {
                                 FilledTonalButton(
                                     onClick = {
-                                        val url = release?.releaseUrl ?: "https://github.com/alan7383/KittyTuneDesktop/releases"
+                                        val url = release?.releaseUrl ?: com.alananasss.kittytune.core.Brand.releasesUrl
                                         com.alananasss.kittytune.core.openUrl(url)
                                     },
                                     shapes = ButtonDefaults.shapes()

@@ -337,7 +337,7 @@ internal fun renderShareCard(
 
 /** Asks where to save the card and writes it as a PNG; null when the listener cancels. */
 private suspend fun saveCard(png: ByteArray, title: String): File? {
-    val safeName = title.replace(Regex("""[\\/:*?"<>|]"""), "").trim().ifBlank { "KittyTune" }
+    val safeName = title.replace(Regex("""[\\/:*?"<>|]"""), "").trim().ifBlank { "PurrWave" }
     val chosen = com.alananasss.kittytune.core.NativeFileDialog.saveFile(str("share_card_save_image"), "$safeName.png", "png") ?: return null
     val file = if (chosen.name.endsWith(".png", ignoreCase = true)) chosen else File(chosen.parentFile, "${chosen.name}.png")
     withContext(Dispatchers.IO) { file.writeBytes(png) }

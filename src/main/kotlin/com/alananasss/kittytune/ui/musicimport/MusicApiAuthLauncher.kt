@@ -217,10 +217,10 @@ object MusicApiAuthLauncher {
 
         val mimeDir = File(System.getProperty("user.home"), ".local/share/applications")
         mimeDir.mkdirs()
-        val targetDesktop = File(mimeDir, "kittytune-soundcloud.desktop")
+        val targetDesktop = File(mimeDir, "purrwave-soundcloud.desktop")
         targetDesktop.writeText(buildString {
             append("[Desktop Entry]\n")
-            append("Name=KittyTune SoundCloud Auth\n")
+            append("Name=PurrWave SoundCloud Auth\n")
             append("Exec=${shellFile.absolutePath} %u\n")
             append("Type=Application\n")
             append("NoDisplay=true\n")
@@ -229,7 +229,7 @@ object MusicApiAuthLauncher {
         })
 
         Runtime.getRuntime()
-            .exec(arrayOf("xdg-mime", "default", "kittytune-soundcloud.desktop", "x-scheme-handler/soundcloud"))
+            .exec(arrayOf("xdg-mime", "default", "purrwave-soundcloud.desktop", "x-scheme-handler/soundcloud"))
             .waitFor()
         Runtime.getRuntime().exec(arrayOf("update-desktop-database", mimeDir.absolutePath)).waitFor()
         println("$TAG: registered soundcloud:// protocol handler for Linux (port=$actualPort)")
@@ -275,7 +275,7 @@ object MusicApiAuthLauncher {
         val actualPort = (server?.address as? InetSocketAddress)?.port ?: CALLBACK_PORT
 
         // Build a minimal .app bundle that AppleScript's `open location` event can handle.
-        val appBundle = File(appDir, "KittyTuneSoundCloud.app")
+        val appBundle = File(appDir, "PurrWaveSoundCloud.app")
         val contentsDir = File(appBundle, "Contents")
         val macosDir = File(contentsDir, "MacOS")
         macosDir.mkdirs()

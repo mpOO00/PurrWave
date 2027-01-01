@@ -544,12 +544,12 @@ class MprisService(
     }
 
     companion object {
-        const val BUS_NAME = "org.mpris.MediaPlayer2.kittytune"
+        const val BUS_NAME = "org.mpris.MediaPlayer2.purrwave"
         const val OBJECT_PATH = "/org/mpris/MediaPlayer2"
         const val ROOT_INTERFACE = "org.mpris.MediaPlayer2"
         const val PLAYER_INTERFACE = "org.mpris.MediaPlayer2.Player"
         const val NO_TRACK_PATH = "/org/mpris/MediaPlayer2/TrackList/NoTrack"
-        const val IDENTITY = "KittyTune"
+        const val IDENTITY = "PurrWave"
         const val DEFAULT_DESKTOP_ENTRY = LinuxAppIdHelper.APP_ID
 
         fun isLinux(): Boolean = System.getProperty("os.name").lowercase().let { "linux" in it || "unix" in it }
@@ -569,7 +569,7 @@ class MprisService(
                     AppIconVariants.resourcePath(AppIconVariants.DEFAULT_KEY)
                 ) ?: return@runCatching null
                 val directory = File(AppDirs.cacheDir, "mpris").apply { mkdirs() }
-                val target = File(directory, "kittytune.png")
+                val target = File(directory, "purrwave.png")
                 if (!target.isFile || !target.readBytes().contentEquals(bytes)) {
                     val temporary = File.createTempFile("kittytune-", ".png", directory)
                     try {

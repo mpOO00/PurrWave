@@ -22,7 +22,7 @@ internal object AudioFxExportTags {
             val tag = audio.tagOrCreateAndSetDefault
             track.title?.takeIf { it.isNotBlank() }?.let { tag.setField(FieldKey.TITLE, it) }
             track.displayArtist.takeIf { it.isNotBlank() }?.let { tag.setField(FieldKey.ARTIST, it) }
-            tag.setField(FieldKey.COMMENT, "KittyTune FX · ${speedLabel(effects)}")
+            tag.setField(FieldKey.COMMENT, "PurrWave FX · ${speedLabel(effects)}")
             artwork(track)?.let { bytes ->
                 val art = CoverArtwork().apply {
                     binaryData = bytes

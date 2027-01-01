@@ -15,7 +15,7 @@ internal class DesktopAlarmBell : AlarmBell {
     override fun start() {
         if (ringing) return
         ringing = true
-        thread(name = "KittyTune Alarm", isDaemon = true) {
+        thread(name = "PurrWave Alarm", isDaemon = true) {
             // The output can vanish while it rings (headphones unplugged): open another one and go on.
             while (ringing) {
                 runCatching { play() }.onFailure {

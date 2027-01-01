@@ -478,7 +478,7 @@ object AutoEqRepository {
     private fun fetch(url: String): String {
         val request = Request.Builder()
             .url(url)
-            .header("User-Agent", "KittyTune-Desktop")
+            .header("User-Agent", "PurrWave-Desktop")
             .build()
         client.newCall(request).execute().use { response ->
             if (!response.isSuccessful) error("AutoEq HTTP ${response.code}")

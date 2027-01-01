@@ -35,7 +35,7 @@ object PaxsenixClient {
     @Volatile
     private var apiKey: String = ""
 
-    var userAgent: String = "KittyTune"
+    var userAgent: String = "PurrWave"
         private set
 
     fun setUserAgent(appName: String, versionName: String) {

@@ -28,7 +28,7 @@ internal object WindowsShortcutIdentity {
         val dirs = shortcutDirs()
         var found = false
         val named = dirs.flatMap { dir ->
-            listOf("KittyTune.lnk", "Kitty Tune.lnk", "KittyTune/KittyTune.lnk", "Kitty Tune/Kitty Tune.lnk").map { File(dir, it) }
+            listOf("PurrWave.lnk", "Kitty Tune.lnk", "PurrWave/PurrWave.lnk", "Kitty Tune/Kitty Tune.lnk").map { File(dir, it) }
         }
         val all = dirs.flatMap { dir ->
             (dir.listFiles().orEmpty().toList() + dir.listFiles().orEmpty().filter { it.isDirectory }.flatMap { it.listFiles().orEmpty().toList() })
@@ -38,7 +38,7 @@ internal object WindowsShortcutIdentity {
             if (patch(link, appUserModelId, launcher)) found = true
         }
         if (found || launcher == null) return
-        val created = File(dirs.first(), "KittyTune.lnk")
+        val created = File(dirs.first(), "PurrWave.lnk")
         created.parentFile.mkdirs()
         create(created, appUserModelId, launcher)
     }
@@ -64,7 +64,7 @@ internal object WindowsShortcutIdentity {
             try {
                 if (call(persist, 5, WString(file.absolutePath), STGM_READWRITE) < 0) return false // Load
                 val target = targetOf(link)
-                if (!target.contains("KittyTune", ignoreCase = true)) return false
+                if (!target.contains("PurrWave", ignoreCase = true)) return false
                 val hasId = readAppUserModelId(link).equals(appUserModelId, ignoreCase = true)
                 val repoint = launcher != null && !File(target).isFile
                 if (hasId && !repoint) return true
@@ -84,7 +84,7 @@ internal object WindowsShortcutIdentity {
         val link = createShellLink() ?: return
         try {
             call(link, 20, WString(launcher.absolutePath)) // SetPath
-            call(link, 7, WString("KittyTune")) // SetDescription
+            call(link, 7, WString("PurrWave")) // SetDescription
             call(link, 17, WString(launcher.absolutePath), 0) // SetIconLocation
             writeAppUserModelId(link, appUserModelId)
             val persist = query(link, IID_PERSIST_FILE) ?: return

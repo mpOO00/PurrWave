@@ -26,7 +26,7 @@
     <string name="ai_sheet_title_human">Âm thanh nguyên bản</string>
     <string name="ai_sheet_unblock_track">Bỏ ẩn bài hát</string>
     <string name="ai_skip_undo_message">Đã bỏ qua bài hát AI</string>
-    <string name="app_name">KittyTune</string>
+    <string name="app_name">PurrWave</string>
     <string name="block_ai_auto_block">Thêm vào danh sách ẩn</string>
     <string name="block_ai_auto_block_sub">Ẩn vĩnh viễn các bài hát bị bỏ qua để chúng không bao giờ xuất hiện lại</string>
     <string name="block_ai_auto_skip">Tự động bỏ qua bài hát AI</string>
@@ -211,7 +211,7 @@
     <string name="nav_search">Tìm kiếm</string>
     <string name="nav_stats">Thống kê</string>
     <string name="nav_upload">Tải lên</string>
-    <string name="welcome_title">Chào mừng đến với\nKittyTune</string>
+    <string name="welcome_title">Chào mừng đến với\nPurrWave</string>
     <string name="welcome_subtitle">Khám phá, phát trực tuyến và tải nhạc không giới hạn</string>
     <string name="login_title">Đăng nhập SoundCloud</string>
     <string name="login_soundcloud">Kết nối với SoundCloud</string>
@@ -428,7 +428,7 @@
     <string name="queue_repeat">Lặp lại</string>
     <string name="playback_count_formatted">lượt phát</string>
     <string name="player_like_action">Thích</string>
-    <string name="download_comment">Qua KittyTune</string>
+    <string name="download_comment">Qua PurrWave</string>
     <string name="player_effects">Hiệu ứng</string>
     <string name="player_special_effects">Hiệu ứng âm thanh (FX)</string>
     <string name="audio_fx_long_press_hint">Nhấn giữ một ô để tùy chỉnh cài đặt</string>
@@ -1018,7 +1018,7 @@
     <string name="discord_desktop_ready">Đã kết nối với Discord trên máy tính.</string>
     <string name="discord_desktop_hint">Mở ứng dụng Discord trên máy tính này để chia sẻ nội dung bạn đang nghe.</string>
     <string name="pref_discord_status_display">Chọn cách hiển thị trạng thái</string>
-    <string name="discord_status_activity">Tên hoạt động (KittyTune)</string>
+    <string name="discord_status_activity">Tên hoạt động (PurrWave)</string>
     <string name="discord_status_soundcloud">Tên hoạt động (SoundCloud)</string>
     <string name="discord_status_artist">Tên nghệ sĩ</string>
     <string name="discord_status_song">Tên bài hát</string>
@@ -1040,7 +1040,7 @@
     <!-- ACTIONS -->
     <!-- SPECIAL -->
     <string name="completion_legend">HUYỀN THOẠI</string>
-    <string name="completion_message">Bạn đã chinh phục hoàn toàn KittyTune</string>
+    <string name="completion_message">Bạn đã chinh phục hoàn toàn PurrWave</string>
     <string name="completion_thanks">Cảm ơn bạn</string>
     <string name="completion_thanks_message">"Mở khóa toàn bộ thành tựu là một kỳ tích phi thường. Niềm đam mê âm nhạc bất tận của bạn chính là lý do ứng dụng này tồn tại.\n\nCảm ơn bạn vì đã đồng hành trong suốt hành trình này.\n\n~ Alan :3"</string>
     <string name="completion_continue">Chạm để tiếp tục</string>
@@ -1204,21 +1204,21 @@
     <string name="recognition_source_device">Thiết bị này</string>
     <string name="recognition_listening">Đang lắng nghe&#8230;</string>
     <string name="recognition_listening_desc">Đang nghe giai điệu xung quanh bạn</string>
-    <string name="recognition_listen_on_kittytune">Nghe trên KittyTune</string>
+    <string name="recognition_listen_on_kittytune">Nghe trên PurrWave</string>
     <string name="btn_retry">Thử lại</string>
     <string name="recognition_track_not_found">Không tìm thấy bài hát</string>
     <!-- About Screen Redesign -->
-    <string name="about_kofi_title">Ủng hộ KittyTune</string>
+    <string name="about_kofi_title">Ủng hộ PurrWave</string>
     <string name="about_kofi_desc">Dự án này hoàn toàn miễn phí và có mã nguồn mở. Nếu bạn yêu thích sản phẩm, hãy cân nhắc ủng hộ sự phát triển bằng cách mời tôi một ly cà phê trên Ko-fi!</string>
     <string name="about_kofi_btn">Ko-fi</string>
-    <string name="about_website_group">KittyTune mọi nơi</string>
+    <string name="about_website_group">PurrWave mọi nơi</string>
     <string name="about_website_title">Trang web</string>
     <string name="about_downloads_title">Nền tảng khác</string>
     <string name="about_downloads_desc">Windows, Linux, macOS</string>
     <!-- Volume Normalization Info Dialog -->
     <string name="pref_norm_info_title">Tìm hiểu về chuẩn hóa âm lượng</string>
     <string name="pref_norm_info_body_1">Các bài hát khác nhau thường được thu âm ở các mức âm lượng không giống nhau. Tính năng chuẩn hóa âm lượng sẽ tự động cân bằng các bản nhạc để mỗi bài hát đều phát ở mức âm lượng đồng đều, dễ chịu mà không cần bạn phải tự tay điều chỉnh liên tục.</string>
-    <string name="pref_norm_info_body_2">Cách thức hoạt động:\n• KittyTune đo lường độ ồn thực tế của từng bài hát (theo chuẩn LUFS).\n• Trong quá trình phát, âm lượng được tự động điều chỉnh phù hợp với mức đích bạn chọn.\n• Bộ hạn chế tích hợp sẽ ngăn chặn hoàn toàn hiện tượng vỡ tiếng hoặc méo âm.\n\nCác mức âm lượng:\n• Nhỏ (-19 LUFS): Lý tưởng khi nghe vào ban đêm hoặc qua tai nghe.\n• Bình thường (-14 LUFS): Tiêu chuẩn tiêu chuẩn hóa được Spotify &amp; YouTube sử dụng.\n• Lớn (-11 LUFS): Phù hợp nhất cho môi trường ồn ào hoặc khi nghe bằng loa ngoài trời.</string>
+    <string name="pref_norm_info_body_2">Cách thức hoạt động:\n• PurrWave đo lường độ ồn thực tế của từng bài hát (theo chuẩn LUFS).\n• Trong quá trình phát, âm lượng được tự động điều chỉnh phù hợp với mức đích bạn chọn.\n• Bộ hạn chế tích hợp sẽ ngăn chặn hoàn toàn hiện tượng vỡ tiếng hoặc méo âm.\n\nCác mức âm lượng:\n• Nhỏ (-19 LUFS): Lý tưởng khi nghe vào ban đêm hoặc qua tai nghe.\n• Bình thường (-14 LUFS): Tiêu chuẩn tiêu chuẩn hóa được Spotify &amp; YouTube sử dụng.\n• Lớn (-11 LUFS): Phù hợp nhất cho môi trường ồn ào hoặc khi nghe bằng loa ngoài trời.</string>
     <!-- SoundCloud History Screen -->
     <string name="history_title">Lịch sử</string>
     <string name="history_tab_tracks">Lịch sử nghe</string>
@@ -1530,7 +1530,7 @@
     <string name="proxy_test_success">Kết nối thành công! (Độ trễ: %1$d ms)</string>
     <string name="proxy_test_failed">Kết nối thất bại: %1$s</string>
     <string name="proxy_info_title">Tại sao nên dùng proxy?</string>
-    <string name="proxy_info_desc">SoundCloud và các máy chủ truyền phát đa phương tiện bị chặn hoặc bóp băng thông tại một số khu vực. Thiết lập proxy cục bộ (V2Ray, Clash, Shadowsocks, Tor, v.v.) hoặc proxy từ xa cho phép KittyTune phát nhạc, tải siêu dữ liệu, tải ảnh bìa và nghe các bài nhạc được bảo vệ bằng DRM một cách mượt mà không bị gián đoạn.</string>
+    <string name="proxy_info_desc">SoundCloud và các máy chủ truyền phát đa phương tiện bị chặn hoặc bóp băng thông tại một số khu vực. Thiết lập proxy cục bộ (V2Ray, Clash, Shadowsocks, Tor, v.v.) hoặc proxy từ xa cho phép PurrWave phát nhạc, tải siêu dữ liệu, tải ảnh bìa và nghe các bài nhạc được bảo vệ bằng DRM một cách mượt mà không bị gián đoạn.</string>
     <string name="proxy_status_enabled">%1$s • %2$s:%3$d</string>
     <string name="proxy_port_invalid">Số cổng không hợp lệ</string>
     <string name="proxy_host_empty">Địa chỉ máy chủ không được để trống</string>
@@ -1591,7 +1591,7 @@
     <string name="sync_paired_with">Đã ghép nối với %1$s.</string>
     <string name="sync_all_done">Đồng bộ hoàn tất.</string>
     <string name="sync_listener">Chấp nhận kết nối</string>
-    <string name="sync_listener_sub">Cho phép máy tính chủ động bắt đầu đồng bộ thay vì phải đợi điện thoại gửi lệnh. Chỉ có hiệu lực khi KittyTune đang mở.</string>
+    <string name="sync_listener_sub">Cho phép máy tính chủ động bắt đầu đồng bộ thay vì phải đợi điện thoại gửi lệnh. Chỉ có hiệu lực khi PurrWave đang mở.</string>
     <string name="sync_address">Thiết bị này</string>
     <string name="sync_events_held_title">Nhật ký đồng bộ</string>
     <string name="sync_have_a_code">Dán mã thay thế</string>
@@ -1618,7 +1618,7 @@
     <string name="sync_bad_code">Đây không phải là mã ghép nối hợp lệ.</string>
     <string name="sync_unauthorized">Mã kết nối bị từ chối. Hãy tạo một mã mới trên máy tính của bạn và dán vào đây.</string>
     <string name="sync_failed">Không thể tiếp cận thiết bị: %1$s</string>
-    <string name="sync_error_unreachable">không có phản hồi. Hãy mở KittyTune trên thiết bị đó, cùng mạng Wi-Fi.</string>
+    <string name="sync_error_unreachable">không có phản hồi. Hãy mở PurrWave trên thiết bị đó, cùng mạng Wi-Fi.</string>
     <string name="sync_events_held">%1$d sự kiện trong nhật ký.</string>
     <string name="sync_likes_title">Đồng bộ Yêu thích &amp; Danh sách phát</string>
     <string name="sync_likes_sub">Chia sẻ ngay các bài hát đã thích và danh sách phát giữa điện thoại và máy tính</string>
@@ -1713,10 +1713,10 @@
     <string name="tidal_quality_flac">FLAC / 16-bit</string>
     <string name="tidal_quality_hires">HiRes / 24-bit</string>
     <string name="deezer_web_login">Đăng nhập Deezer Web</string>
-    <string name="deezer_web_login_desc">Đăng nhập vào Deezer trong WebView. KittyTune lưu cookie phiên Deezer của bạn để phát nhạc và tải xuống chất lượng cao.</string>
-    <string name="deezer_integration_info">Máy chủ phân giải chỉ tìm URL đa phương tiện đã mã hóa của Deezer. KittyTune sẽ giải mã luồng cục bộ trong khi phát hoặc tải xuống, đồng thời giữ phiên Deezer của bạn tách biệt khỏi các yêu cầu tìm kiếm và ảnh bìa công khai.</string>
+    <string name="deezer_web_login_desc">Đăng nhập vào Deezer trong WebView. PurrWave lưu cookie phiên Deezer của bạn để phát nhạc và tải xuống chất lượng cao.</string>
+    <string name="deezer_integration_info">Máy chủ phân giải chỉ tìm URL đa phương tiện đã mã hóa của Deezer. PurrWave sẽ giải mã luồng cục bộ trong khi phát hoặc tải xuống, đồng thời giữ phiên Deezer của bạn tách biệt khỏi các yêu cầu tìm kiếm và ảnh bìa công khai.</string>
     <string name="tidal_web_login">Đăng nhập TIDAL Web</string>
-    <string name="tidal_web_login_desc">Đăng nhập vào TIDAL trong WebView. KittyTune lưu cookie TIDAL và mã thông báo xác thực trình duyệt để phát nhạc chất lượng cao.</string>
+    <string name="tidal_web_login_desc">Đăng nhập vào TIDAL trong WebView. PurrWave lưu cookie TIDAL và mã thông báo xác thực trình duyệt để phát nhạc chất lượng cao.</string>
     <!-- Lyrics UI and Animation Settings -->
     <string name="pref_lyrics_effects_category">Hiệu ứng hình ảnh &amp; Hoạt ảnh</string>
     <string name="pref_lyrics_line_blur_title">Làm mờ các dòng không phát</string>
@@ -1750,8 +1750,8 @@
     <string name="about_check_updates">Kiểm tra bản cập nhật</string>
     <string name="about_credits_community_section">Cộng đồng &amp; QA</string>
     <string name="about_credits_contribute_section">Bạn muốn đóng góp?</string>
-    <string name="about_credits_crowdin_desc">Giúp dịch KittyTune sang ngôn ngữ của bạn trên Crowdin</string>
-    <string name="about_credits_crowdin_title">Dịch thuật KittyTune</string>
+    <string name="about_credits_crowdin_desc">Giúp dịch PurrWave sang ngôn ngữ của bạn trên Crowdin</string>
+    <string name="about_credits_crowdin_title">Dịch thuật PurrWave</string>
     <string name="about_credits_dev_section">Phát triển</string>
     <string name="about_credits_filter_all">Tất cả</string>
     <string name="about_credits_filter_community">Cộng đồng</string>
@@ -1763,13 +1763,13 @@
     <string name="about_credits_github_title">Đóng góp mã nguồn</string>
     <string name="about_credits_kofi_desc">Hỗ trợ phát triển và duy trì máy chủ</string>
     <string name="about_credits_kofi_title">Ủng hộ trên Ko-fi</string>
-    <string name="about_credits_subtitle">Lời cảm ơn chân thành tới tất cả những ai đã giúp KittyTune trở nên tuyệt vời hơn.</string>
+    <string name="about_credits_subtitle">Lời cảm ơn chân thành tới tất cả những ai đã giúp PurrWave trở nên tuyệt vời hơn.</string>
     <string name="about_credits_title">Đội ngũ &amp; Đóng góp</string>
     <string name="about_credits_translation_section">Dịch thuật</string>
     <string name="about_discord">Máy chủ Discord</string>
     <string name="about_help_group">Trợ giúp &amp; Mã nguồn mở</string>
     <string name="about_role_audio_performance">Nhà phát triển</string>
-    <string name="about_role_audio_performance_desc">Một thành viên đóng góp chủ chốt, giúp KittyTune hoạt động mượt mà và ổn định hơn nhờ những cải tiến về phát âm thanh và hiệu năng.</string>
+    <string name="about_role_audio_performance_desc">Một thành viên đóng góp chủ chốt, giúp PurrWave hoạt động mượt mà và ổn định hơn nhờ những cải tiến về phát âm thanh và hiệu năng.</string>
     <string name="about_role_community_contrib">Mã nguồn &amp; Cộng đồng</string>
     <string name="about_role_community_contrib_desc">Đóng góp, phản hồi &amp; đề xuất tính năng</string>
     <string name="about_role_dev_desc">Kiến trúc ứng dụng, tính năng &amp; thiết kế giao diện</string>
@@ -1811,7 +1811,7 @@
     <string name="customize_section_library">Đầu trang Thư viện</string>
     <string name="detail_album">Album</string>
     <string name="detail_updated">Cập nhật %1$s</string>
-    <string name="dialog_upload_yaml_desc">Lyricsfile là định dạng dựa trên YAML mở dành cho lời bài hát: văn bản thường, khớp từng dòng và khớp từng từ (Karaoke). Định dạng này cho phép tô sáng chính xác từng từ.\n\nBạn có thể tải lên tệp .lyricsfile.yaml hoặc .lrc từ máy tính để thử nghiệm tính năng đồng bộ từng từ trực tiếp trong KittyTune!</string>
+    <string name="dialog_upload_yaml_desc">Lyricsfile là định dạng dựa trên YAML mở dành cho lời bài hát: văn bản thường, khớp từng dòng và khớp từng từ (Karaoke). Định dạng này cho phép tô sáng chính xác từng từ.\n\nBạn có thể tải lên tệp .lyricsfile.yaml hoặc .lrc từ máy tính để thử nghiệm tính năng đồng bộ từng từ trực tiếp trong PurrWave!</string>
     <string name="dialog_upload_yaml_title">Tải lên tệp lời bài hát (YAML)</string>
     <string name="edit_playlist_add_tags">Thêm thẻ</string>
     <string name="edit_playlist_custom_genre">Thể loại tùy chỉnh</string>
@@ -1900,7 +1900,7 @@
     <string name="listening_stats_all_artists">Tất cả nghệ sĩ</string>
     <string name="listening_stats_all_plays">Tất cả lượt nghe</string>
     <string name="listening_stats_all_tracks">Tất cả bài hát</string>
-    <string name="listening_stats_disclaimer">Thống kê này dựa trên thuật toán phát nhạc của KittyTune và có thể không phản ánh đầy đủ lịch sử nghe bên ngoài của bạn.</string>
+    <string name="listening_stats_disclaimer">Thống kê này dựa trên thuật toán phát nhạc của PurrWave và có thể không phản ánh đầy đủ lịch sử nghe bên ngoài của bạn.</string>
     <string name="lyrics_badge_line_sync">Đồng bộ từng dòng</string>
     <string name="lyrics_badge_word_sync">Đồng bộ từng từ</string>
     <string name="lyrics_badge_plain">Văn bản thuần</string>
@@ -1918,10 +1918,10 @@
     <string name="lyrics_style_scale">Phóng to (Scale)</string>
     <string name="lyrics_style_scale_focus">Phóng to + Tiêu điểm</string>
     <string name="lyrics_style_standard">Tiêu chuẩn</string>
-    <string name="menu_exit">Thoát KittyTune</string>
+    <string name="menu_exit">Thoát PurrWave</string>
     <string name="menu_mini_player_hide">Ẩn Trình phát thu nhỏ</string>
     <string name="menu_mini_player_show">Hiện Trình phát thu nhỏ</string>
-    <string name="menu_show_window">Hiện cửa sổ KittyTune</string>
+    <string name="menu_show_window">Hiện cửa sổ PurrWave</string>
     <string name="menu_tile_hide">Ẩn nút này</string>
     <string name="menu_tiles_desc">Giữ một nút trong menu bài hát hoặc danh sách phát để di chuyển, nhấp chuột phải để ẩn. Bạn có thể bật lại các nút đã ẩn tại đây.</string>
     <string name="menu_tiles_playlist">Menu danh sách phát</string>
@@ -2073,12 +2073,12 @@
     <string name="pref_storage_location_change">Thay đổi vị trí</string>
     <string name="pref_themed_title_bar">Thanh tiêu đề theo chủ đề</string>
     <string name="pref_themed_title_bar_sub">Sử dụng màu sắc của ứng dụng cho thanh tiêu đề thay vì màu mặc định hệ thống</string>
-    <string name="pref_title_bar_style_sub">Chọn giữa thanh tiêu đề Windows cổ điển và các kiểu tùy chỉnh của KittyTune</string>
+    <string name="pref_title_bar_style_sub">Chọn giữa thanh tiêu đề Windows cổ điển và các kiểu tùy chỉnh của PurrWave</string>
     <string name="title_bar_style_native_themed">Windows (Theo chủ đề)</string>
     <string name="title_bar_style_native_themed_sub">Mặc định · Thanh tiêu đề gốc đồng bộ màu chủ đề</string>
     <string name="title_bar_style_native_system">Windows (Hệ thống)</string>
     <string name="title_bar_style_native_system_sub">Thanh tiêu đề hệ thống chuẩn không đổi màu</string>
-    <string name="title_bar_style_custom_material">KittyTune Material 3</string>
+    <string name="title_bar_style_custom_material">PurrWave Material 3</string>
     <string name="title_bar_style_custom_material_sub">Nút bo tròn Material 3 và thanh trên liền mạch</string>
     <string name="title_bar_style_custom_dots">Chấm tròn màu</string>
     <string name="title_bar_style_custom_dots_sub">Nút tròn màu hiển thị biểu tượng khi di chuột</string>
@@ -2091,7 +2091,7 @@
     <string name="pref_zoom_compact">Gọn gàng</string>
     <string name="pref_zoom_default">Mặc định</string>
     <string name="pref_zoom_level">Mức thu phóng</string>
-    <string name="pref_zoom_level_sub">Bằng cách điều chỉnh mức thu phóng, bạn có thể chỉnh KittyTune theo sở thích hoặc nhu cầu.\nBạn cũng có thể phóng to / thu nhỏ bằng cách nhấn Ctrl - hoặc Ctrl +.</string>
+    <string name="pref_zoom_level_sub">Bằng cách điều chỉnh mức thu phóng, bạn có thể chỉnh PurrWave theo sở thích hoặc nhu cầu.\nBạn cũng có thể phóng to / thu nhỏ bằng cách nhấn Ctrl - hoặc Ctrl +.</string>
     <string name="queue_collapse_played">Ẩn các bài hát đã phát</string>
     <string name="queue_expand_played">Hiện các bài hát đã phát</string>
     <string name="queue_played">Đã phát</string>
@@ -2154,7 +2154,7 @@
     <string name="sync_code_regenerated">Đã tạo mã mới. Các thiết bị khác của bạn cần nhập lại mã này.</string>
     <string name="sync_copy_code">Sao chép mã</string>
     <string name="sync_firewall_hint">Nếu điện thoại vẫn không thể kết nối tới máy tính này, hãy cho phép các kết nối đến trên cổng %1$d trong tường lửa (firewall).</string>
-    <string name="connect_error_lan">Không thể kết nối với %1$s trong mạng cục bộ. Cả hai thiết bị cần dùng cùng Wi-Fi và tường lửa của máy tính phải cho phép KittyTune.</string>
+    <string name="connect_error_lan">Không thể kết nối với %1$s trong mạng cục bộ. Cả hai thiết bị cần dùng cùng Wi-Fi và tường lửa của máy tính phải cho phép PurrWave.</string>
     <string name="connect_error_unauthorized">%1$s đã từ chối thiết bị này. Hãy ghép nối lại.</string>
     <string name="connect_error_relay">Không thể kết nối với máy chuyển tiếp Internet (%1$s).</string>
     <string name="connect_internet_section">Khi ra ngoài</string>
@@ -2163,12 +2163,12 @@
     <string name="sync_copy_diagnostics">Sao chép nhật ký kết nối</string>
     <string name="sync_diagnostics_copied">Đã sao chép nhật ký kết nối</string>
     <string name="sync_firewall_card_title">Cho phép điện thoại kết nối với PC này</string>
-    <string name="sync_firewall_card_body">Tường lửa Windows có thể chặn điện thoại: ghép nối thành công nhưng sau đó cả hai thiết bị đều ngoại tuyến. KittyTune có thể cho phép, chỉ trong mạng cục bộ của bạn.</string>
+    <string name="sync_firewall_card_body">Tường lửa Windows có thể chặn điện thoại: ghép nối thành công nhưng sau đó cả hai thiết bị đều ngoại tuyến. PurrWave có thể cho phép, chỉ trong mạng cục bộ của bạn.</string>
     <string name="sync_firewall_allow">Cho phép trong Tường lửa Windows</string>
     <string name="sync_firewall_done">Tường lửa Windows giờ cho phép các thiết bị kết nối</string>
     <string name="sync_firewall_failed">Tường lửa Windows không thay đổi</string>
     <string name="sync_hide_code">Ẩn mã</string>
-    <string name="sync_pair_instructions">Trên điện thoại, mở KittyTune → Cài đặt → Đồng bộ thiết bị, rồi quét mã này.</string>
+    <string name="sync_pair_instructions">Trên điện thoại, mở PurrWave → Cài đặt → Đồng bộ thiết bị, rồi quét mã này.</string>
     <string name="sync_regenerate_code">Tạo mã mới (hủy ghép nối tất cả thiết bị)</string>
     <string name="sync_show_code">Hiện mã</string>
     <string name="sync_waiting_for_device">Đang chờ thiết bị quét mã…</string>
@@ -2196,14 +2196,15 @@
     <string name="update_btn_retry_auth">Thử xác thực lại</string>
     <string name="update_installing_btn">Đang cài đặt...</string>
     <string name="update_installing_step">Bước 2/2: Đang chuẩn bị tệp...</string>
-    <string name="update_installing_title">Đang cài đặt bản cập nhật trong KittyTune...</string>
-    <string name="update_multi_instance_desc">Một phiên bản khác của KittyTune đang mở. Bạn có muốn đóng phiên bản đó để tiếp tục cài đặt không?</string>
+    <string name="update_installing_title">Đang cài đặt bản cập nhật trong PurrWave...</string>
+    <string name="update_multi_instance_desc">Một phiên bản khác của PurrWave đang mở. Bạn có muốn đóng phiên bản đó để tiếp tục cài đặt không?</string>
     <string name="update_multi_instance_title">Phát hiện tiến trình khác đang chạy</string>
     <string name="update_paused_title">Đã tạm dừng tải xuống</string>
     <string name="update_release_notes">Ghi chú phát hành:</string>
     <string name="update_restarting_toast">Đang khởi động lại ứng dụng...</string>
     <string name="update_no_update_toast">Bạn đang sử dụng phiên bản mới nhất.</string>
     <string name="update_check_error_toast">Không thể kiểm tra bản cập nhật. Vui lòng kiểm tra kết nối mạng.</string>
+<string name="update_channel_unavailable">Bản cập nhật PurrWave chưa được thiết lập. Bản dựng này không tải bản cập nhật KittyTune.</string>
     <string name="update_success_title">Cài đặt bản cập nhật thành công</string>
     <string name="update_waiting_auth_btn">Đang chờ xác thực…</string>
     <string name="update_waiting_auth_step">Vui lòng xác nhận trong hộp thoại xác thực</string>
@@ -2271,7 +2272,7 @@
     <string name="listening_stats_streak">Ngày liên tiếp</string>
     <string name="listening_stats_active_days">Số ngày nghe nhạc: %1$d</string>
     <string name="listening_stats_since">%1$s – hôm nay</string>
-    <string name="zapret_sub">Vượt chặn: KittyTune kiểm tra dịch vụ nào bị chặn và thêm tên miền vào danh sách người dùng của zapret.</string>
+    <string name="zapret_sub">Vượt chặn: PurrWave kiểm tra dịch vụ nào bị chặn và thêm tên miền vào danh sách người dùng của zapret.</string>
     <string name="zapret_folder">Thư mục zapret</string>
     <string name="zapret_folder_none">Chưa chọn</string>
     <string name="zapret_detect">Tìm</string>
@@ -2289,7 +2290,7 @@
     <string name="zapret_add_blocked">Thêm bị chặn (%1$d)</string>
     <string name="zapret_added">Đã thêm %1$d tên miền. Khởi động lại zapret nếu cần.</string>
     <string name="zapret_nothing_to_add">Mọi thứ đã có trong danh sách</string>
-    <string name="zapret_own_title">Do KittyTune thêm</string>
+    <string name="zapret_own_title">Do PurrWave thêm</string>
     <string name="zapret_remove_own">Gỡ</string>
     <string name="storage_group_cache">Bộ nhớ đệm</string>
     <string name="storage_cache_audio">Lưu đệm bài đã nghe</string>
@@ -2309,7 +2310,7 @@
     <string name="storage_backup_restore">Khôi phục từ bản sao lưu</string>
     <string name="storage_backup_restore_sub">Đọc được cả bản sao lưu Android</string>
     <string name="storage_backup_done">Đã lưu: %1$s</string>
-    <string name="storage_backup_restored">Đã khôi phục. Khởi động lại KittyTune.</string>
+    <string name="storage_backup_restored">Đã khôi phục. Khởi động lại PurrWave.</string>
     <string name="storage_backup_failed">Thất bại: %1$s</string>
     <string name="sync_what_title">Đồng bộ gì</string>
     <string name="sync_listens_title">Lịch sử và thống kê nghe</string>
@@ -2341,7 +2342,7 @@
     <string name="player_button_miniplayer_desc">Chuyển sang cửa sổ phát thu nhỏ Picture-in-Picture</string>
     <string name="player_button_panel_desc">Mở bảng bên với chi tiết bài hát, lời nhạc và hiệu ứng</string>
     <string name="player_button_queue_desc">Truy cập trực tiếp vào danh sách phát tiếp theo</string>
-    <string name="player_button_devices_desc">Truy cập trực tiếp vào bảng thiết bị đã kết nối (KittyTune Connect)</string>
+    <string name="player_button_devices_desc">Truy cập trực tiếp vào bảng thiết bị đã kết nối (PurrWave Connect)</string>
     <string name="player_button_shuffle">Phát ngẫu nhiên</string>
     <string name="player_button_shuffle_desc">Bật hoặc tắt trộn bài hát</string>
     <string name="player_button_repeat">Lặp lại</string>
@@ -2513,7 +2514,7 @@
     <string name="share_link_shorten">Liên kết ngắn</string>
     <string name="share_link_shorten_desc">Liên kết on.soundcloud.com, giống ứng dụng SoundCloud</string>
     <string name="share_link_attach_name">Cho biết là tôi</string>
-    <string name="share_link_attach_name_desc">Người mở nó trong SoundCloud hoặc KittyTune sẽ thấy %1$s đã chia sẻ với họ</string>
+    <string name="share_link_attach_name_desc">Người mở nó trong SoundCloud hoặc PurrWave sẽ thấy %1$s đã chia sẻ với họ</string>
     <string name="share_link_attach_name_guest">Đăng nhập SoundCloud để gắn tên bạn vào liên kết</string>
     <string name="share_link_copy">Sao chép</string>
     <string name="settings_sharing_links">Liên kết chia sẻ</string>
@@ -2731,7 +2732,7 @@
     <string name="icon_by_artist">bởi %1$s</string>
     <string name="icon_name_england">Nước Anh</string>
     <string name="icon_name_scotland">Xcốt-len</string>
-    <string name="icon_name_default">KittyTune</string>
+    <string name="icon_name_default">PurrWave</string>
     <string name="icon_name_black">Đen</string>
     <string name="icon_name_blue">Xanh dương</string>
     <string name="icon_name_chrome">Chrome</string>
@@ -2805,7 +2806,7 @@
     <string name="recap_pause">Tạm dừng</string>
     <string name="recap_resume">Tiếp tục</string>
     <string name="recap_share">Chia sẻ</string>
-    <string name="recap_share_text">%1$s của tôi trên KittyTune</string>
+    <string name="recap_share_text">%1$s của tôi trên PurrWave</string>
     <string name="recap_replay">Xem lại</string>
     <string name="recap_play">Phát</string>
     <string name="recap_open_artist">Mở nghệ sĩ</string>
@@ -2861,7 +2862,7 @@
     <string name="recap_persona_devoted_desc">Hầu như ngày nào cũng có âm nhạc. Đó là một phần cuộc sống của bạn.</string>
     <string name="recap_persona_eclectic">Đa dạng</string>
     <string name="recap_persona_eclectic_desc">Mỗi thể loại một chút, bất cứ lúc nào. Không thể gò bó gu nhạc của bạn.</string>
-    <string name="recap_summary_brand">Tổng kết KittyTune</string>
+    <string name="recap_summary_brand">Tổng kết PurrWave</string>
 
     <!-- Music Passport -->
     <string name="passport_title">Hộ chiếu âm nhạc</string>
@@ -2986,7 +2987,7 @@
     <string name="pet_ivy_badge">Đã mở khóa easter egg</string>
     <string name="pet_ivy_title">Bạn đã tìm thấy Ivy!</string>
     <string name="pet_ivy_photo_desc">Ivy, chú mèo thật</string>
-    <string name="pet_ivy_body">Đây là Ivy, chú mèo của người tạo ra KittyTune. Giờ cậu ấy sống cả trong thế giới pixel, với ngoại hình thật và những khoảnh khắc riêng giữa các vì sao.</string>
+    <string name="pet_ivy_body">Đây là Ivy, chú mèo của người tạo ra PurrWave. Giờ cậu ấy sống cả trong thế giới pixel, với ngoại hình thật và những khoảnh khắc riêng giữa các vì sao.</string>
     <string name="pet_ivy_adopt">Nhận nuôi Ivy</string>
     <string name="pet_ivy_later">Để sau</string>
     <string name="pet_ivy_mode">Chế độ Ivy</string>
@@ -3162,7 +3163,7 @@
     <string name="pet_desk_float">Cửa sổ nổi</string>
     <string name="pet_desk_float_sub">Luôn ở trên cùng, đè lên các ứng dụng khác. Kéo đi bất cứ đâu trên màn hình</string>
     <string name="pet_desk_inside">Trong cửa sổ</string>
-    <string name="pet_desk_inside_sub">Bên trong cửa sổ KittyTune, không bao giờ đè lên ứng dụng khác. Nó không thể ra khỏi cửa sổ</string>
+    <string name="pet_desk_inside_sub">Bên trong cửa sổ PurrWave, không bao giờ đè lên ứng dụng khác. Nó không thể ra khỏi cửa sổ</string>
     <string name="pet_desk_inside_show">Hiện chú mèo trong cửa sổ</string>
     <string name="pet_desk_inside_show_sub">Kéo nó trong cửa sổ; nó dừng ở mép và không bao giờ ra ngoài</string>
     <string name="pet_bar_title">Trên thanh trình phát</string>
@@ -3214,40 +3215,40 @@
     <string name="pref_drm_log_desc">Xem chi tiết và sao chép</string>
     <string name="pref_drm_ok">Đã nạp CDM, nhạc được bảo vệ sẽ phát và tải được</string>
     <string name="pref_drm_failed">Chưa nạp CDM. Hãy cài Chrome, Chromium, Brave, Edge hoặc Firefox, hoặc tự chọn tệp</string>
-    <string name="pref_drm_hint">CDM đến từ một trình duyệt đã cài (Chrome, Chromium, Brave, Edge, Firefox, Opera) hoặc từ tệp bạn chọn bên dưới. KittyTune không bao giờ phân phối lại, nó dùng bản có sẵn trên máy.</string>
-    <string name="pref_drm_no_browser">KittyTune nạp Widevine CDM vào tiến trình của chính nó. Không trình duyệt ẩn, không WebView: đây là thứ giúp phát được nhạc SoundCloud được bảo vệ.</string>
+    <string name="pref_drm_hint">CDM đến từ một trình duyệt đã cài (Chrome, Chromium, Brave, Edge, Firefox, Opera) hoặc từ tệp bạn chọn bên dưới. PurrWave không bao giờ phân phối lại, nó dùng bản có sẵn trên máy.</string>
+    <string name="pref_drm_no_browser">PurrWave nạp Widevine CDM vào tiến trình của chính nó. Không trình duyệt ẩn, không WebView: đây là thứ giúp phát được nhạc SoundCloud được bảo vệ.</string>
     <string name="pref_drm_title_windows">Nhạc được bảo vệ</string>
     <string name="drm_info_open">Cách hoạt động</string>
     <string name="drm_info_how">Cách hoạt động</string>
     <string name="drm_info_found">Chúng tôi tìm ra thế nào</string>
     <string name="drm_wiz_how_nobrowser_title">Không có trình duyệt chạy nền</string>
-    <string name="drm_wiz_how_nobrowser">KittyTune không bao giờ mở trình duyệt: nó chỉ dùng mô-đun giải mã, không gì khác.</string>
+    <string name="drm_wiz_how_nobrowser">PurrWave không bao giờ mở trình duyệt: nó chỉ dùng mô-đun giải mã, không gì khác.</string>
     <string name="drm_wiz_start">Bắt đầu</string>
     <string name="drm_wiz_next">Tiếp</string>
     <string name="drm_wiz_finish">Xong</string>
     <string name="drm_wiz_intro_title">Một số bài bị khóa</string>
     <string name="drm_wiz_intro_body">SoundCloud bảo vệ một phần kho nhạc, chủ yếu là bài của các hãng lớn, bằng DRM: âm thanh được mã hóa và chỉ trình phát được SoundCloud công nhận mới nhận được khóa để giải mã.</string>
     <string name="drm_wiz_intro_without_title">Không có DRM thì không có bài đầy đủ</string>
-    <string name="drm_wiz_intro_without">Nếu không, KittyTune phải tìm các bài này ở nguồn khác hoặc chỉ phát được đoạn xem trước 30 giây.</string>
-    <string name="drm_wiz_how_title">KittyTune làm điều đó thế nào</string>
+    <string name="drm_wiz_intro_without">Nếu không, PurrWave phải tìm các bài này ở nguồn khác hoặc chỉ phát được đoạn xem trước 30 giây.</string>
+    <string name="drm_wiz_how_title">PurrWave làm điều đó thế nào</string>
     <string name="drm_wiz_how_license_title">Một giấy phép, như ứng dụng chính thức</string>
-    <string name="drm_wiz_how_license">Với mỗi bài được bảo vệ, KittyTune xin SoundCloud một giấy phép, giống hệt các ứng dụng của SoundCloud.</string>
+    <string name="drm_wiz_how_license">Với mỗi bài được bảo vệ, PurrWave xin SoundCloud một giấy phép, giống hệt các ứng dụng của SoundCloud.</string>
     <string name="drm_wiz_how_cdm_title">Một mô-đun giải mã</string>
-    <string name="drm_wiz_how_cdm">Giấy phép được giao cho CDM, mô-đun giải mã của trình duyệt hoặc của hệ thống. Nó giữ khóa: KittyTune không bao giờ thấy khóa.</string>
+    <string name="drm_wiz_how_cdm">Giấy phép được giao cho CDM, mô-đun giải mã của trình duyệt hoặc của hệ thống. Nó giữ khóa: PurrWave không bao giờ thấy khóa.</string>
     <string name="drm_wiz_how_fallback_title">Phương án dự phòng</string>
-    <string name="drm_wiz_how_fallback">Nếu một bài được bảo vệ không phát được, KittyTune chuyển sang các nguồn khác của bạn như trước.</string>
-    <string name="drm_wiz_how_windows">KittyTune chạy mô-đun Widevine Linux của Chrome trong tiến trình của chính nó, với bộ nạp viết riêng. Giấy phép quay về ứng dụng và ứng dụng tự giải mã từng đoạn, nhờ vậy bộ cân bằng, hiệu ứng và hình ảnh động cũng hoạt động với bản nhạc được bảo vệ.</string>
-    <string name="drm_wiz_how_desktop">Ở đây, KittyTune dùng Widevine CDM của trình duyệt (Chrome, Firefox, Brave…). Nó tự tìm.</string>
+    <string name="drm_wiz_how_fallback">Nếu một bài được bảo vệ không phát được, PurrWave chuyển sang các nguồn khác của bạn như trước.</string>
+    <string name="drm_wiz_how_windows">PurrWave chạy mô-đun Widevine Linux của Chrome trong tiến trình của chính nó, với bộ nạp viết riêng. Giấy phép quay về ứng dụng và ứng dụng tự giải mã từng đoạn, nhờ vậy bộ cân bằng, hiệu ứng và hình ảnh động cũng hoạt động với bản nhạc được bảo vệ.</string>
+    <string name="drm_wiz_how_desktop">Ở đây, PurrWave dùng Widevine CDM của trình duyệt (Chrome, Firefox, Brave…). Nó tự tìm.</string>
     <string name="drm_method_pro_light">Nhẹ: khoảng 60 MB trên đĩa, không máy ảo</string>
     <string name="drm_wiz_setup_start">Bắt đầu thiết lập</string>
     <string name="drm_wiz_setup_failed">Thiết lập thất bại ở bước “%1$s”.</string>
     <string name="drm_wiz_details_show">Hiện chi tiết</string>
     <string name="drm_wiz_details_hide">Ẩn chi tiết</string>
     <string name="drm_wiz_done_title">Đã sẵn sàng</string>
-    <string name="drm_wiz_done_desktop">KittyTune sẽ dùng CDM của trình duyệt. Hãy chạy thử để kiểm tra với một bài thật.</string>
+    <string name="drm_wiz_done_desktop">PurrWave sẽ dùng CDM của trình duyệt. Hãy chạy thử để kiểm tra với một bài thật.</string>
     <string name="drm_wiz_test">Kiểm tra ngay</string>
     <string name="drm_wiz_test_failed">Kiểm tra thất bại. Chi tiết bên dưới giải thích lý do.</string>
-    <string name="pref_drm_windows_intro">Trên Windows, KittyTune phát bản nhạc được bảo vệ bằng một phần duy nhất của Chrome: mô-đun Widevine của nó, do KittyTune tự chạy. Chrome không bao giờ khởi động và không có gì chạy nền. Mô-đun chỉ cài một lần; phần còn lại tự động.</string>
+    <string name="pref_drm_windows_intro">Trên Windows, PurrWave phát bản nhạc được bảo vệ bằng một phần duy nhất của Chrome: mô-đun Widevine của nó, do PurrWave tự chạy. Chrome không bao giờ khởi động và không có gì chạy nền. Mô-đun chỉ cài một lần; phần còn lại tự động.</string>
     <string name="pref_drm_group_method">Phương thức</string>
     <string name="pref_drm_group_help">Trợ giúp</string>
     <string name="pref_drm_tour_title">Chạy lại trình hướng dẫn</string>
@@ -3259,7 +3260,7 @@
     <string name="pref_drm_test_desc">Kiểm tra việc phát bằng một bài nhạc được bảo vệ thật</string>
     <string name="pref_drm_testing">Đang kiểm tra…</string>
     <string name="pref_drm_attempt_title">Thử phát nhạc được bảo vệ</string>
-    <string name="pref_drm_attempt_desc">Khi tắt, KittyTune chuyển thẳng sang các nguồn khác</string>
+    <string name="pref_drm_attempt_desc">Khi tắt, PurrWave chuyển thẳng sang các nguồn khác</string>
     <string name="pref_drm_windows_test_ok">Kiểm tra thành công, nhạc được bảo vệ phát được trên máy này</string>
     <string name="pref_drm_windows_test_failed">Kiểm tra thất bại, xem nhật ký bên dưới</string>
     <string name="drm_unavailable_toast_windows">Nhạc được bảo vệ: không khả dụng ở đây. Xem Cài đặt, Khác, Nhạc được bảo vệ</string>
@@ -3280,11 +3281,11 @@
     <!-- DRM: removing the WSL method -->
     <!-- DRM: protected tracks announcement and notices -->
     <string name="drm_method_native">Gốc</string>
-    <string name="drm_method_native_tagline">Mô-đun Widevine của Chrome, do KittyTune chạy</string>
+    <string name="drm_method_native_tagline">Mô-đun Widevine của Chrome, do PurrWave chạy</string>
     <string name="drm_method_pro_noreboot">Không cần quyền quản trị, không khởi động lại</string>
     <string name="drm_info_native_title">Mô-đun gốc, chi tiết</string>
-    <string name="drm_info_native_how">KittyTune nạp mô-đun Widevine Linux của Chrome vào chính tiến trình Windows của mình, bằng một bộ nạp viết riêng. Giấy phép quay về ứng dụng, và ứng dụng tự giải mã từng đoạn: bộ cân bằng, hiệu ứng, hình ảnh động và tải xuống đều chạy với bản nhạc được bảo vệ.</string>
-    <string name="drm_info_native_found">Mô-đun thuộc về Google nên không được đóng gói kèm: khi cài đặt, ứng dụng tải gói Chrome từ Google và lấy mô-đun ra. Nó nằm trong %LOCALAPPDATA%\KittyTune\cdm, khoảng 60 MB.</string>
+    <string name="drm_info_native_how">PurrWave nạp mô-đun Widevine Linux của Chrome vào chính tiến trình Windows của mình, bằng một bộ nạp viết riêng. Giấy phép quay về ứng dụng, và ứng dụng tự giải mã từng đoạn: bộ cân bằng, hiệu ứng, hình ảnh động và tải xuống đều chạy với bản nhạc được bảo vệ.</string>
+    <string name="drm_info_native_found">Mô-đun thuộc về Google nên không được đóng gói kèm: khi cài đặt, ứng dụng tải gói Chrome từ Google và lấy mô-đun ra. Nó nằm trong %LOCALAPPDATA%\PurrWave\cdm, khoảng 60 MB.</string>
     <string name="pref_drm_native_ready">Mô-đun đã cài và đang trả lời</string>
     <string name="pref_drm_native_not_set_up">Mô-đun chưa được cài</string>
     <string name="pref_drm_native_not_set_up_hint">Cài đặt sẽ tải mô-đun (khoảng 60 MB) và mất một phút. Không quyền quản trị, không khởi động lại, không máy ảo.</string>
@@ -3315,7 +3316,7 @@
     <string name="pref_drm_wsl_cleanup_partial">Xoá một phần: xem chi tiết</string>
     <string name="drm_method_pro_effects">Bộ cân bằng, hiệu ứng và hình ảnh động hoạt động với bản nhạc được bảo vệ</string>
     <string name="drm_method_pro_downloads">Có thể tải bản nhạc được bảo vệ và phát lại mà không cần mô-đun</string>
-    <string name="drm_method_native_claim">KittyTune chỉ dùng mô-đun Widevine của Chrome. Bản thân Chrome không bao giờ chạy: không cửa sổ, không tiến trình nền.</string>
+    <string name="drm_method_native_claim">PurrWave chỉ dùng mô-đun Widevine của Chrome. Bản thân Chrome không bao giờ chạy: không cửa sổ, không tiến trình nền.</string>
     <string name="drm_method_pro_chrome_module">Chỉ một mô-đun lấy từ Chrome, không gì khác</string>
     <string name="connect_relay_url_hint">https://relay.vidu.com</string>
     <string name="pref_drm_attempt_needs_module">Hãy cài mô-đun trước, dòng bên dưới làm việc đó</string>
@@ -3333,7 +3334,7 @@
     <string name="onboard_desktop_body">Chọn những gì ở lại bên bạn khi bạn làm việc khác.</string>
     <string name="onboard_discord_label">Discord</string>
     <string name="onboard_discord_title">Chia sẻ những giai điệu hay.</string>
-    <string name="onboard_discord_body">KittyTune hiển thị nội dung bạn đang nghe khi ứng dụng Discord trên máy tính đang mở. Bạn có thể tắt chia sẻ tại đây hoặc trong Cài đặt.</string>
+    <string name="onboard_discord_body">PurrWave hiển thị nội dung bạn đang nghe khi ứng dụng Discord trên máy tính đang mở. Bạn có thể tắt chia sẻ tại đây hoặc trong Cài đặt.</string>
     <string name="onboard_protected_label">Bài hát được bảo vệ</string>
     <string name="onboard_protected_title">Cài đặt tùy chọn</string>
     <string name="onboard_protected_body">Hầu hết bài hát phát được mà không cần cài gì. Phần này mang lại âm thanh gốc cho một số bài được bảo vệ.</string>
@@ -3350,10 +3351,10 @@
     <string name="onboard_skip">Để sau</string>
     <string name="onboard_finish">Bắt đầu nghe</string>
     <string name="onboard_background">Tiếp tục nghe khi đóng cửa sổ</string>
-    <string name="onboard_background_body">Giữ KittyTune chạy trong khay hệ thống thay vì thoát khi bạn đóng cửa sổ.</string>
+    <string name="onboard_background_body">Giữ PurrWave chạy trong khay hệ thống thay vì thoát khi bạn đóng cửa sổ.</string>
     <string name="onboard_library_label">Nhạc trên máy</string>
     <string name="onboard_library_title">Mang theo bộ sưu tập của bạn.</string>
-    <string name="onboard_library_body">Thêm các thư mục bạn muốn vào thư viện. KittyTune đọc tệp âm thanh trong những thư mục đã chọn. Bạn có thể bỏ qua bước này.</string>
+    <string name="onboard_library_body">Thêm các thư mục bạn muốn vào thư viện. PurrWave đọc tệp âm thanh trong những thư mục đã chọn. Bạn có thể bỏ qua bước này.</string>
     <string name="onboard_account_label">Tài khoản của bạn</string>
     <string name="onboard_account_title">Bạn muốn nghe theo cách nào?</string>
     <string name="onboard_account_body">Kết nối SoundCloud để truy cập bài đã thích và danh sách phát, hoặc nghe với tư cách khách. Bạn có thể kết nối tài khoản sau.</string>
@@ -3386,9 +3387,9 @@
     <!-- macOS menus and updates -->
     <string name="menu_go">Đi</string>
     <string name="menu_window">Cửa sổ</string>
-    <string name="update_aur_managed">KittyTune được cài từ AUR (%1$s): hãy cập nhật bằng trình hỗ trợ AUR, ví dụ yay -Syu.</string>
-    <string name="update_mac_manual">Mở ảnh đĩa và sao chép KittyTune vào thư mục Ứng dụng để hoàn tất cập nhật.</string>
-    <string name="update_mac_failed">KittyTune không thể cài đặt bản cập nhật. Mở nhật ký cập nhật để xem chi tiết.</string>
+    <string name="update_aur_managed">PurrWave được cài từ AUR (%1$s): hãy cập nhật bằng trình hỗ trợ AUR, ví dụ yay -Syu.</string>
+    <string name="update_mac_manual">Mở ảnh đĩa và sao chép PurrWave vào thư mục Ứng dụng để hoàn tất cập nhật.</string>
+    <string name="update_mac_failed">PurrWave không thể cài đặt bản cập nhật. Mở nhật ký cập nhật để xem chi tiết.</string>
     <string name="pref_pause_listen_history">Tạm dừng lịch sử nghe</string>
     <string name="pref_pause_listen_history_sub">Khi bật, mọi thứ bạn phát sẽ không được ghi lại</string>
     <string name="pref_pause_search_history">Tạm dừng lịch sử tìm kiếm</string>
@@ -3540,7 +3541,7 @@
     <string name="together_share_link">Chia sẻ liên kết</string>
     <string name="together_copy_link">Sao chép liên kết</string>
     <string name="together_link_copied">Đã sao chép liên kết mời</string>
-    <string name="together_share_message">Nghe nhạc trực tiếp cùng mình trên KittyTune! 🎧\n%1$s\nMã: %2$s</string>
+    <string name="together_share_message">Nghe nhạc trực tiếp cùng mình trên PurrWave! 🎧\n%1$s\nMã: %2$s</string>
     <string name="together_lock_controls">Chế độ chỉ nghe</string>
     <string name="together_lock_controls_desc">Ngăn người nghe tạm dừng, chuyển bài hoặc giành quyền điều khiển</string>
     <string name="together_listen_only_badge">Phiên chỉ nghe — người phát điều khiển nhạc</string>
@@ -3577,7 +3578,7 @@
     <string name="player_button_together_reactions_desc">Hiện nút cảm xúc trên thanh phát nhạc trong phiên Together</string>
     <string name="together_copy_code">Sao chép mã phiên</string>
     <string name="together_invite_qr">Mã QR mời tham gia Together</string>
-    <string name="together_invite_qr_instructions">Quét mã bằng máy ảnh, rồi nhấn Tham gia trong KittyTune.</string>
+    <string name="together_invite_qr_instructions">Quét mã bằng máy ảnh, rồi nhấn Tham gia trong PurrWave.</string>
     <string name="together_listener_joined">%1$s đã tham gia phiên Together của bạn</string>
     <string name="together_local_not_shareable">Không thể chia sẻ bài hát trên thiết bị</string>
     <string name="together_propose_playlist">Đề xuất danh sách phát trong Together</string>
@@ -3713,20 +3714,20 @@
     <string name="performance_preset_saver">Tiết kiệm tài nguyên</string>
     <string name="performance_preset_saver_sub">Bộ nhớ đệm nhỏ hơn giúp giảm mức sử dụng bộ nhớ và dung lượng ổ đĩa.</string>
     <string name="performance_preset_balanced">Cân bằng</string>
-    <string name="performance_preset_balanced_sub">Thiết lập mặc định của KittyTune cho nhu cầu hằng ngày.</string>
+    <string name="performance_preset_balanced_sub">Thiết lập mặc định của PurrWave cho nhu cầu hằng ngày.</string>
     <string name="performance_preset_smooth">Duyệt mượt mà</string>
     <string name="performance_preset_smooth_sub">Giữ sẵn nhiều ảnh bìa hơn khi bạn quay lại các trang đã xem. Dùng nhiều bộ nhớ và dung lượng ổ đĩa hơn.</string>
     <string name="performance_graphics">Đồ họa</string>
     <string name="performance_graphics_sub">Card đồ họa và hiệu ứng mượt hơn</string>
     <string name="performance_caches_sub">Ảnh bìa trong bộ nhớ, tài nguyên đồ họa và dung lượng ổ đĩa</string>
-    <string name="performance_restart">Khởi động lại KittyTune để áp dụng thay đổi.</string>
+    <string name="performance_restart">Khởi động lại PurrWave để áp dụng thay đổi.</string>
     <string name="performance_pending">Các thay đổi đang chờ khởi động lại.</string>
     <string name="performance_renderer">Chế độ hiển thị</string>
     <string name="performance_renderer_note">Giữ chế độ tự động trừ khi ứng dụng bị nhấp nháy hoặc gặp khó khăn khi mở.</string>
     <string name="performance_auto">Tự động</string>
     <string name="performance_software">Dùng bộ xử lý (chậm hơn)</string>
     <string name="performance_gpu">Card đồ họa</string>
-    <string name="performance_gpu_note">Chọn card ít tốn điện để kéo dài thời lượng pin hoặc card mạnh hơn để giao diện mượt hơn. Khởi động lại KittyTune để áp dụng thay đổi.</string>
+    <string name="performance_gpu_note">Chọn card ít tốn điện để kéo dài thời lượng pin hoặc card mạnh hơn để giao diện mượt hơn. Khởi động lại PurrWave để áp dụng thay đổi.</string>
     <string name="performance_integrated">Tiết kiệm pin</string>
     <string name="performance_discrete">Hiệu năng cao hơn</string>
     <string name="performance_vsync">Đồng bộ hiệu ứng với màn hình</string>
@@ -3738,7 +3739,7 @@
     <string name="performance_cache_note">Giới hạn cao hơn có thể giúp tải nhanh hơn khi quay lại các trang đã xem. Giới hạn thấp hơn giúp tiết kiệm bộ nhớ và dung lượng ổ đĩa. Bộ nhớ được cấp phát khi cần.</string>
     <string name="performance_reset">Khôi phục cài đặt hiệu năng</string>
     <string name="performance_windows_gpu">Chọn card đồ họa trong Windows</string>
-    <string name="performance_windows_gpu_note">Thêm KittyTune.exe rồi chọn card bạn muốn. Windows có thể ghi đè lựa chọn trong KittyTune.</string>
+    <string name="performance_windows_gpu_note">Thêm PurrWave.exe rồi chọn card bạn muốn. Windows có thể ghi đè lựa chọn trong PurrWave.</string>
     <string name="performance_windows_gpu_error">Không thể mở cài đặt đồ họa. Hãy mở thủ công Cài đặt, Hệ thống, Màn hình, Đồ họa.</string>
     <string name="arcade_title">Trò chơi</string>
     <string name="arcade_subtitle">Trò chơi nhỏ giữa hai bài hát</string>
@@ -3859,7 +3860,7 @@
     <string name="performance_in_use">Đang sử dụng: %s</string>
     <string name="performance_cpu">CPU (không dùng card đồ họa)</string>
     <string name="performance_unknown">Trình điều khiển không báo cáo</string>
-    <string name="performance_gpu_mismatch">KittyTune hiện không dùng card đồ họa đã chọn (%s). Hãy thử cài đặt đồ họa Windows bên dưới.</string>
+    <string name="performance_gpu_mismatch">PurrWave hiện không dùng card đồ họa đã chọn (%s). Hãy thử cài đặt đồ họa Windows bên dưới.</string>
     <string name="performance_named_gpu_note">Chọn card rồi khởi động lại. Trong chế độ tương thích, hãy chọn trong cài đặt Windows bên dưới.</string>
     <string name="performance_detection_failed">Không thể liệt kê card đồ họa. Dùng cài đặt đồ họa Windows bên dưới.</string>
     <string name="performance_gpu_missing">%s không khả dụng. Chọn card khác hoặc Tự động.</string>
@@ -4007,7 +4008,7 @@
     <string name="settings_cat_privacy">Quyền riêng tư</string>
     <string name="sc_telemetry_title">Dữ liệu đo lường SoundCloud</string>
     <string name="sc_telemetry_entry_sub">Chọn những gì gửi tới SoundCloud: lượt nghe, số phút, Wrapped</string>
-    <string name="sc_telemetry_intro">SoundCloud tạo lịch sử, thống kê nghe nhạc và Wrapped cuối năm của bạn từ các báo cáo nghe mà ứng dụng của họ gửi. KittyTune gửi đúng các báo cáo đó, cùng định dạng, để những gì bạn nghe ở đây cũng được tính ở đó. Ứng dụng chính thức còn báo cáo các lần chạm, màn hình bạn mở, tìm kiếm và quảng cáo bạn xem: KittyTune bỏ qua tất cả, vì không thứ nào trong đó được tính vào thống kê của bạn. Không có thông tin nào khác về bạn được gửi, và mỗi phần bên dưới đều có thể tắt.</string>
+    <string name="sc_telemetry_intro">SoundCloud tạo lịch sử, thống kê nghe nhạc và Wrapped cuối năm của bạn từ các báo cáo nghe mà ứng dụng của họ gửi. PurrWave gửi đúng các báo cáo đó, cùng định dạng, để những gì bạn nghe ở đây cũng được tính ở đó. Ứng dụng chính thức còn báo cáo các lần chạm, màn hình bạn mở, tìm kiếm và quảng cáo bạn xem: PurrWave bỏ qua tất cả, vì không thứ nào trong đó được tính vào thống kê của bạn. Không có thông tin nào khác về bạn được gửi, và mỗi phần bên dưới đều có thể tắt.</string>
     <string name="sc_telemetry_group_what">Những gì được chia sẻ</string>
     <string name="sc_telemetry_plays_title">Báo cáo lượt nghe cho SoundCloud</string>
     <string name="sc_telemetry_plays_sub">Lượt nghe, số phút đã nghe và lượt bỏ qua của các bài SoundCloud. Cần cho lịch sử, thống kê và Wrapped, đồng thời được tính vào lượt nghe của nghệ sĩ. Tắt: không gửi gì cả.</string>
@@ -4033,7 +4034,7 @@
     <string name="sc_telemetry_downloads_title">Bài hát đã tải xuống</string>
     <string name="sc_telemetry_downloads_sub">Báo cáo lượt nghe các bài đã tải xuống, giống ứng dụng chính thức khi nghe ngoại tuyến.</string>
     <string name="sc_telemetry_alt_title">Bài phát từ dịch vụ khác</string>
-    <string name="sc_telemetry_alt_sub">Các bài SoundCloud mà KittyTune phải phát từ YouTube hoặc dịch vụ khác vẫn được tính là lượt nghe SoundCloud.</string>
+    <string name="sc_telemetry_alt_sub">Các bài SoundCloud mà PurrWave phải phát từ YouTube hoặc dịch vụ khác vẫn được tính là lượt nghe SoundCloud.</string>
     <string name="sc_telemetry_previews_title">Bản xem trước và chế độ trailer</string>
     <string name="sc_telemetry_previews_sub">Báo cáo cả các đoạn ngắn phát trong chế độ trailer.</string>
     <string name="player_button_private_session_desc">Tạm dừng báo cáo lượt nghe cho SoundCloud cho đến khi bạn tắt hoặc khởi động lại ứng dụng.</string>
@@ -4064,8 +4065,8 @@
     <string name="detail_label">Hãng đĩa</string>
     <string name="detail_license">Giấy phép</string>
     <string name="detail_slow_sort_title">Vẫn đang sắp xếp…</string>
-    <string name="detail_slow_sort_playlists_body">SoundCloud không trả về danh sách phát được sắp xếp sẵn theo lượt thích nên KittyTune đang quét nhiều trang để đưa các danh sách phổ biến lên đầu (đã quét %1$d).</string>
-    <string name="detail_slow_sort_users_body">SoundCloud không trả về hồ sơ được sắp xếp sẵn theo người theo dõi nên KittyTune đang quét nhiều trang để đưa các tài khoản lớn lên đầu (đã quét %1$d).</string>
+    <string name="detail_slow_sort_playlists_body">SoundCloud không trả về danh sách phát được sắp xếp sẵn theo lượt thích nên PurrWave đang quét nhiều trang để đưa các danh sách phổ biến lên đầu (đã quét %1$d).</string>
+    <string name="detail_slow_sort_users_body">SoundCloud không trả về hồ sơ được sắp xếp sẵn theo người theo dõi nên PurrWave đang quét nhiều trang để đưa các tài khoản lớn lên đầu (đã quét %1$d).</string>
     <string name="detail_slow_sort_switch_recent">Chuyển sang gần đây</string>
     <string name="btn_playing">Đang phát</string>
     <string name="btn_resume">Tiếp tục</string>
@@ -4296,7 +4297,7 @@
     <string name="shortcut_section_volume">Âm lượng</string>
     <string name="shortcut_section_track">Bài hát</string>
     <string name="shortcut_section_navigation">Điều hướng</string>
-    <string name="shortcut_background_sub">Điều khiển phát nhạc khi KittyTune chạy nền</string>
+    <string name="shortcut_background_sub">Điều khiển phát nhạc khi PurrWave chạy nền</string>
     <plurals name="notifications_new_count">
         <item quantity="one">%1$d mới</item>
         <item quantity="other">%1$d mới</item>
@@ -4416,7 +4417,7 @@
     <string name="home_customizer_show">Hiện</string>
     <string name="home_customizer_forget">Xóa mục đã lưu</string>
     <string name="home_customizer_source_sc">SoundCloud</string>
-    <string name="home_customizer_source_app">KittyTune</string>
+    <string name="home_customizer_source_app">PurrWave</string>
     <string name="home_customizer_empty_now">Hiện đang trống</string>
     <string name="home_customizer_absent_now">SoundCloud hiện không trả về mục này</string>
     <string name="home_customizer_preview_label">Xem trước trực tiếp</string>
@@ -4444,7 +4445,7 @@
     <string name="home_customize_card_action">Tùy chỉnh</string>
     <string name="settings_experimental_title">Thử nghiệm</string>
     <string name="pref_playlist_overflow_parts">Danh sách phát hơn 500 bài</string>
-    <string name="pref_playlist_overflow_parts_sub">Quá 500 bài, phần còn lại vào danh sách liên kết "Tên (2)" mà KittyTune hiển thị như một</string>
+    <string name="pref_playlist_overflow_parts_sub">Quá 500 bài, phần còn lại vào danh sách liên kết "Tên (2)" mà PurrWave hiển thị như một</string>
     <plurals name="playlist_full_enable_parts">
         <item quantity="one">Danh sách này đã đầy: SoundCloud giữ 500 bài, nên %1$d bài chưa được thêm. Bật danh sách phát hơn 500 bài để tiếp tục thêm.</item>
         <item quantity="other">Danh sách này đã đầy: SoundCloud giữ 500 bài, nên %1$d bài chưa được thêm. Bật danh sách phát hơn 500 bài để tiếp tục thêm.</item>
@@ -4452,7 +4453,7 @@
     <string name="playlist_full_enable_parts_action">Bật</string>
     <string name="playlist_spilled_to_part">Đã thêm vào "%1$s" trên SoundCloud</string>
     <string name="linked_playlists_title">Danh sách liên kết</string>
-    <string name="linked_playlists_desc">Các danh sách liên kết hiển thị như một ở đây và trên KittyTune Android. Trên SoundCloud chúng vẫn riêng biệt, và liên kết chia sẻ mở danh sách đầu tiên.</string>
+    <string name="linked_playlists_desc">Các danh sách liên kết hiển thị như một ở đây và trên PurrWave Android. Trên SoundCloud chúng vẫn riêng biệt, và liên kết chia sẻ mở danh sách đầu tiên.</string>
     <string name="linked_playlists_failed">SoundCloud không nhận thay đổi. Hãy thử lại.</string>
     <string name="linked_playlists_parts">Các phần của danh sách này</string>
     <string name="linked_playlists_add">Liên kết một danh sách làm phần tiếp theo</string>
@@ -4504,7 +4505,7 @@
     <string name="theme_import">Nhập</string>
     <string name="theme_export">Xuất thành tệp</string>
     <string name="theme_update_saved">Thay bằng giao diện hiện tại</string>
-    <string name="theme_rejected">Tệp này không phải chủ đề KittyTune</string>
+    <string name="theme_rejected">Tệp này không phải chủ đề PurrWave</string>
     <string name="theme_save_failed">Không thể lưu chủ đề</string>
     <string name="theme_delete_title">Xóa \"%1$s\"?</string>
     <string name="theme_delete_text">Chủ đề sẽ bị xóa hẳn khỏi danh sách. Giao diện hiện tại không thay đổi.</string>
@@ -4561,7 +4562,7 @@
     <string name="translation_key_remove">Xóa</string>
     <string name="translation_signin">Đăng nhập OpenRouter</string>
     <string name="translation_signin_sub">Không cần tự tạo khóa</string>
-    <string name="translation_signin_steps">1. Mở OpenRouter và cho phép KittyTune.\n2. Sao chép mã được hiển thị.\n3. Dán vào đây trong vòng mười phút.</string>
+    <string name="translation_signin_steps">1. Mở OpenRouter và cho phép PurrWave.\n2. Sao chép mã được hiển thị.\n3. Dán vào đây trong vòng mười phút.</string>
     <string name="translation_signin_open">Mở OpenRouter</string>
     <string name="translation_signin_code">Mã</string>
     <string name="translation_signin_confirm">Đăng nhập</string>
@@ -4693,7 +4694,7 @@
     <string name="support_other_amount">Số tiền khác</string>
     <string name="support_between">Từ %1$s đến %2$s</string>
     <string name="support_pay">Tiếp tục thanh toán</string>
-    <string name="support_page_note">Bạn thanh toán trên trang của SoundCloud trong trình duyệt. KittyTune không bao giờ thấy thẻ của bạn.</string>
+    <string name="support_page_note">Bạn thanh toán trên trang của SoundCloud trong trình duyệt. PurrWave không bao giờ thấy thẻ của bạn.</string>
     <string name="support_thanks">Cảm ơn bạn đã ủng hộ nghệ sĩ</string>
     <string name="support_not_paid">Thanh toán không thành công</string>
     <string name="support_unchecked">Không thể kiểm tra thanh toán với SoundCloud</string>
@@ -4753,7 +4754,7 @@
     <string name="alarm_source_likes_sub">Những bài bạn thích</string>
     <string name="alarm_source_downloads_sub">Reo không cần internet</string>
     <string name="alarm_source_chime">Chuông</string>
-    <string name="alarm_source_chime_sub">Âm thanh riêng của KittyTune</string>
+    <string name="alarm_source_chime_sub">Âm thanh riêng của PurrWave</string>
     <string name="alarm_search_music">Tìm playlist và bài hát</string>
     <string name="alarm_playlists">Playlist</string>
     <string name="alarm_songs">Bài hát</string>
@@ -4789,15 +4790,15 @@
     <string name="alarm_paused_until">Tạm dừng, lại: %1$s</string>
     <string name="alarm_deleted">Đã xóa báo thức %1$s</string>
     <string name="alarm_undo">Hoàn tác</string>
-    <string name="alarm_missed_off">Thiết bị đã tắt hoặc KittyTune đã bị dừng.</string>
+    <string name="alarm_missed_off">Thiết bị đã tắt hoặc PurrWave đã bị dừng.</string>
     <string name="alarm_missed_unanswered">Đã reo %1$d phút mà không có phản hồi.</string>
     <string name="alarm_wake_computer">Đánh thức máy tính này</string>
-    <string name="alarm_wake_computer_text">Đánh thức máy khỏi chế độ ngủ và mở KittyTune trước một phút. Hãy để máy ngủ thay vì tắt: máy đã tắt thì không thể đổ chuông.</string>
+    <string name="alarm_wake_computer_text">Đánh thức máy khỏi chế độ ngủ và mở PurrWave trước một phút. Hãy để máy ngủ thay vì tắt: máy đã tắt thì không thể đổ chuông.</string>
     <string name="alarm_wake_blocked_title">Máy tính này sẽ không tự thức dậy</string>
     <string name="alarm_wake_blocked_text">Cài đặt của máy không cho ứng dụng đánh thức. Hãy cho phép, hoặc để máy bật.</string>
     <string name="alarm_wake_refused_text">Hệ thống từ chối đánh thức máy cho báo thức. Hãy để máy bật.</string>
     <string name="alarm_allow">Cho phép</string>
-    <string name="alarm_tray_title">KittyTune vẫn đang chạy</string>
+    <string name="alarm_tray_title">PurrWave vẫn đang chạy</string>
     <string name="alarm_tray_text">Ứng dụng chờ báo thức của bạn ở khay hệ thống: %1$s</string>
     <string name="fluid_scene">Cảnh nền</string>
     <string name="fluid_scene_mesh">Bìa tan chảy</string>
@@ -5074,7 +5075,7 @@
     <string name="studio_change_refused">SoundCloud từ chối thay đổi với một số bài hát: %1$d</string>
     <string name="studio_select_all">Chọn tất cả</string>
     <string name="studio_selected_count">Đã chọn %1$d</string>
-    <string name="studio_delete_kept">KittyTune giữ lại thông tin và ảnh bìa trên thiết bị này khi có thể, nhưng không giữ âm thanh.</string>
+    <string name="studio_delete_kept">PurrWave giữ lại thông tin và ảnh bìa trên thiết bị này khi có thể, nhưng không giữ âm thanh.</string>
     <string name="studio_deleted_title">Bài hát đã xóa</string>
     <string name="studio_deleted_hint">Thông tin được giữ trên thiết bị này. Để tải lại chỉ cần tệp âm thanh.</string>
     <string name="studio_deleted_reuse">Tải lên lại</string>
@@ -5169,7 +5170,7 @@
     <string name="support_format_standard_sub">Tệp MP3 nhẹ, phát được ở mọi nơi</string>
     <string name="support_preparing">SoundCloud đang chuẩn bị tệp, có thể mất một phút</string>
     <string name="support_also_sold">Nghệ sĩ này còn bán</string>
-    <string name="support_honest_note">Nghệ sĩ đã chọn các liên kết này. KittyTune không nhận được gì từ chúng.</string>
+    <string name="support_honest_note">Nghệ sĩ đã chọn các liên kết này. PurrWave không nhận được gì từ chúng.</string>
     <string name="purchases_title">Đã mua</string>
     <string name="support_link_title">Liên kết của nghệ sĩ</string>
     <string name="support_buy_original">Bạn nhận tệp gốc của %1$s với chất lượng đầy đủ và ủng hộ trực tiếp nghệ sĩ. Tệp là của bạn mãi mãi.</string>
@@ -5212,7 +5213,7 @@
     <string name="scacc_email_resend">Chưa xác nhận: nhấp để nhận lại email xác nhận</string>
     <string name="scacc_group_account">Tài khoản</string>
     <string name="scacc_delete_title">Xóa tài khoản SoundCloud của tôi</string>
-    <string name="scacc_delete_sub">Vĩnh viễn, không chỉ trong KittyTune</string>
+    <string name="scacc_delete_sub">Vĩnh viễn, không chỉ trong PurrWave</string>
     <string name="scacc_delete_msg">Tài khoản, bài hát, bình luận và thống kê của bạn sẽ bị xóa khỏi SoundCloud. Không thể hoàn tác.</string>
     <string name="scacc_delete_type">Nhập %1$s để xác nhận</string>
     <string name="scacc_delete_action">Xóa vĩnh viễn</string>
@@ -5267,11 +5268,11 @@
     <string name="account_label_consumer_sub">Gói Người nghe / Phổ thông</string>
     <string name="account_status_active">Đang kích hoạt</string>
     <string name="account_stat_quota">Hạn mức tải lên</string>
-    <string name="scacc_delete_here">Sau đó KittyTune sẽ đăng xuất. Các bản tải xuống và danh sách phát tạo ở đây vẫn còn trên thiết bị này.</string>
+    <string name="scacc_delete_here">Sau đó PurrWave sẽ đăng xuất. Các bản tải xuống và danh sách phát tạo ở đây vẫn còn trên thiết bị này.</string>
     <string name="scacc_delete_subscribed">Bạn đang có gói đăng ký. Hãy hủy gói trước.</string>
     <string name="scacc_delete_unknown">Không kết nối được SoundCloud nên chưa rõ tài khoản đã bị xóa hay chưa. Kiểm tra mạng rồi thử lại.</string>
     <string name="scacc_deleted_title">Đã xóa tài khoản SoundCloud của bạn</string>
-    <string name="scacc_deleted_msg">Bạn đã đăng xuất khỏi KittyTune. Các bản tải xuống và danh sách phát tạo ở đây vẫn còn trên thiết bị. Bạn có thể tiếp tục với tư cách khách hoặc dùng tài khoản khác.</string>
+    <string name="scacc_deleted_msg">Bạn đã đăng xuất khỏi PurrWave. Các bản tải xuống và danh sách phát tạo ở đây vẫn còn trên thiết bị. Bạn có thể tiếp tục với tư cách khách hoặc dùng tài khoản khác.</string>
     <string name="release_upcoming">Sắp ra mắt</string>
     <string name="release_latest">Bản phát hành mới nhất</string>
     <string name="release_album_in">Album ra mắt sau</string>

@@ -231,7 +231,7 @@ class MusicPassportViewModel(private val initialUser: User? = null) : ViewModel(
             val date = if (unlockedAt > 0L) {
                 Instant.ofEpochMilli(unlockedAt).atZone(zone).format(format).uppercase(Locale.ENGLISH)
             } else {
-                "KITTYTUNE"
+                "PURRWAVE"
             }
             Triple(def.xpReward, str(def.titleKey), date)
         }

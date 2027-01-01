@@ -1,17 +1,28 @@
 <p align="center">
-  <a href="https://github.com/alan7383/KittyTuneDesktop/releases/latest">
+  <a href="https://github.com/mpOO00/PurrWave/releases/latest">
     <img src=".github/release-notes/banner-2.3.0.png" width="900" alt="KittyTune 2.3 release banner">
   </a>
 </p>
+
+> **PurrWave** — это форк [KittyTune Desktop](https://github.com/alan7383/KittyTuneDesktop) (GPL-3.0, автор alananasss).
+> Репозиторий форка: [mpOO00/PurrWave](https://github.com/mpOO00/PurrWave). Форк переименован, получил свою палитру
+> и идентичность (папки данных, установщик, AUMID/MPRIS), а встроенные обновления привязаны к релизам форка.
+> Все заслуги за исходный проект — у его автора; PurrWave распространяется под той же лицензией GPL-3.0,
+> изменения и планы перечислены в [ROADMAP.md](ROADMAP.md).
+>
+> **PurrWave** is a community fork of [KittyTune Desktop](https://github.com/alan7383/KittyTuneDesktop) (GPL-3.0) by alananasss.
+> Fork repository: [mpOO00/PurrWave](https://github.com/mpOO00/PurrWave). It ships its own name, palette and identity
+> (data folders, installer, AUMID/MPRIS) and updates from its own releases. All credit for the original project goes
+> to its author; see [ROADMAP.md](ROADMAP.md) for the plan.
 
 # KittyTune Desktop
 
 Hi! KittyTune is a free, open-source music player for **SoundCloud**, made for Windows, macOS, and Linux. Sign in and your likes, playlists, and the artists you follow are all there!
 
 <p align="center">
-  <a href="https://github.com/alan7383/KittyTuneDesktop/releases/latest"><img src="images/readme-download-windows.png" width="32%" alt="Download for Windows: MSI or portable ZIP"></a>
-  <a href="https://github.com/alan7383/KittyTuneDesktop/releases/latest"><img src="images/readme-download-macos.png" width="32%" alt="Download for macOS: DMG for Intel or Apple silicon"></a>
-  <a href="https://github.com/alan7383/KittyTuneDesktop/releases/latest"><img src="images/readme-download-linux.png" width="32%" alt="Download for Linux: AppImage, deb, rpm, AUR, or Nix"></a>
+  <a href="https://github.com/mpOO00/PurrWave/releases/latest"><img src="images/readme-download-windows.png" width="32%" alt="Download for Windows: MSI or portable ZIP"></a>
+  <a href="https://github.com/mpOO00/PurrWave/releases/latest"><img src="images/readme-download-macos.png" width="32%" alt="Download for macOS: DMG for Intel or Apple silicon"></a>
+  <a href="https://github.com/mpOO00/PurrWave/releases/latest"><img src="images/readme-download-linux.png" width="32%" alt="Download for Linux: AppImage, deb, rpm, AUR, or Nix"></a>
 </p>
 
 <p align="center">
@@ -125,7 +136,7 @@ I measured this on my own Windows 11 PC, so your numbers may differ. Chrome's fi
 
 ## Installation
 
-Grab the file for your system and CPU from the [latest release](https://github.com/alan7383/KittyTuneDesktop/releases/latest).
+Grab the file for your system and CPU from the [latest release](https://github.com/mpOO00/PurrWave/releases/latest).
 
 | Platform | Packages |
 | :--- | :--- |

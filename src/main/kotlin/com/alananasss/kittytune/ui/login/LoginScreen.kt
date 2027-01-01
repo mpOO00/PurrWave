@@ -183,10 +183,10 @@ private fun LoginAttempt(onLoginSuccess: () -> Unit, onBackClick: () -> Unit, on
 
                         val mimeDir = java.io.File(System.getProperty("user.home"), ".local/share/applications")
                         mimeDir.mkdirs()
-                        val targetDesktop = java.io.File(mimeDir, "kittytune-sc.desktop")
+                        val targetDesktop = java.io.File(mimeDir, "purrwave-sc.desktop")
                         targetDesktop.writeText(buildString {
                             append("[Desktop Entry]\n")
-                            append("Name=KittyTune SC Auth\n")
+                            append("Name=PurrWave SC Auth\n")
                             append("Exec=${shellFile.absolutePath} %u\n")
                             append("Type=Application\n")
                             append("NoDisplay=true\n")
@@ -194,7 +194,7 @@ private fun LoginAttempt(onLoginSuccess: () -> Unit, onBackClick: () -> Unit, on
                             append("Terminal=false\n")
                         })
 
-                        Runtime.getRuntime().exec(arrayOf("xdg-mime", "default", "kittytune-sc.desktop", "x-scheme-handler/sc")).waitFor()
+                        Runtime.getRuntime().exec(arrayOf("xdg-mime", "default", "purrwave-sc.desktop", "x-scheme-handler/sc")).waitFor()
                         Runtime.getRuntime().exec(arrayOf("update-desktop-database", mimeDir.absolutePath)).waitFor()
 
                         println("Successfully registered sc:// protocol handler for Linux")

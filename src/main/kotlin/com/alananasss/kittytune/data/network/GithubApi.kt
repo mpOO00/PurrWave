@@ -1,12 +1,14 @@
 package com.alananasss.kittytune.data.network
 
 import com.alananasss.kittytune.BuildConfig
+import com.alananasss.kittytune.core.Brand
 import com.google.gson.annotations.SerializedName
 import okhttp3.OkHttpClient
 import okhttp3.Interceptor
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 import retrofit2.http.GET
+import retrofit2.http.Path
 
 data class GithubRelease(
     @SerializedName("tag_name") val tagName: String? = null,
@@ -24,8 +26,8 @@ data class GithubRelease(
 
     val releaseUrl: String
         get() = htmlUrl?.takeIf { it.isNotBlank() }
-            ?: tagName?.let { "https://github.com/alan7383/KittyTuneDesktop/releases/tag/$it" }
-            ?: "https://github.com/alan7383/KittyTuneDesktop/releases"
+            ?: tagName?.let { "${Brand.UPSTREAM_URL}/releases/tag/$it" }
+            ?: Brand.releasesUrl
 }
 
 data class GithubAsset(
@@ -37,16 +39,16 @@ data class GithubAsset(
 )
 
 interface GithubApiService {
-    @GET("repos/alan7383/KittyTuneDesktop/releases/latest")
-    suspend fun getLatestRelease(): GithubRelease
+    @GET("repos/{repo}/releases/latest")
+    suspend fun getLatestRelease(@Path(value = "repo", encoded = true) repo: String): GithubRelease
 
     /**
      * Every recent release, newest first. GitHub's "latest" flag stays on the 1.9 JVM bridge, so that 1.8 and
      * older (which only read /latest) go through it before reaching 2.x: the native line must therefore pick
      * its own newest release from this list, or it would never see 2.0.1.
      */
-    @GET("repos/alan7383/KittyTuneDesktop/releases?per_page=30")
-    suspend fun getReleases(): List<GithubRelease>
+    @GET("repos/{repo}/releases?per_page=30")
+    suspend fun getReleases(@Path(value = "repo", encoded = true) repo: String): List<GithubRelease>
 }
 
 object GithubClient {

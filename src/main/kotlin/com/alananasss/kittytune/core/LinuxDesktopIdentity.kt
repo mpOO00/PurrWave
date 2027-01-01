@@ -4,12 +4,12 @@ import java.io.File
 
 /** One name for WM_CLASS, desktop ID and icon lookup; no `kitty-*` theme fallback. */
 internal object LinuxDesktopIdentity {
-    const val APP_ID = "kittytune"
+    const val APP_ID = "purrwave"
     const val DESKTOP_FILE = "$APP_ID.desktop"
-    private val legacyNames = setOf("kitty-tune.desktop", "com-alananasss-kittytune-MainKt.desktop")
+    private val legacyNames = setOf("kittytune.desktop", "kitty-tune.desktop", "com-alananasss-kittytune-MainKt.desktop")
 
     fun isLauncher(file: File): Boolean = runCatching {
-        file.extension == "desktop" && file.readLines().any { it == "Name=KittyTune" }
+        file.extension == "desktop" && file.readLines().any { it == "Name=PurrWave" || it == "Name=KittyTune" }
     }.getOrDefault(false)
 
     /** Keep old launch URLs usable, but expose only the canonical launcher in menus. */
@@ -20,7 +20,7 @@ internal object LinuxDesktopIdentity {
         val template = canonical.takeIf(::isLauncher)
             ?: local.firstOrNull { !it.readText().contains("NoDisplay=true") } ?: local.firstOrNull()
             ?: installed.firstOrNull(::isLauncher)
-        val base = template?.readText() ?: "[Desktop Entry]\nName=KittyTune\nType=Application\nTerminal=false\n"
+        val base = template?.readText() ?: "[Desktop Entry]\nName=PurrWave\nType=Application\nTerminal=false\n"
         val content = updateEntry(base, fallbackExec, variant, hidden = false)
         write(canonical, content)
         val aliases = (installed + local).filter(::isLauncher).map { it.name }.toSet() + legacyNames

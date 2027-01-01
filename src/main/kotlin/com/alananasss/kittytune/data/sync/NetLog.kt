@@ -33,7 +33,7 @@ object NetLog {
     /** The log as text, with what is needed to read it (version and platform first). */
     @Synchronized
     fun dump(): String = buildString {
-        appendLine("KittyTune ${com.alananasss.kittytune.BuildConfig.VERSION_NAME} (desktop, ${System.getProperty("os.name")} ${System.getProperty("os.version")})")
+        appendLine("PurrWave ${com.alananasss.kittytune.BuildConfig.VERSION_NAME} (desktop, ${System.getProperty("os.name")} ${System.getProperty("os.version")})")
         appendLine("Sync listener: ${if (SyncService.isRunning) "on, port ${SyncService.port}" else "off"}; paired devices: ${SyncPeers.all().size}")
         appendLine("Local addresses: ${runCatching { SyncService.rankedCandidateAddresses().joinToString() }.getOrDefault("?")}")
         appendLine()

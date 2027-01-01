@@ -127,8 +127,8 @@ object FloatingWindowCompat {
             if (!dir.exists()) continue
             val profilesDir = File(dir, "Profiles")
             val templatesDir = File(dir, "ProfileTemplates")
-            val profileFile = File(profilesDir, "KittyTune.exe.cfg")
-            val templateFile = File(templatesDir, "KittyTune.exe.cfg")
+            val profileFile = File(profilesDir, "PurrWave.exe.cfg")
+            val templateFile = File(templatesDir, "PurrWave.exe.cfg")
 
             // If profile is missing in Profiles directory, attempt to deploy it
             if (profilesDir.exists() && !profileFile.exists()) {

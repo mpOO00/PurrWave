@@ -163,6 +163,6 @@ object BackupManager {
 
     fun getBackupFileName(): String {
         val date = SimpleDateFormat("yyyyMMdd_HHmm", Locale.getDefault()).format(Date())
-        return "KittyTune_Backup_$date.backup"
+        return "PurrWave_Backup_$date.backup"
     }
 }

@@ -32,11 +32,11 @@ class LinuxDesktopIdentityTest {
             }
             val originalAuth = auth.readText()
             LinuxDesktopIdentity.install(apps, emptyList(), "fallback", "sunset")
-            val canonical = File(apps, "kittytune.desktop")
+            val canonical = File(apps, "purrwave.desktop")
             val text = canonical.readText()
             assertTrue(text.contains("Exec=/custom/KittyTune --flag %U"))
-            assertTrue(text.contains("StartupWMClass=kittytune\n"))
-            assertTrue(text.contains("Icon=kittytune-sunset\n"))
+            assertTrue(text.contains("StartupWMClass=purrwave\n"))
+            assertTrue(text.contains("Icon=purrwave-sunset\n"))
             assertTrue(text.contains("MimeType=audio/flac;"))
             assertTrue(text.contains("Custom;"))
             assertTrue(text.contains("[Desktop Action Play]\nName=Play\nExec=/custom/KittyTune --play\nIcon=media-playback-start"))
@@ -45,11 +45,11 @@ class LinuxDesktopIdentityTest {
             assertEquals(originalAuth, auth.readText())
             val visible = apps.listFiles()!!.filter(LinuxDesktopIdentity::isLauncher)
                 .filter { !it.readText().contains("NoDisplay=true") }
-            assertEquals(listOf("kittytune.desktop"), visible.map { it.name })
+            assertEquals(listOf("purrwave.desktop"), visible.map { it.name })
             LinuxDesktopIdentity.install(apps, emptyList(), "other", "sunset")
             assertEquals(text, canonical.readText(), "Migration must be idempotent")
             LinuxDesktopIdentity.install(apps, emptyList(), "other", "blue")
-            assertTrue(canonical.readText().contains("Icon=kittytune-blue"))
+            assertTrue(canonical.readText().contains("Icon=purrwave-blue"))
         } finally { root.deleteRecursively() }
     }
 
@@ -64,9 +64,9 @@ class LinuxDesktopIdentityTest {
             val apps = File(root, "user/applications")
             LinuxDesktopIdentity.install(apps, listOf(installed), "fallback", "default")
             assertEquals(original, installed.readText())
-            assertTrue(File(apps, "kittytune.desktop").readText().contains("Exec=/opt/kitty-tune/bin/KittyTune %U"))
+            assertTrue(File(apps, "purrwave.desktop").readText().contains("Exec=/opt/kitty-tune/bin/KittyTune %U"))
             assertTrue(File(apps, installed.name).readText().contains("NoDisplay=true"))
-            assertFalse(File(apps, "kittytune.desktop").readText().contains("NoDisplay=true"))
+            assertFalse(File(apps, "purrwave.desktop").readText().contains("NoDisplay=true"))
         } finally { root.deleteRecursively() }
     }
     @Test
@@ -82,9 +82,9 @@ class LinuxDesktopIdentityTest {
             val icons = File(data, "icons/hicolor/96x96/apps").apply { mkdirs() }
             val source = checkNotNull(com.alananasss.kittytune.core.IconEncoders.decodeSkia(checkNotNull(javaClass.getResource("/icons/kittytune.png")).readBytes()))
             val scaled = com.alananasss.kittytune.core.IconEncoders.scaled(source, 96)
-            val expected = File(icons, "kittytune.png")
+            val expected = File(icons, "purrwave.png")
             expected.writeBytes(com.alananasss.kittytune.core.IconEncoders.png(scaled))
-            expected.copyTo(File(icons, "kittytune-default.png"))
+            expected.copyTo(File(icons, "purrwave-default.png"))
             val qml = File(root, "shell.qml").apply {
                 writeText(checkNotNull(this@LinuxDesktopIdentityTest.javaClass.getResource("/mpris/desktop-icon.qml")).readText())
             }

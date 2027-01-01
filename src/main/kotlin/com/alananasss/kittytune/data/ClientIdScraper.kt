@@ -46,7 +46,7 @@ object ClientIdScraper {
         }
 
         val scraped = scrape()
-        println("KittyTune: scraped SoundCloud client_id = $scraped")
+        println("PurrWave: scraped SoundCloud client_id = $scraped")
         if (scraped == null) return@withContext null
         Config.updateClientId(scraped)
         SessionManager.onClientIdCaptured(scraped)

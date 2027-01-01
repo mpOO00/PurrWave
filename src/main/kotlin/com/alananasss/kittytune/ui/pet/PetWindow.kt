@@ -164,7 +164,7 @@ fun PetDesktopWindow(
         transparent = !compat,
         // Bounded resize grip below: GTK/Wayland expands a resizable utility window to its max size on map.
         resizable = !isLinux,
-        title = "KittyTune Kitty pet",
+        title = "PurrWave Kitty pet",
     ) {
         // A floating tool from creation (hiddenFromDock), so it is shown at once.
         LaunchedEffect(window) { windowReady = true }

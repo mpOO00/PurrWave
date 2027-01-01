@@ -141,7 +141,7 @@ object MemoryDiagnostics {
 
     private fun header(): String = buildString {
         appendLine("=".repeat(78))
-        appendLine("KittyTune memory diagnostics")
+        appendLine("PurrWave memory diagnostics")
         appendLine("started      ${stamp.format(Date())}")
         appendLine("version      ${com.alananasss.kittytune.BuildConfig.VERSION_NAME}")
         appendLine("os           ${System.getProperty("os.name")} ${System.getProperty("os.version")} ${System.getProperty("os.arch")}")
@@ -297,7 +297,7 @@ object MemoryDiagnostics {
             // because our objects are large and few where theirs are small and many (issue #33).
             val ours = lines.filter { it.contains(APP_PACKAGE) }
             appendLine()
-            appendLine("Of those, KittyTune's own classes:")
+            appendLine("Of those, PurrWave's own classes:")
             if (ours.isEmpty()) appendLine(" (none in the histogram)")
             else ours.take(APP_HISTOGRAM_LINES).forEach { appendLine(it) }
         }

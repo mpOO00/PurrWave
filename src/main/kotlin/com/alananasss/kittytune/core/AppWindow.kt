@@ -62,7 +62,7 @@ private const val NATIVE_CAPTION = WS_CAPTION or WS_SYSMENU or WS_MINIMIZEBOX or
  *
  * Tao creates undecorated windows with WS_CAPTION and hides the title bar by drawing over it. When such a window
  * is activated (a click, the start of a drag) Windows repaints its own non-client area first, and the classic
- * caption ("KittyTune Mini Player" and its close box) shows for a moment. A popup-style window has no caption
+ * caption ("PurrWave Mini Player" and its close box) shows for a moment. A popup-style window has no caption
  * for Windows to paint, and dragging by HTCAPTION hit-tests still works on it.
  */
 fun NucleusWindow.removeNativeCaption() {

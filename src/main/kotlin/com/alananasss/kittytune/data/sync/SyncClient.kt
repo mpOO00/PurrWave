@@ -276,7 +276,7 @@ object SyncClient {
     private fun describeFor(t: Throwable, peer: PairingPayload): String = when (t) {
         is java.net.SocketTimeoutException, is java.net.ConnectException ->
             "No answer from ${peer.host}:${peer.port}. Check that the other device is running " +
-                "KittyTune with connections accepted, and that ports 47653 and 47654 are allowed in your firewall."
+                "PurrWave with connections accepted, and that ports 47653 and 47654 are allowed in your firewall."
 
         is java.net.UnknownHostException, is java.net.NoRouteToHostException ->
             "${peer.host} is not on this network."

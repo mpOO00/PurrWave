@@ -194,8 +194,8 @@ class MprisServiceTest {
             ),
             all.keys,
         )
-        assertEquals("KittyTune", all.getValue("Identity").value)
-        assertEquals("kittytune", all.getValue("DesktopEntry").value)
+        assertEquals("PurrWave", all.getValue("Identity").value)
+        assertEquals("purrwave", all.getValue("DesktopEntry").value)
         assertEquals(false, all.getValue("CanQuit").value)
         assertEquals(false, all.getValue("CanSetFullscreen").value)
         assertEquals(false, all.getValue("Fullscreen").value)
@@ -277,7 +277,7 @@ class MprisServiceTest {
         val artwork = java.io.File(java.net.URI(metaValue(meta, "mpris:artUrl") as String))
         assertTrue(artwork.isFile)
         assertTrue(javax.imageio.ImageIO.read(artwork) != null)
-        assertEquals("kittytune.png", artwork.name)
+        assertEquals("purrwave.png", artwork.name)
     }
 
     @Test
@@ -673,8 +673,8 @@ class MprisServiceTest {
                             root.check(controller.isMusicPlayer(p) && controller.tierOf(p) === 1, "ii music priority: " + controller.playerNames(p) + " categories=" + JSON.stringify(DesktopEntries.heuristicLookup(p.desktopEntry)?.categories) + " tier=" + controller.tierOf(p))
                             root.check(controller.trackLengthOf(p) === 200, "ii track duration")
                             root.check(Math.abs(controller.trackPositionOf(p) - 10) < 0.1, "ii initial progress")
-                            root.check(controller.playerMatchesKey(p, "kittytune.desktop"), "ii player pin key")
-                            controller.priorityPlayer = "KittyTune"
+                            root.check(controller.playerMatchesKey(p, "purrwave.desktop"), "ii player pin key")
+                            controller.priorityPlayer = "PurrWave"
                             root.check(controller.tierOf(p) === 2, "ii pinned priority")
                             controller.priorityPlayer = ""
                     """.trimIndent())

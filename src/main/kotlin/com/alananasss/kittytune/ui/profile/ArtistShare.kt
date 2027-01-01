@@ -194,7 +194,7 @@ internal fun ArtistShareDialog(card: ArtistShareCard, onDismiss: () -> Unit, can
                         onClick = {
                             scope.launch {
                                 val bytes = withContext(Dispatchers.Default) { runCatching { png() }.getOrNull() } ?: return@launch
-                                val safe = card.name.replace(Regex("""[\\/:*?"<>|]"""), "").trim().ifBlank { "KittyTune" }
+                                val safe = card.name.replace(Regex("""[\\/:*?"<>|]"""), "").trim().ifBlank { "PurrWave" }
                                 val chosen = com.alananasss.kittytune.core.NativeFileDialog.saveFile(str("share_card_save_image"), "$safe.png", "png") ?: return@launch
                                 val file = if (chosen.name.endsWith(".png", true)) chosen else java.io.File(chosen.parentFile, "${chosen.name}.png")
                                 withContext(Dispatchers.IO) { file.writeBytes(bytes) }
@@ -342,7 +342,7 @@ private fun ArtistCard(card: ArtistShareCard, avatar: ImageBitmap?, qr: ImageBit
                             overflow = TextOverflow.Ellipsis,
                         )
                         Spacer(Modifier.height(6.dp))
-                        Text("KittyTune", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = onVariant)
+                        Text("PurrWave", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = onVariant)
                     }
                 }
             }

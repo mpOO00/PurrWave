@@ -15,7 +15,7 @@ class WindowsAppIdHelperTest {
 
     @Test
     fun testWindowsAppIdHelperConstants() {
-        assertEquals("KittyTune.KittyTune", WindowsAppIdHelper.APP_ID)
+        assertEquals("PurrWave.PurrWave", WindowsAppIdHelper.APP_ID)
     }
 
     @Test
@@ -23,7 +23,7 @@ class WindowsAppIdHelperTest {
         WindowsAppIdHelper.apply()
         // Calling apply multiple times must be idempotent and safe
         WindowsAppIdHelper.apply()
-        assertEquals("KittyTune.KittyTune", WindowsAppIdHelper.APP_ID)
+        assertEquals("PurrWave.PurrWave", WindowsAppIdHelper.APP_ID)
     }
 
     @Test
@@ -55,7 +55,7 @@ class WindowsAppIdHelperTest {
         val tempDir = Files.createTempDirectory("kittytune_detect_test").toFile()
         try {
             // Case 1: Name contains "KittyTune"
-            val fileByName1 = File(tempDir, "KittyTune.lnk").apply { writeText("dummy") }
+            val fileByName1 = File(tempDir, "PurrWave.lnk").apply { writeText("dummy") }
             assertTrue(method.invoke(WindowsAppIdHelper, fileByName1) as Boolean)
 
             // Case 2: Name contains "Kitty Tune"
@@ -64,7 +64,7 @@ class WindowsAppIdHelperTest {
 
             // Case 3: Binary contains "KittyTune.exe"
             val fileByBinary = File(tempDir, "shortcut_custom.lnk")
-            fileByBinary.writeBytes("HeaderPrefix_KittyTune.exe_Suffix".toByteArray(Charsets.US_ASCII))
+            fileByBinary.writeBytes("HeaderPrefix_PurrWave.exe_Suffix".toByteArray(Charsets.US_ASCII))
             assertTrue(method.invoke(WindowsAppIdHelper, fileByBinary) as Boolean)
 
             // Case 4: Unrelated shortcut
@@ -85,7 +85,7 @@ class WindowsAppIdHelperTest {
 
         val tempDir = Files.createTempDirectory("kittytune_patch_test").toFile()
         try {
-            val testLnk = File(tempDir, "KittyTune.lnk")
+            val testLnk = File(tempDir, "PurrWave.lnk")
             createTestShortcut(testLnk, "C:\\Windows\\notepad.exe")
             assertTrue(testLnk.exists(), "Test shortcut .lnk should have been created")
 
@@ -111,7 +111,7 @@ class WindowsAppIdHelperTest {
 
             // Verify AppUserModelID is set
             val aumid1 = getShortcutAppUserModelId(testLnk)
-            assertEquals("KittyTune.KittyTune", aumid1, "PKEY_AppUserModel_ID must match KittyTune.KittyTune")
+            assertEquals("PurrWave.PurrWave", aumid1, "PKEY_AppUserModel_ID must match PurrWave.PurrWave")
 
             // Step 2: Dynamic icon switch to variant 2
             WindowsAppIdHelper.patchShortcuts(
@@ -127,13 +127,13 @@ class WindowsAppIdHelperTest {
                 "Shortcut IconLocation should update to variant 2 ICO, but was: $iconLoc2"
             )
 
-            // Verify AppUserModelID is STILL preserved as KittyTune.KittyTune
+            // Verify AppUserModelID is STILL preserved as PurrWave.PurrWave
             val aumid2 = getShortcutAppUserModelId(testLnk)
-            assertEquals("KittyTune.KittyTune", aumid2, "PKEY_AppUserModel_ID must be preserved after icon switch")
+            assertEquals("PurrWave.PurrWave", aumid2, "PKEY_AppUserModel_ID must be preserved after icon switch")
 
             // Binary verification: ensure AppUserModelID UTF-16LE sequence is present in file
             val bytes = testLnk.readBytes()
-            val needle = "KittyTune.KittyTune".toByteArray(Charsets.UTF_16LE)
+            val needle = "PurrWave.PurrWave".toByteArray(Charsets.UTF_16LE)
             assertTrue(
                 containsSubarray(bytes, needle),
                 "Shortcut binary must contain serialized AppUserModelID UTF-16LE bytes"
@@ -149,18 +149,18 @@ class WindowsAppIdHelperTest {
 
         val tempDir = Files.createTempDirectory("kittytune_patch_null_ico").toFile()
         try {
-            val testLnk = File(tempDir, "KittyTune.lnk")
+            val testLnk = File(tempDir, "PurrWave.lnk")
             createTestShortcut(testLnk, "C:\\Windows\\notepad.exe")
 
             // Patch with null icoPath
             WindowsAppIdHelper.patchShortcuts(
                 listOf(testLnk),
-                appId = "KittyTune.CustomId",
+                appId = "PurrWave.CustomId",
                 icoPath = null
             )
 
             val aumid = getShortcutAppUserModelId(testLnk)
-            assertEquals("KittyTune.CustomId", aumid, "PKEY_AppUserModel_ID should be set even when icoPath is null")
+            assertEquals("PurrWave.CustomId", aumid, "PKEY_AppUserModel_ID should be set even when icoPath is null")
         } finally {
             tempDir.deleteRecursively()
         }

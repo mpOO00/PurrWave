@@ -300,7 +300,7 @@ object MusicPassportRender {
         g.drawCircle(cx, cy, 8f, fill(PAPER))
 
         // App name & Document type
-        drawString(g, "KITTYTUNE", LEFT + 140f, 118f, sansFont(24f, bold = true, tracking = 0.22f), p.ink)
+        drawString(g, "PURRWAVE", LEFT + 140f, 118f, sansFont(24f, bold = true, tracking = 0.22f), p.ink)
         drawString(g, "OFFICIAL LISTENING DOCUMENT", LEFT + 140f, 154f, sansFont(19f, bold = true, tracking = 0.12f), INK_SOFT)
 
         // Main Title (PASSPORT / MUSIC PASSPORT) in big bold type, matching Android (96pt)
@@ -313,7 +313,7 @@ object MusicPassportRender {
 
         val labelFont = sansFont(19f, bold = true, tracking = 0.14f)
         val valueFont = sansFont(30f, bold = true)
-        val cols = listOf(LEFT to ("TYPE" to "P"), 196f to ("CODE" to "KTN"), 340f to ("AUTHORITY" to "KITTYTUNE"))
+        val cols = listOf(LEFT to ("TYPE" to "P"), 196f to ("CODE" to "KTN"), 340f to ("AUTHORITY" to "PURRWAVE"))
         cols.forEach { (x, pair) ->
             drawString(g, pair.first, x, 380f, labelFont, p.ink)
             drawString(g, pair.second, x, 418f, valueFont, INK)
@@ -607,7 +607,7 @@ object MusicPassportRender {
         drawArcText(g, stamp.label.uppercase(Locale.ROOT), cx, cy, r - 31f, top = true, sansFont(17f, bold = true, tracking = 0.1f), color)
 
         // Bottom arc text
-        drawArcText(g, "KITTYTUNE", cx, cy, r - 25f, top = false, sansFont(13f, bold = true, tracking = 0.32f), color)
+        drawArcText(g, "PURRWAVE", cx, cy, r - 25f, top = false, sansFont(13f, bold = true, tracking = 0.32f), color)
 
         // Date between rules
         val half = r - 40f

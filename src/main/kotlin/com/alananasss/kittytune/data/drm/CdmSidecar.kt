@@ -649,7 +649,7 @@ internal class SidecarTransport(command: List<String>) : AutoCloseable {
         if (text.isEmpty()) return
         runCatching {
             val base = System.getenv("LOCALAPPDATA") ?: System.getProperty("java.io.tmpdir")
-            val file = java.io.File(base, "KittyTune/cdm-last-failure.log")
+            val file = java.io.File(base, "PurrWave/cdm-last-failure.log")
             file.parentFile?.mkdirs()
             file.writeText("exit $exit\n" + text + "\n")
             Logger.w("CdmSidecar", "the daemon stopped; its log is in ${file.absolutePath}")

@@ -674,7 +674,7 @@ private fun IdentityDossierCard(passport: MusicPassport) {
                 ) {
                     DocumentMetaChip("TYPE", "P")
                     DocumentMetaChip("CODE", "KTN")
-                    DocumentMetaChip("AUTHORITY", "KITTYTUNE")
+                    DocumentMetaChip("AUTHORITY", "PURRWAVE")
                     DocumentMetaChip("PASSPORT NO.", passport.passportNo, highlight = true)
                 }
 

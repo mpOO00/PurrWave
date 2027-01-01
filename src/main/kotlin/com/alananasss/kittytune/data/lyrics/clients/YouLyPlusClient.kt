@@ -48,7 +48,7 @@ object YouLyPlusClient {
 
             defaultRequest {
                 headers.append("Accept", "application/json")
-                headers.append("User-Agent", "KittyTune")
+                headers.append("User-Agent", "PurrWave")
             }
 
             expectSuccess = false

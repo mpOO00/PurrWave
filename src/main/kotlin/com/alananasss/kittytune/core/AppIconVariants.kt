@@ -18,7 +18,7 @@ object AppIconVariants {
     const val RESOURCE_DIR = "icons/variants"
 
     val COLORED: List<Variant> = listOf(
-        Variant(DEFAULT_KEY, "KittyTune"),
+        Variant(DEFAULT_KEY, "PurrWave"),
         Variant("black", "Black"),
         Variant("blue", "Blue"),
         Variant("chrome", "Chrome"),

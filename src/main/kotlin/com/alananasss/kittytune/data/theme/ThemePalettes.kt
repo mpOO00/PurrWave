@@ -364,6 +364,11 @@ object ThemePalettes {
             darkHex = "7a9a7a1a1e1a2a3a2aa8c8a85a7a5a9a90801a1e1a3a3530c8c0b08a9aa01a1e1a303a40b8c8d01a1e1ad5dcd51a1e1ad5dcd5404540b0b8b0d5dcd51a1e1ac070701a1e1a402828e0a8a86a756a4a524a252a25121512252a253035304045401a1e1a121512",
             lightHex = null,
         ),
+        ThemePalette(
+            "purrwave", "PurrWave", isDarkFirst = true,
+            darkHex = "c4b5fd2e10654c1d95ede9fe6d28d9f0abfc4a044e701a75fae8ff67e8f9083344155e75cffafe0f0b1aede9fe0f0b1aede9fe2a2140cfc3e6ede9fe1e1b2effb4ab69000593000affdad68a7ba8463a5e2b22400f0b1a1a1329241a382e2247130e200a0713",
+            lightHex = "6d28d9ffffffede9fe2e1065c4b5fda21caffffffffae8ff4a044e0e7490ffffffcffafe083344fcf8ff1b1230fcf8ff1b1230e8dff74a40602e2545f3edffba1a1affffffffdad64100027a6e92cbc1ddfcf8ffdcd0eef2eafbece3f8e6dcf4f8f2feffffff",
+        ),
     )
 
     private val byId = all.associateBy { it.id }

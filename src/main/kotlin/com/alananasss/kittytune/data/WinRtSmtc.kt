@@ -32,7 +32,7 @@ import java.util.concurrent.TimeUnit
  * created here, through `combase.dll` with JNA.
  *
  * The session belongs to a hidden window (`ISystemMediaTransportControlsInterop::GetForWindow`) that
- * carries [appUserModelId]. That is how the media flyout names it "KittyTune" with the app's icon,
+ * carries [appUserModelId]. That is how the media flyout names it "PurrWave" with the app's icon,
  * while the process itself keeps no explicit ID (the taskbar needs that to follow the chosen icon).
  * The window is never shown and has no taskbar button. Its thread owns every WinRT call: [update] and
  * [close] hand their work to it.
@@ -148,7 +148,7 @@ internal class WinRtSmtc(
 
     private fun open() {
         val window = User32.INSTANCE.CreateWindowEx(
-            WS_EX_TOOLWINDOW or WS_EX_NOACTIVATE, "STATIC", "KittyTune", WS_POPUP,
+            WS_EX_TOOLWINDOW or WS_EX_NOACTIVATE, "STATIC", "PurrWave", WS_POPUP,
             0, 0, 0, 0, null, null, null, null,
         ) ?: throw IllegalStateException("CreateWindowEx failed: ${Kernel32.INSTANCE.GetLastError()}")
         hwnd = window

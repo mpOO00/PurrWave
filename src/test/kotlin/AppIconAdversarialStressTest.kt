@@ -134,7 +134,7 @@ class AppIconAdversarialStressTest {
 
         val tempDir = Files.createTempDirectory("kittytune_unicode_ico").toFile()
         try {
-            val testLnk = File(tempDir, "KittyTune.lnk")
+            val testLnk = File(tempDir, "PurrWave.lnk")
             createSimpleShortcut(testLnk, "C:\\Windows\\notepad.exe")
 
             val unicodeDir = File(tempDir, "Donnees_Eleve_Music")
@@ -150,7 +150,7 @@ class AppIconAdversarialStressTest {
             )
 
             val aumid = readShortcutAumid(testLnk)
-            assertEquals("KittyTune.KittyTune", aumid, "AUMID should be set even with Unicode ICO paths")
+            assertEquals("PurrWave.PurrWave", aumid, "AUMID should be set even with Unicode ICO paths")
         } finally {
             tempDir.deleteRecursively()
         }

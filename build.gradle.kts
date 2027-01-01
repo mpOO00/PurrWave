@@ -16,7 +16,7 @@ plugins {
 }
 
 group = "com.alananasss"
-version = "2.3.0"
+version = "3.0.0"
 
 val desktopIsWindows = System.getProperty("os.name").startsWith("Windows", ignoreCase = true)
 val desktopIsLinux = System.getProperty("os.name").startsWith("Linux", ignoreCase = true)
@@ -267,16 +267,16 @@ nucleus {
                 TargetFormat.Rpm,
                 TargetFormat.AppImage
             )
-            packageName = "KittyTune"
+            packageName = "PurrWave"
             // Must track the project version: the MSI ProductVersion has to increase with
             // every release, otherwise Windows Installer refuses the upgrade with
             // "Another version of this product is already installed" (issue #73).
             // Never hardcode this again — it drifted (1.3.9) while version moved to 1.4.0.
             packageVersion = project.version.toString()
-            description = "KittyTune"
-            vendor = "KittyTune"
+            description = "PurrWave — форк KittyTune Desktop (GPL-3.0)"
+            vendor = "PurrWave"
             // electron-builder refuses to build a .deb without a homepage and a maintainer with an e-mail address.
-            homepage = "https://github.com/alan7383/KittyTuneDesktop"
+            homepage = "https://github.com/mpOO00/PurrWave"
             cleanupNativeLibs = true
 
             // "Open with KittyTune" and the music entry in the OS's default-apps settings. Neither
@@ -299,12 +299,12 @@ nucleus {
                 }
                 shortcut = true
                 menu = true
-                menuGroup = "KittyTune"
+                menuGroup = "PurrWave"
                 dirChooser = true
                 msi {
                     perMachine = false
                 }
-                upgradeUuid = "6f8d30e5-7971-4a7b-a19c-49fb1e5b1234"
+                upgradeUuid = "c1a7e4f2-3b6d-4a8e-9f5c-2d0b7a91e6c4"
                 iconFile.set(project.file("src/main/resources/icons/kittytune.ico"))
             }
 
@@ -315,13 +315,13 @@ nucleus {
                 shortcut = true
                 menuGroup = "AudioVideo"
                 appCategory = "AudioVideo;Audio;Music;Player;"
-                packageName = "kitty-tune"
+                packageName = "purrwave"
                 debMaintainer = "alan7383 <75907296+alan7383@users.noreply.github.com>"
                 // The window's Wayland app_id / X11 WM_CLASS in every package: Nucleus bakes this into the executable
                 // (nucleus/nucleus-app.properties) and reads it before main(), so it wins over the property the app sets.
                 // It also goes into the .deb/.rpm desktop entry, which otherwise announced the main class. One identity,
                 // matching kittytune.desktop (Arch, AppImage, and the entries the app writes itself).
-                startupWMClass = "kittytune"
+                startupWMClass = "purrwave"
                 // What the native executable and the libraries beside it link to (readelf NEEDED, minus what ships
                 // in the package), as sonames so the same .rpm resolves on Fedora and openSUSE alike. electron-builder's
                 // default list is Electron's (nss, libXScrnSaver...) and lacked ALSA: on a minimal openSUSE KittyTune
@@ -359,7 +359,7 @@ nucleus {
             }
 
             macOS {
-                bundleID = "com.alananasss.kittytune"
+                bundleID = "com.purrwave.desktop"
                 infoPlist {
                     extraKeysRawXml = """
                         <key>CFBundleURLTypes</key>
@@ -370,7 +370,7 @@ nucleus {
                             <key>CFBundleTypeRole</key><string>Viewer</string>
                         </dict>
                         <dict>
-                            <key>CFBundleURLName</key><string>KittyTune Live Session</string>
+                            <key>CFBundleURLName</key><string>PurrWave Live Session</string>
                             <key>CFBundleURLSchemes</key><array><string>kittytune</string></array>
                             <key>CFBundleTypeRole</key><string>Viewer</string>
                         </dict>
@@ -385,7 +385,7 @@ nucleus {
 
         graalvm {
             isEnabled.set(true)
-            imageName.set("KittyTune")
+            imageName.set("PurrWave")
             javaLanguageVersion.set(25)
             march.set(dev.nucleusframework.desktop.application.dsl.NativeImageMarch.COMPATIBILITY)
             optimization.set(
@@ -1049,7 +1049,7 @@ val generateBuildConfig by tasks.registering {
             " * AUTO-GENERATED \u2014 do not edit manually. Change `version` in build.gradle.kts instead.\n" +
             " */\n" +
             "object BuildConfig {\n" +
-            "    const val APPLICATION_ID = \"com.alananasss.kittytune\"\n" +
+            "    const val APPLICATION_ID = \"com.purrwave.desktop\"\n" +
             "    const val VERSION_NAME = \"$versionName\"\n" +
             "    const val VERSION_CODE = 1\n" +
             "    const val DEBUG = false\n" +
@@ -1470,9 +1470,9 @@ abstract class StripForeignNativesTask : DefaultTask() {
 val graalvmAppDirectory = desktopDistributionDirectory.map {
     val os = System.getProperty("os.name").lowercase()
     val folder = when {
-        os.contains("mac") -> "KittyTune.app"
-        os.contains("win") -> "KittyTune"
-        else -> "kitty-tune"
+        os.contains("mac") -> "PurrWave.app"
+        os.contains("win") -> "PurrWave"
+        else -> "purrwave"
     }
     it.dir("main/graalvm-app/$folder")
 }
@@ -1531,7 +1531,7 @@ abstract class EnableSegmentHeapTask : DefaultTask() {
 
     @TaskAction
     fun execute() {
-        val exe = File(appDirectory.get().asFile, "KittyTune.exe")
+        val exe = File(appDirectory.get().asFile, "PurrWave.exe")
         if (!exe.isFile) return
         // powershell.exe -File binds one value per named parameter, even for string[].
         val command = listOf("powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
@@ -1611,9 +1611,9 @@ tasks.register<Zip>("zipWindowsPortable") {
     description = "Packages the native Windows app as a zip; no installer, no Java."
     group = "distribution"
     dependsOn("createGraalvmNativeDistributable", enableSegmentHeap)
-    from(graalvmAppDirectory) { into("KittyTune") }
+    from(graalvmAppDirectory) { into("PurrWave") }
     destinationDirectory.set(layout.projectDirectory.dir("release"))
-    archiveFileName.set("KittyTune-${project.version}-Windows-Portable-x64.zip")
+    archiveFileName.set("PurrWave-${project.version}-Windows-Portable-x64.zip")
     entryCompression = ZipEntryCompression.DEFLATED
     isPreserveFileTimestamps = false
     isReproducibleFileOrder = true

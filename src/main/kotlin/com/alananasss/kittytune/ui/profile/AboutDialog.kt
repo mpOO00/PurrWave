@@ -266,7 +266,7 @@ fun AboutDialog(
                                     shape = shape,
                                     icon = Icons.Rounded.Code,
                                     title = str("about_github"),
-                                    onClick = { uriHandler.openUri("https://github.com/alan7383/KittyTuneDesktop") }
+                                    onClick = { uriHandler.openUri("https://github.com/mpOO00/PurrWave") }
                                 )
                             },
                             { shape ->
@@ -274,7 +274,7 @@ fun AboutDialog(
                                     shape = shape,
                                     icon = Icons.Filled.BugReport,
                                     title = str("about_bug_report"),
-                                    onClick = { uriHandler.openUri("https://github.com/alan7383/KittyTuneDesktop/issues") }
+                                    onClick = { uriHandler.openUri("https://github.com/mpOO00/PurrWave/issues") }
                                 )
                             }
                         )

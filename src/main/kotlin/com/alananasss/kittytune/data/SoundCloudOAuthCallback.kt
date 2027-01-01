@@ -66,9 +66,9 @@ internal class SoundCloudOAuthServer(
                     else -> 200
                 }
                 val message = when {
-                    status != 200 -> "Invalid or expired SoundCloud callback. Return to KittyTune."
-                    result?.error != null -> "SoundCloud sign-in was declined. Return to KittyTune to retry."
-                    else -> "SoundCloud callback received. Return to KittyTune to finish signing in."
+                    status != 200 -> "Invalid or expired SoundCloud callback. Return to PurrWave."
+                    result?.error != null -> "SoundCloud sign-in was declined. Return to PurrWave to retry."
+                    else -> "SoundCloud callback received. Return to PurrWave to finish signing in."
                 }.toByteArray(Charsets.UTF_8)
                 exchange.responseHeaders.set("Content-Type", "text/plain; charset=utf-8")
                 exchange.responseHeaders.set("Cache-Control", "no-store")

@@ -189,7 +189,7 @@ private fun FontPickerDialog(
                         Spacer(Modifier.width(12.dp))
                         Column(Modifier.weight(1f)) {
                             Text(fontLabel(font), style = MaterialTheme.typography.titleMedium.copy(fontFamily = family))
-                            Text("Aa Бб 123 — KittyTune", style = MaterialTheme.typography.bodySmall.copy(fontFamily = family), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text("Aa Бб 123 — PurrWave", style = MaterialTheme.typography.bodySmall.copy(fontFamily = family), color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         if (font == com.alananasss.kittytune.ui.theme.AppFont.Flex) {
                             IconButton(
@@ -968,7 +968,7 @@ private fun TitleBarPreviewStrip(
             Spacer(Modifier.width(5.dp))
         }
         Text(
-            text = "KittyTune",
+            text = "PurrWave",
             style = MaterialTheme.typography.labelSmall,
             fontWeight = FontWeight.Medium,
             color = fg.copy(alpha = 0.88f),

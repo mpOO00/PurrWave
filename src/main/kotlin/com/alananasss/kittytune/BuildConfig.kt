@@ -5,8 +5,8 @@ package com.alananasss.kittytune
  * AUTO-GENERATED — do not edit manually. Change `version` in build.gradle.kts instead.
  */
 object BuildConfig {
-    const val APPLICATION_ID = "com.alananasss.kittytune"
-    const val VERSION_NAME = "2.3.0"
+    const val APPLICATION_ID = "com.purrwave.desktop"
+    const val VERSION_NAME = "3.0.0"
     const val VERSION_CODE = 1
     const val DEBUG = false
 }

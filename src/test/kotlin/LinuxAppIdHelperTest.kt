@@ -13,7 +13,7 @@ class LinuxAppIdHelperTest {
     fun testLinuxAppIdHelperAppliesWithoutError() {
         // Calling apply() must be safe and idempotent across platforms
         LinuxAppIdHelper.apply()
-        assertEquals("kittytune", LinuxAppIdHelper.APP_ID)
+        assertEquals("purrwave", LinuxAppIdHelper.APP_ID)
     }
 
     @Test
@@ -32,17 +32,15 @@ class LinuxAppIdHelperTest {
         Thread.sleep(1500) // apply runs in daemon thread
 
         val hicolor = File(System.getProperty("user.home"), ".local/share/icons/hicolor")
-        assertTrue(File(hicolor, "256x256/apps/kitty-tune-sunset.png").exists(), "kitty-tune-sunset.png should exist")
-        assertTrue(File(hicolor, "256x256/apps/kitty-tune.png").exists(), "kitty-tune.png should exist")
-        assertTrue(File(hicolor, "256x256/apps/kittytune-sunset.png").exists(), "kittytune-sunset.png should exist")
-        assertTrue(File(hicolor, "256x256/apps/com-alananasss-kittytune-MainKt.png").exists(), "com-alananasss-kittytune-MainKt.png should exist")
+        assertTrue(File(hicolor, "256x256/apps/purrwave-sunset.png").exists(), "purrwave-sunset.png should exist")
+        assertTrue(File(hicolor, "256x256/apps/purrwave.png").exists(), "purrwave.png should exist")
 
         val userApps = File(System.getProperty("user.home"), ".local/share/applications")
-        val kittyTuneDesktop = File(userApps, "kittytune.desktop")
-        assertTrue(kittyTuneDesktop.exists(), "kitty-tune.desktop should exist")
-        val content = kittyTuneDesktop.readText()
-        assertTrue(content.contains("Icon=kittytune-sunset"), "Desktop file should point to variant icon")
-        assertTrue(content.contains("StartupWMClass=kittytune"), "Desktop file should have StartupWMClass=kittytune")
+        val purrwaveDesktop = File(userApps, "purrwave.desktop")
+        assertTrue(purrwaveDesktop.exists(), "purrwave.desktop should exist")
+        val content = purrwaveDesktop.readText()
+        assertTrue(content.contains("Icon=purrwave-sunset"), "Desktop file should point to variant icon")
+        assertTrue(content.contains("StartupWMClass=purrwave"), "Desktop file should have StartupWMClass=purrwave")
     }
 
     @Test
@@ -66,7 +64,7 @@ class LinuxAppIdHelperTest {
                     it.asJsonObject.get("title").asString == "KittyTune Hyprland Test"
             }
             assertNotNull(own, "Test window must be reported by Hyprland")
-            assertEquals("kittytune", own.asJsonObject.get("class").asString)
+            assertEquals("purrwave", own.asJsonObject.get("class").asString)
         } finally { frame.dispose() }
     }
 }

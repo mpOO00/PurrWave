@@ -78,11 +78,13 @@ object AppIconInstaller {
 
                     // Variant-specific icon names: launchers cache pixmaps per icon NAME,
                     // so switching variant switches name to bust the cache cleanly.
+                    File(dir, "purrwave-$variantKey.png").writeBytes(scaled)
                     File(dir, "kitty-tune-$variantKey.png").writeBytes(scaled)
                     File(dir, "kittytune-$variantKey.png").writeBytes(scaled)
                     File(dir, "com-alananasss-kittytune-MainKt-$variantKey.png").writeBytes(scaled)
 
                     // Un-suffixed current active icons for standard theme / window lookups
+                    File(dir, "purrwave.png").writeBytes(scaled)
                     File(dir, "kitty-tune.png").writeBytes(scaled)
                     File(dir, "kittytune.png").writeBytes(scaled)
                     File(dir, "com-alananasss-kittytune-MainKt.png").writeBytes(scaled)
@@ -90,6 +92,7 @@ object AppIconInstaller {
 
                 // Standard XDG pixmaps fallback directory
                 val pixmapScaled = IconEncoders.scaled(img, 256).use { IconEncoders.png(it) }
+                File(pixmaps, "purrwave.png").writeBytes(pixmapScaled)
                 File(pixmaps, "kitty-tune.png").writeBytes(pixmapScaled)
                 File(pixmaps, "kittytune.png").writeBytes(pixmapScaled)
                 File(pixmaps, "com-alananasss-kittytune-MainKt.png").writeBytes(pixmapScaled)
@@ -345,10 +348,10 @@ object AppIconInstaller {
     }
 
     /** The executable the package installs (`graalvm.imageName`). */
-    private const val WINDOWS_EXE = "KittyTune.exe"
+    private const val WINDOWS_EXE = "PurrWave.exe"
 
     private fun mentionsOurLauncher(lnk: File): Boolean {
-        if (lnk.name.contains("KittyTune", ignoreCase = true) || lnk.name.contains("Kitty Tune", ignoreCase = true)) {
+        if (lnk.name.contains("PurrWave", ignoreCase = true) || lnk.name.contains("Kitty Tune", ignoreCase = true)) {
             return true
         }
         val bytes = runCatching {

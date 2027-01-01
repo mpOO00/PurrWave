@@ -269,7 +269,7 @@ object SessionManager {
                     null
                 }
             is TokenResult.Refused -> {
-                println("KittyTune: token refresh refused (HTTP ${result.code})")
+                println("PurrWave: token refresh refused (HTTP ${result.code})")
                 val accessToken = tokenManager.getAccessToken()
                 if (tokenManager.getRefreshToken() == refreshToken &&
                     OAuthTokens.isRefreshTokenDead(result.code, result.body)
@@ -311,7 +311,7 @@ object SessionManager {
             is TokenResult.Issued ->
                 if (tokenManager.getAccessToken() == accessToken) saveIssuedTokens(result.tokens, null) else null
             is TokenResult.Refused -> {
-                println("KittyTune: token exchange refused (HTTP ${result.code})")
+                println("PurrWave: token exchange refused (HTTP ${result.code})")
                 null
             }
             TokenResult.Unreachable -> null
@@ -345,7 +345,7 @@ object SessionManager {
                     if (tokens?.accessToken.cleanOAuthValue() == null) TokenResult.Unreachable else TokenResult.Issued(tokens)
                 }
             } catch (e: Exception) {
-                println("KittyTune: token request failed: ${e.message}")
+                println("PurrWave: token request failed: ${e.message}")
                 if (e !is java.net.SocketTimeoutException) return TokenResult.Unreachable
             }
         }
@@ -379,7 +379,7 @@ object SessionManager {
 
     /** Sends the user back to the login screen instead of leaving a dead session looking alive. */
     private fun endSession(reason: String) {
-        println("KittyTune: SoundCloud session ended: $reason")
+        println("PurrWave: SoundCloud session ended: $reason")
         tokenManager.sessionLost()
     }
 

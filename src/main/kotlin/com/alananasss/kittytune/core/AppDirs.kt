@@ -6,20 +6,20 @@ import java.io.File
  * Windows/desktop data locations, replacing Android's Context.filesDir / cacheDir / etc.
  *
  * Layout:
- *   %APPDATA%\KittyTune\        -> settings, database, playlists, tokens (roaming)
- *   %LOCALAPPDATA%\KittyTune\   -> caches (images, audio cache)
- *   Music\KittyTune\            -> default download location (user-changeable)
+ *   %APPDATA%\PurrWave\        -> settings, database, playlists, tokens (roaming)
+ *   %LOCALAPPDATA%\PurrWaveCache\   -> caches (images, audio cache)
+ *   Music\PurrWave\            -> default download location (user-changeable)
  */
 object AppDirs {
 
     val dataDir: File = File(
         System.getenv("APPDATA") ?: (System.getProperty("user.home") + "/.config"),
-        "KittyTune",
+        "PurrWave",
     ).apply { mkdirs() }
 
     val cacheDir: File = File(
         System.getenv("LOCALAPPDATA") ?: (System.getProperty("user.home") + "/.cache"),
-        "KittyTuneCache",
+        "PurrWaveCache",
     ).apply { mkdirs() }
 
     val lastRecordedAudioFile: File = File(cacheDir, "last_recorded_audio.wav")
@@ -32,7 +32,7 @@ object AppDirs {
     /** Default downloads target: ~\Music\KittyTune (overridable in settings, like Android). */
     val defaultDownloadDir: File = File(
         File(System.getProperty("user.home"), "Music"),
-        "KittyTune",
+        "PurrWave",
     )
 
     fun sizeOf(dir: File): Long =

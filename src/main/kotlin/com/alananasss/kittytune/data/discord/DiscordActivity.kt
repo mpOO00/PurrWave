@@ -113,7 +113,7 @@ internal fun discordActivity(
     }
     val activity = JSONObject()
         .put("type", 2) // Listening
-        .put("name", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else "KittyTune")
+        .put("name", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else "PurrWave")
         .put("status_display_type", statusDisplay)
         .put("details", details)
         .put("state", state)
@@ -130,11 +130,11 @@ internal fun discordActivity(
     val largeText = buildList {
         contextName?.trim()?.takeIf(String::isNotEmpty)?.let(::add)
         effectsSummary?.trim()?.takeIf(String::isNotEmpty)?.let(::add)
-    }.joinToString(" • ").ifEmpty { "KittyTune" }
+    }.joinToString(" • ").ifEmpty { "PurrWave" }
 
     val assets = JSONObject()
         .put("large_image", artwork ?: "logo")
-        .put("large_text", activityText(largeText, "KittyTune"))
+        .put("large_text", activityText(largeText, "PurrWave"))
 
     if (!isPlaying) {
         val pausedLabel = str("discord_rpc_state_paused")
@@ -179,7 +179,7 @@ private fun anonymousTrackActivity(
     }
     val activity = JSONObject()
         .put("type", 2) // Listening
-        .put("name", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else "KittyTune")
+        .put("name", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else "PurrWave")
         .put("status_display_type", if (mode == DiscordStatusDisplay.SOUNDCLOUD && isPlaying) 1 else 0)
         .put("details", activityText(str("discord_rpc_anonymous_listening"), "Listening to music"))
         .put("state", state)
@@ -191,7 +191,7 @@ private fun anonymousTrackActivity(
 
     val assets = JSONObject()
         .put("large_image", "logo")
-        .put("large_text", "KittyTune")
+        .put("large_text", "PurrWave")
     if (!isPlaying) {
         assets.put("small_image", "pause")
             .put("small_text", activityText(pausedLabel, "Paused"))
@@ -211,7 +211,7 @@ internal fun discordBrowsingActivity(
     if (anonymous) {
         val activity = JSONObject()
             .put("type", 2)
-            .put("name", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else "KittyTune")
+            .put("name", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else "PurrWave")
             .put("status_display_type", if (mode == DiscordStatusDisplay.SOUNDCLOUD) 1 else 0)
             .put("details", activityText(str("discord_rpc_anonymous_listening"), "Listening to music"))
             .put("state", if (mode == DiscordStatusDisplay.SOUNDCLOUD) "SoundCloud" else activityText(str("discord_rpc_anonymous_state"), "Anonymous mode"))
@@ -219,7 +219,7 @@ internal fun discordBrowsingActivity(
                 "assets",
                 JSONObject()
                     .put("large_image", "logo")
-                    .put("large_text", "KittyTune"),
+                    .put("large_text", "PurrWave"),
             )
         if (showTimestamps && sessionStartSec > 0) {
             activity.put("timestamps", JSONObject().put("start", sessionStartSec))
@@ -355,15 +355,15 @@ internal fun discordBrowsingActivity(
     val useSoundCloudState = mode == DiscordStatusDisplay.SOUNDCLOUD
     val activity = JSONObject()
         .put("type", 2) // Listening
-        .put("name", if (useSoundCloudState) "SoundCloud" else "KittyTune")
+        .put("name", if (useSoundCloudState) "SoundCloud" else "PurrWave")
         .put("status_display_type", if (useSoundCloudState) 1 else 0)
         .put("details", if (useSoundCloudState) activityText("$details — $state", details) else activityText(details, "Browsing"))
-        .put("state", if (useSoundCloudState) "SoundCloud" else activityText(state, "KittyTune"))
+        .put("state", if (useSoundCloudState) "SoundCloud" else activityText(state, "PurrWave"))
         .put(
             "assets",
             JSONObject()
                 .put("large_image", "logo")
-                .put("large_text", "KittyTune")
+                .put("large_text", "PurrWave")
                 .put("small_image", smallImage)
                 .put("small_text", activityText(smallText, "Browsing")),
         )

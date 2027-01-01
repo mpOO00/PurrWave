@@ -83,11 +83,11 @@ object AudioFxExporter {
     /** "Artist - Title (FX)", stripped of what a file name cannot hold. */
     fun suggestedName(track: Track): String {
         val base = listOf(track.displayArtist, track.title.orEmpty()).filter { it.isNotBlank() }.joinToString(" - ")
-        return sanitize("${base.ifBlank { "KittyTune" }} (FX)")
+        return sanitize("${base.ifBlank { "PurrWave" }} (FX)")
     }
 
     internal fun sanitize(name: String): String =
-        name.replace(Regex("[\\\\/:*?\"<>|\\p{Cntrl}]"), "_").trim().trimEnd('.').take(150).ifBlank { "KittyTune (FX)" }
+        name.replace(Regex("[\\\\/:*?\"<>|\\p{Cntrl}]"), "_").trim().trimEnd('.').take(150).ifBlank { "PurrWave (FX)" }
 
     /** A file in [dir] called [name] with [format]'s extension that does not overwrite anything. */
     internal fun uniqueFile(dir: File, name: String, format: Format): File {
@@ -211,7 +211,7 @@ object AudioFxExporter {
                     mapOf(
                         "title" to track.title.orEmpty(),
                         "artist" to track.displayArtist,
-                        "comment" to "KittyTune FX",
+                        "comment" to "PurrWave FX",
                     ),
                 )
             }

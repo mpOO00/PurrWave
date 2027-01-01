@@ -5,7 +5,7 @@ import kotlin.concurrent.thread
 
 /**
  * Ensures the Windows Shell and Taskbar associate KittyTune windows
- * with the correct Application User Model ID ("KittyTune.KittyTune"),
+ * with the correct Application User Model ID ("PurrWave.PurrWave"),
  * group taskbar buttons under pinned shortcuts, and display the correct icon.
  *
  * Windows uses the AppUserModelID (AUMID) to group taskbar windows and associate
@@ -14,11 +14,11 @@ import kotlin.concurrent.thread
  *    BEFORE any AWT / Swing / Compose UI windows are created.
  * 2. Shortcuts (.lnk) pinned to the taskbar, in the Start Menu, or on Desktop
  *    must have the System.AppUserModel.ID property ({9F4C2855-9F79-4B39-A8D0-E1D42DE1D5F3}, 5)
- *    set to the same matching AppID ("KittyTune.KittyTune").
+ *    set to the same matching AppID ("PurrWave.PurrWave").
  */
 object WindowsAppIdHelper {
 
-    const val APP_ID = "KittyTune.KittyTune"
+    const val APP_ID = "PurrWave.PurrWave"
 
     @Volatile
     private var applied = false
@@ -268,10 +268,10 @@ object WindowsAppIdHelper {
         }.distinctBy { it.canonicalPath }.filter { isKittyTuneShortcut(it) }
     }
 
-    private const val WINDOWS_EXE = "KittyTune.exe"
+    private const val WINDOWS_EXE = "PurrWave.exe"
 
     private fun isKittyTuneShortcut(file: File): Boolean {
-        if (file.name.contains("KittyTune", ignoreCase = true) || file.name.contains("Kitty Tune", ignoreCase = true)) {
+        if (file.name.contains("PurrWave", ignoreCase = true) || file.name.contains("Kitty Tune", ignoreCase = true)) {
             return true
         }
         val bytes = runCatching {

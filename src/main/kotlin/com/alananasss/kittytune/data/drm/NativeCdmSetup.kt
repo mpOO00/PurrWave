@@ -53,7 +53,7 @@ internal object NativeCdmSetup {
      * previous version. Kept there, the module vanished with each update (msiexec log: WixRemoveFoldersEx
      * on `KittyTune\cdm\`).
      */
-    val installDirectory: File get() = File(localAppData, "KittyTuneCdm")
+    val installDirectory: File get() = File(localAppData, "PurrWaveCdm")
 
     val moduleFile: File get() = File(installDirectory, MODULE_NAME)
 

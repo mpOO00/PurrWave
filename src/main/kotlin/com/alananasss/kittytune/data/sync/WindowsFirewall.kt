@@ -10,7 +10,7 @@ import java.util.concurrent.TimeUnit
  *
  * The usual way pairing "works but then both devices show offline": Windows drops incoming connections
  * on a network marked Public, and when its "allow access?" prompt is dismissed it adds rules that
- * *block* KittyTune, which win over any allow rule. Outgoing calls from the PC still work, so pairing and
+ * *block* PurrWave, which win over any allow rule. Outgoing calls from the PC still work, so pairing and
  * the odd sync went through while the phone could never call in.
  *
  * [allow] runs one elevated script (one UAC prompt) that adds inbound rules for the sync, Connect and
@@ -18,8 +18,8 @@ import java.util.concurrent.TimeUnit
  * executable. Nothing else is touched.
  */
 object WindowsFirewall {
-    const val RULE_TCP = "KittyTune devices (TCP)"
-    const val RULE_UDP = "KittyTune devices (UDP)"
+    const val RULE_TCP = "PurrWave devices (TCP)"
+    const val RULE_UDP = "PurrWave devices (UDP)"
 
     val isWindows: Boolean = System.getProperty("os.name").orEmpty().startsWith("Windows", ignoreCase = true)
 
@@ -36,7 +36,7 @@ object WindowsFirewall {
         }.getOrNull()
     }
 
-    /** The executable Windows sees listening (KittyTune.exe in an install, java.exe in development). */
+    /** The executable Windows sees listening (PurrWave.exe in an install, java.exe in development). */
     private fun executable(): String? = ProcessHandle.current().info().command().orElse(null)
 
     /** The elevated PowerShell script, kept separate so its content can be checked without running it. */
@@ -70,7 +70,7 @@ object WindowsFirewall {
      */
     suspend fun allow(): Boolean = withContext(Dispatchers.IO) {
         if (!isWindows) return@withContext false
-        val file = File.createTempFile("kittytune-firewall-", ".ps1")
+        val file = File.createTempFile("purrwave-firewall-", ".ps1")
         try {
             file.writeText(script(listOf(SyncService.port, ConnectLanPort), SyncDiscovery.DISCOVERY_PORT, executable()))
             val launcher = "Start-Process -FilePath powershell.exe -Verb RunAs -Wait -WindowStyle Hidden " +

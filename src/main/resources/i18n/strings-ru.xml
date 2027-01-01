@@ -4,7 +4,7 @@
     <string name="about_check_updates">Проверить обновления</string>
     <string name="about_credits">Авторы</string>
     <string name="about_credits_title">Авторы</string>
-    <string name="about_credits_subtitle">Огромное спасибо всем, кто помогает делать KittyTune лучше.</string>
+    <string name="about_credits_subtitle">Огромное спасибо всем, кто помогает делать PurrWave лучше.</string>
     <string name="about_credits_dev_section">Разработка</string>
     <string name="about_credits_translation_section">Переводы</string>
     <string name="about_credits_community_section">Сообщество &amp; QA</string>
@@ -13,8 +13,8 @@
     <string name="about_credits_filter_translation">Переводы</string>
     <string name="about_credits_filter_community">Сообщество</string>
     <string name="about_credits_contribute_section">Хотите помочь проекту?</string>
-    <string name="about_credits_crowdin_title">Перевести KittyTune</string>
-    <string name="about_credits_crowdin_desc">Помогите перевести KittyTune на ваш язык на Crowdin</string>
+    <string name="about_credits_crowdin_title">Перевести PurrWave</string>
+    <string name="about_credits_crowdin_desc">Помогите перевести PurrWave на ваш язык на Crowdin</string>
     <string name="about_credits_discord_title">Присоединяйтесь к Discord</string>
     <string name="about_credits_discord_desc">Общайтесь с сообществом, сообщайте об ошибках и делитесь отзывами</string>
     <string name="about_credits_github_title">Внести вклад в код</string>
@@ -28,7 +28,7 @@
     <string name="about_help_group">Помощь и открытый код</string>
     <string name="about_kofi_btn">Ko-fi</string>
     <string name="about_kofi_desc">Этот проект совершенно бесплатный и имеет открытый исходный код. Если вам понравится моя работа, пожалуйста, поддержите его развитие, купив мне кофе на Ko-fi!</string>
-    <string name="about_kofi_title">Поддержка KittyTune</string>
+    <string name="about_kofi_title">Поддержка PurrWave</string>
     <string name="about_role_dev">Создатель &amp; Главный разработчик</string>
     <string name="about_role_dev_desc">Архитектура приложения, функции и UI дизайн</string>
     <string name="about_role_translation_ru">Русский перевод</string>
@@ -42,10 +42,10 @@
     <string name="about_role_right_hand">Правая рука создателя</string>
     <string name="about_role_right_hand_desc">Помогает развивать проект: предлагает идеи, тестирует приложение и делится отзывами о работе на планшетах</string>
     <string name="about_role_audio_performance">Разработчик</string>
-    <string name="about_role_audio_performance_desc">Один из ключевых участников проекта. Работа над воспроизведением звука и производительностью помогает ему сделать KittyTune более плавным и надёжным.</string>
+    <string name="about_role_audio_performance_desc">Один из ключевых участников проекта. Работа над воспроизведением звука и производительностью помогает ему сделать PurrWave более плавным и надёжным.</string>
     <string name="about_role_community_contrib">Код &amp; Сообщество</string>
     <string name="about_role_community_contrib_desc">Вклад, отзывы и предложения</string>
-    <string name="about_website_group">KittyTune везде</string>
+    <string name="about_website_group">PurrWave везде</string>
     <string name="about_website_title">Веб-сайт</string>
     <string name="action_pause">Пауза</string>
     <string name="action_play">Воспроизвести</string>
@@ -90,7 +90,7 @@
     <string name="ambient_fireplace">Костёр</string>
     <string name="ambient_ocean">Океан</string>
     <string name="ambient_rain">Дождь</string>
-    <string name="app_name">KittyTune</string>
+    <string name="app_name">PurrWave</string>
     <string name="audio_fx_long_press_hint">Удерживайте кнопку для настройки эффекта</string>
     <string name="audio_fx_save_preset">Сохранить пресет</string>
     <string name="audio_fx_preset_name">Название пресета</string>
@@ -379,7 +379,7 @@
     <string name="comment_write_reply">Написать ответ…</string>
     <string name="completion_continue">Нажмите, чтобы продолжить</string>
     <string name="completion_legend">ЛЕГЕНДА</string>
-    <string name="completion_message">Вы завершили KittyTune</string>
+    <string name="completion_message">Вы завершили PurrWave</string>
     <string name="completion_thanks">Спасибо</string>
     <string name="completion_thanks_message">"Собрать все достижения — это настоящий подвиг. Ваша страсть к музыке — вот почему существует это приложение.\n\nСпасибо, что вы с нами.\n\n~ Alan :3"</string>
     <string name="context_album">Альбом • %1$s</string>
@@ -448,17 +448,17 @@
     <string name="dialog_repost_delete_msg">Этот трек будет удалён из ваших репостов</string>
     <string name="dialog_repost_delete_title">Удалить репост?</string>
     <string name="dialog_repost_title">Сделать репост</string>
-    <string name="dialog_upload_yaml_desc">Lyricsfile — это открытый формат текстов на основе YAML: обычный, с построчной и пословной синхронизацией (караоке).\n\nВы можете загрузить файл .lyricsfile.yaml или .lrc с вашего компьютера, чтобы протестировать синхронизацию слов в KittyTune!</string>
+    <string name="dialog_upload_yaml_desc">Lyricsfile — это открытый формат текстов на основе YAML: обычный, с построчной и пословной синхронизацией (караоке).\n\nВы можете загрузить файл .lyricsfile.yaml или .lrc с вашего компьютера, чтобы протестировать синхронизацию слов в PurrWave!</string>
     <string name="dialog_upload_yaml_title">Загрузить Lyricsfile (YAML)</string>
     <string name="discord_enable_rpc">Включить Rich Presence</string>
     <string name="discord_enable_rpc_desc">Показывать текущую музыку в Discord</string>
     <string name="discord_desktop_ready">Приложение Discord подключено.</string>
     <string name="discord_desktop_hint">Откройте Discord на этом компьютере, чтобы показывать, что вы слушаете.</string>
-    <string name="discord_status_activity">Название активности (KittyTune)</string>
+    <string name="discord_status_activity">Название активности (PurrWave)</string>
     <string name="discord_status_artist">Имя исполнителя</string>
     <string name="discord_status_song">Название песни</string>
     <string name="discord_status_soundcloud">Название активности (SoundCloud)</string>
-    <string name="download_comment">Через KittyTune</string>
+    <string name="download_comment">Через PurrWave</string>
     <string name="earrape_warning">Этот эффект очень громкий. Используйте с осторожностью, чтобы избежать повреждения слуха.</string>
     <string name="edit_tiles_subtitle">Выберите эффекты для панели быстрого доступа</string>
     <string name="effect_8d">8D Аудио</string>
@@ -879,7 +879,7 @@
     <string name="menu_delete_folder">Удалить папку</string>
     <string name="menu_details">Информация о треке</string>
     <string name="menu_edit_track">Редактировать трек</string>
-    <string name="menu_exit">Выйти из KittyTune</string>
+    <string name="menu_exit">Выйти из PurrWave</string>
     <string name="menu_go_artist">К исполнителю</string>
     <string name="menu_move_to_folder">Переместить в папку</string>
     <string name="menu_move_to_library">Переместить в медиатеку</string>
@@ -905,7 +905,7 @@
     <string name="menu_repeat_one">Повтор (1)</string>
     <string name="menu_repost">Репост</string>
     <string name="menu_reposted">В репостах</string>
-    <string name="menu_show_window">Показать окно KittyTune</string>
+    <string name="menu_show_window">Показать окно PurrWave</string>
     <string name="menu_mini_player_show">Показать мини-плеер</string>
     <string name="menu_mini_player_hide">Скрыть мини-плеер</string>
     <string name="mini_player_title">Мини-плеер</string>
@@ -1148,7 +1148,7 @@
     <string name="pref_animated_artist_profiles">Анимированные профили исполнителей</string>
     <string name="pref_animated_artist_profiles_desc">Отображать анимированные видео-обложки на страницах исполнителей</string>
     <string name="pref_norm_info_body_1">Треки часто записывают с разной громкостью. Нормализация автоматически выравнивает громкость, чтобы музыка звучала на комфортном уровне без постоянной ручной регулировки.</string>
-    <string name="pref_norm_info_body_2">Как это работает:\n• KittyTune измеряет истинную громкость каждой песни (в LUFS).\n• При воспроизведении громкость динамически корректируется в соответствии с выбранным целевым уровнем.\n• Встроенный лимитер предотвращает любые искажения и клиппинг.\n\nУровни:\n• Тихий (-19 LUFS): Идеально подходит для ночного прослушивания или наушников.\n• Нормальный (-14 LUFS): Стандарт, используемый Spotify и YouTube.\n• Громкий (-11 LUFS): Лучше всего для шумной обстановки или внешних колонок.</string>
+    <string name="pref_norm_info_body_2">Как это работает:\n• PurrWave измеряет истинную громкость каждой песни (в LUFS).\n• При воспроизведении громкость динамически корректируется в соответствии с выбранным целевым уровнем.\n• Встроенный лимитер предотвращает любые искажения и клиппинг.\n\nУровни:\n• Тихий (-19 LUFS): Идеально подходит для ночного прослушивания или наушников.\n• Нормальный (-14 LUFS): Стандарт, используемый Spotify и YouTube.\n• Громкий (-11 LUFS): Лучше всего для шумной обстановки или внешних колонок.</string>
     <string name="pref_norm_info_title">Нормализация звука</string>
     <string name="pref_norm_level_loud">Громкий</string>
     <string name="pref_norm_level_normal">Обычный</string>
@@ -1191,7 +1191,7 @@
     <string name="pref_zoom_compact">Компактный</string>
     <string name="pref_zoom_default">По умолчанию</string>
     <string name="pref_zoom_level">Масштаб интерфейса</string>
-    <string name="pref_zoom_level_sub">Вы можете настроить масштаб интерфейса KittyTune под размер вашего экрана.\nТакже можно использовать Ctrl + и Ctrl -.</string>
+    <string name="pref_zoom_level_sub">Вы можете настроить масштаб интерфейса PurrWave под размер вашего экрана.\nТакже можно использовать Ctrl + и Ctrl -.</string>
     <string name="preset_asmr_sheen">Воздушное сияние</string>
     <string name="preset_asmr_studio">Интимная студия</string>
     <string name="preset_asmr_whisper">Прямо у уха</string>
@@ -1333,7 +1333,7 @@
     <string name="pref_queue_auto_archive_sub">Автоматически сохранять предыдущую очередь при запуске новой</string>
     <string name="radio">Радио</string>
     <string name="recognition_history_title">История</string>
-    <string name="recognition_listen_on_kittytune">Слушать на KittyTune</string>
+    <string name="recognition_listen_on_kittytune">Слушать на PurrWave</string>
     <string name="recognition_listening">Слушаю&#8230;</string>
     <string name="recognition_listening_desc">Прослушивание музыки вокруг вас</string>
     <string name="recognition_tap_to_identify">Коснитесь, чтобы распознать песню</string>
@@ -1482,14 +1482,15 @@
     <string name="update_downloading">Загрузка обновления&#8230;</string>
     <string name="update_installing_btn">Установка...</string>
     <string name="update_installing_step">Шаг 2/2: Подготовка файлов...</string>
-    <string name="update_installing_title">Установка обновления KittyTune...</string>
-    <string name="update_multi_instance_desc">Открыт другой экземпляр KittyTune. Закрыть его для продолжения установки?</string>
+    <string name="update_installing_title">Установка обновления PurrWave...</string>
+    <string name="update_multi_instance_desc">Открыт другой экземпляр PurrWave. Закрыть его для продолжения установки?</string>
     <string name="update_multi_instance_title">Обнаружен другой экземпляр</string>
     <string name="update_paused_title">Загрузка приостановлена</string>
     <string name="update_release_notes">Список изменений:</string>
     <string name="update_restarting_toast">Перезапуск приложения...</string>
     <string name="update_no_update_toast">У вас уже установлена последняя версия.</string>
     <string name="update_check_error_toast">Не удалось проверить обновления. Проверьте подключение к сети.</string>
+<string name="update_channel_unavailable">Обновления PurrWave пока не настроены. Эта сборка не загружает обновления KittyTune.</string>
     <string name="update_success_title">Обновление успешно установлено</string>
     <string name="update_waiting_auth_btn">Ожидание аутентификации…</string>
     <string name="update_waiting_auth_step">Пожалуйста, подтвердите в диалоговом окне</string>
@@ -1499,7 +1500,7 @@
     <string name="warning_title">Внимание</string>
     <string name="welcome_subtitle">Слушайте, открывайте новое и скачивайте без ограничений</string>
     <string name="welcome_sync_hint">Войдите через SoundCloud для синхронизации треков, плейлистов и библиотеки!</string>
-    <string name="welcome_title">Добро пожаловать в\nKittyTune</string>
+    <string name="welcome_title">Добро пожаловать в\nPurrWave</string>
     <string name="error_not_enough_space">Недостаточно места на диске</string>
     <string name="lib_your_uploads">Ваши загрузки</string>
     <string name="lib_hide">Скрыть из библиотеки</string>
@@ -1797,7 +1798,7 @@
     <string name="proxy_test_success">Подключение успешно! (Пинг: %1$d мс)</string>
     <string name="proxy_test_failed">Ошибка подключения: %1$s</string>
     <string name="proxy_info_title">Зачем нужен прокси?</string>
-    <string name="proxy_info_desc">SoundCloud и его медиасерверы заблокированы в России и ряде других стран. Настройка локального прокси (V2Ray, Clash, Shadowsocks, Tor и др.) или удаленного прокси позволяет Kittytune воспроизводить музыку, загружать треки, отображать обложки альбомов и слушать треки с защитой DRM без сбоев.</string>
+    <string name="proxy_info_desc">SoundCloud и его медиасерверы заблокированы в России и ряде других стран. Настройка локального прокси (V2Ray, Clash, Shadowsocks, Tor и др.) или удаленного прокси позволяет PurrWave воспроизводить музыку, загружать треки, отображать обложки альбомов и слушать треки с защитой DRM без сбоев.</string>
     <string name="proxy_status_enabled">%1$s • %2$s:%3$d</string>
     <string name="proxy_port_invalid">Неверный номер порта</string>
     <string name="proxy_host_empty">Хост не может быть пустым</string>
@@ -1845,12 +1846,12 @@
     <string name="pref_lyrics_wheel_step_value">%1$s строк</string>
     <string name="pref_themed_title_bar">Заголовок окна в цветах приложения</string>
     <string name="pref_themed_title_bar_sub">Окрашивать заголовок окна в цвета приложения вместо системных</string>
-    <string name="pref_title_bar_style_sub">Выберите классический заголовок Windows или фирменные стили KittyTune</string>
+    <string name="pref_title_bar_style_sub">Выберите классический заголовок Windows или фирменные стили PurrWave</string>
     <string name="title_bar_style_native_themed">Windows (с темой)</string>
     <string name="title_bar_style_native_themed_sub">По умолчанию · Системная панель в цветах темы</string>
     <string name="title_bar_style_native_system">Windows (система)</string>
     <string name="title_bar_style_native_system_sub">Стандартный системный заголовок без окраски</string>
-    <string name="title_bar_style_custom_material">KittyTune Material 3</string>
+    <string name="title_bar_style_custom_material">PurrWave Material 3</string>
     <string name="title_bar_style_custom_material_sub">Скруглённые кнопки Material 3 и цельная верхняя панель</string>
     <string name="title_bar_style_custom_dots">Цветные точки</string>
     <string name="title_bar_style_custom_dots_sub">Круглые цветные кнопки с символами при наведении</string>
@@ -1886,7 +1887,7 @@
     <string name="sync_state_never_sub">Ожидание, пока оба устройства окажутся в одной сети.</string>
     <string name="sync_state_in_step">Всё синхронизировано</string>
     <string name="sync_paired_with">Связано с %1$s.</string>
-    <string name="sync_pair_instructions">На телефоне откройте KittyTune → Настройки → Синхронизация устройств и отсканируйте это.</string>
+    <string name="sync_pair_instructions">На телефоне откройте PurrWave → Настройки → Синхронизация устройств и отсканируйте это.</string>
     <string name="sync_waiting_for_device">Ожидание, пока устройство отсканирует…</string>
     <string name="sync_have_a_code">Лучше вставлю код</string>
     <string name="sync_only_inbound">Это устройство синхронизируется, подключаясь само.</string>
@@ -1925,12 +1926,12 @@
     <string name="sync_bad_code">Это не код связи.</string>
     <string name="sync_unauthorized">Код отклонён. Создайте новый на том устройстве и вставьте здесь.</string>
     <string name="sync_failed">Не удалось связаться: %1$s</string>
-    <string name="sync_error_unreachable">нет ответа. Откройте KittyTune на этом устройстве в той же сети Wi-Fi.</string>
+    <string name="sync_error_unreachable">нет ответа. Откройте PurrWave на этом устройстве в той же сети Wi-Fi.</string>
     <string name="sync_events_held">Событий в журнале: %1$d.</string>
     <string name="sync_forget_device">Забыть</string>
     <string name="sync_all_done">Синхронизация завершена.</string>
     <string name="sync_firewall_hint">Если телефон всё равно не может связаться с компьютером, разрешите входящие подключения на порт %1$d в брандмауэре.</string>
-    <string name="connect_error_lan">Не удаётся связаться с %1$s в локальной сети. Оба устройства должны быть в одной сети Wi-Fi, а брандмауэр компьютера должен пропускать KittyTune.</string>
+    <string name="connect_error_lan">Не удаётся связаться с %1$s в локальной сети. Оба устройства должны быть в одной сети Wi-Fi, а брандмауэр компьютера должен пропускать PurrWave.</string>
     <string name="connect_error_unauthorized">%1$s отклонил это устройство. Выполните сопряжение заново.</string>
     <string name="connect_error_relay">Не удаётся связаться с интернет-ретранслятором (%1$s).</string>
     <string name="connect_internet_section">Вне дома</string>
@@ -1939,7 +1940,7 @@
     <string name="sync_copy_diagnostics">Скопировать журнал подключения</string>
     <string name="sync_diagnostics_copied">Журнал подключения скопирован</string>
     <string name="sync_firewall_card_title">Разрешить телефону подключаться к этому ПК</string>
-    <string name="sync_firewall_card_body">Брандмауэр Windows может блокировать телефон: сопряжение проходит, а потом оба устройства показываются офлайн. KittyTune может разрешить подключение только в вашей локальной сети.</string>
+    <string name="sync_firewall_card_body">Брандмауэр Windows может блокировать телефон: сопряжение проходит, а потом оба устройства показываются офлайн. PurrWave может разрешить подключение только в вашей локальной сети.</string>
     <string name="sync_firewall_allow">Разрешить в брандмауэре Windows</string>
     <string name="sync_firewall_done">Брандмауэр Windows теперь пропускает ваши устройства</string>
     <string name="sync_firewall_failed">Брандмауэр Windows не изменён</string>
@@ -1954,7 +1955,7 @@
     <string name="listening_stats_all_plays">Все прослушивания</string>
     <string name="listening_stats_all_tracks">Все треки</string>
     <string name="listening_stats_all_artists">Все исполнители</string>
-    <string name="listening_stats_disclaimer">Эта статистика рассчитывается по алгоритму KittyTune и может не отражать полную внешнюю историю прослушиваний.</string>
+    <string name="listening_stats_disclaimer">Эта статистика рассчитывается по алгоритму PurrWave и может не отражать полную внешнюю историю прослушиваний.</string>
     <string name="mix_card_subtitle">Включите персональный микс, созданный специально для вас</string>
     <string name="mix_enable">Включить микс</string>
     <string name="mix_vibe_my_taste">Мой вайб</string>
@@ -2144,9 +2145,9 @@
 
     <!-- Added translations for desktop & feature parity -->
     <string name="crossfade_gapless">Не использовать плавный переход для треков из одного альбома</string>
-    <string name="deezer_integration_info">Резолвер находит только зашифрованный медиа-URL Deezer. KittyTune расшифровывает поток локально при воспроизведении или загрузке, отделяя вашу сессию Deezer от публичных поисковых запросов и обложек.</string>
+    <string name="deezer_integration_info">Резолвер находит только зашифрованный медиа-URL Deezer. PurrWave расшифровывает поток локально при воспроизведении или загрузке, отделяя вашу сессию Deezer от публичных поисковых запросов и обложек.</string>
     <string name="deezer_web_login">Вход через Deezer Web</string>
-    <string name="deezer_web_login_desc">Войдите в Deezer через WebView. KittyTune сохраняет cookie вашей сессии Deezer для высококачественного воспроизведения и загрузок.</string>
+    <string name="deezer_web_login_desc">Войдите в Deezer через WebView. PurrWave сохраняет cookie вашей сессии Deezer для высококачественного воспроизведения и загрузок.</string>
     <string name="player_like">Нравится</string>
     <string name="pref_lyrics_bounce_factor_title">Амплитуда отскока</string>
     <string name="pref_lyrics_effects_category">Визуальные эффекты и анимации</string>
@@ -2179,7 +2180,7 @@
     <string name="sync_playlists_sub">Созданные вами плейлисты появляются на других ваших устройствах вместе со всеми изменениями</string>
     <string name="sync_likes_title">Синхронизация избранного и плейлистов</string>
     <string name="tidal_web_login">Вход через TIDAL Web</string>
-    <string name="tidal_web_login_desc">Войдите в TIDAL через WebView. KittyTune сохраняет cookie и токены аутентификации TIDAL для высококачественного стриминга.</string>
+    <string name="tidal_web_login_desc">Войдите в TIDAL через WebView. PurrWave сохраняет cookie и токены аутентификации TIDAL для высококачественного стриминга.</string>
     <string name="volume_title">Громкость</string>
     <string name="settings_page_themes">Тема и цвета</string>
     <string name="settings_page_themes_sub">Светлая или тёмная, стили Material 3, свои цвета</string>
@@ -2231,7 +2232,7 @@
     <string name="listening_stats_streak">Дней подряд</string>
     <string name="listening_stats_active_days">Дней с музыкой: %1$d</string>
     <string name="listening_stats_since">%1$s — сегодня</string>
-    <string name="zapret_sub">Обход блокировок: KittyTune проверит, какие сервисы заблокированы, и допишет их домены в пользовательский список zapret.</string>
+    <string name="zapret_sub">Обход блокировок: PurrWave проверит, какие сервисы заблокированы, и допишет их домены в пользовательский список zapret.</string>
     <string name="zapret_folder">Папка zapret</string>
     <string name="zapret_folder_none">Не выбрана</string>
     <string name="zapret_detect">Найти</string>
@@ -2249,7 +2250,7 @@
     <string name="zapret_add_blocked">Добавить заблокированные (%1$d)</string>
     <string name="zapret_added">Добавлено доменов: %1$d. zapret подхватит список сам; если нет — перезапустите его.</string>
     <string name="zapret_nothing_to_add">Все заблокированные сервисы уже в списках zapret</string>
-    <string name="zapret_own_title">Добавлено KittyTune</string>
+    <string name="zapret_own_title">Добавлено PurrWave</string>
     <string name="zapret_remove_own">Убрать</string>
     <string name="storage_group_cache">Кэш</string>
     <string name="storage_cache_audio">Кэшировать прослушанные треки</string>
@@ -2267,9 +2268,9 @@
     <string name="storage_backup_create">Создать резервную копию</string>
     <string name="storage_backup_create_sub">Библиотека, плейлисты, лайки, история, статистика и настройки в одном файле</string>
     <string name="storage_backup_restore">Восстановить из копии</string>
-    <string name="storage_backup_restore_sub">Подходят и копии из KittyTune для Android</string>
+    <string name="storage_backup_restore_sub">Подходят и копии из PurrWave для Android</string>
     <string name="storage_backup_done">Сохранено: %1$s</string>
-    <string name="storage_backup_restored">Восстановлено. Перезапустите KittyTune, чтобы применить настройки.</string>
+    <string name="storage_backup_restored">Восстановлено. Перезапустите PurrWave, чтобы применить настройки.</string>
     <string name="storage_backup_failed">Не получилось: %1$s</string>
     <string name="sync_what_title">Что синхронизировать</string>
     <string name="sync_listens_title">История и статистика прослушиваний</string>
@@ -2302,7 +2303,7 @@
     <string name="player_button_miniplayer_desc">Переключение в компактное плавающее окно «Картинка в картинке»</string>
     <string name="player_button_panel_desc">Открывает боковую панель с деталями трека, текстом и эффектами</string>
     <string name="player_button_queue_desc">Прямой доступ к очереди предстоящих треков</string>
-    <string name="player_button_devices_desc">Прямой доступ к панели подключенных устройств (KittyTune Connect)</string>
+    <string name="player_button_devices_desc">Прямой доступ к панели подключенных устройств (PurrWave Connect)</string>
     <string name="player_button_shuffle">Перемешивание</string>
     <string name="player_button_shuffle_desc">Включение или отключение перемешивания треков</string>
     <string name="player_button_repeat">Повтор</string>
@@ -2474,7 +2475,7 @@
     <string name="share_link_shorten">Короткая ссылка</string>
     <string name="share_link_shorten_desc">Ссылка on.soundcloud.com, как в приложении SoundCloud</string>
     <string name="share_link_attach_name">Показать, что это я</string>
-    <string name="share_link_attach_name_desc">Кто откроет её в SoundCloud или KittyTune, увидит, что ею поделился %1$s</string>
+    <string name="share_link_attach_name_desc">Кто откроет её в SoundCloud или PurrWave, увидит, что ею поделился %1$s</string>
     <string name="share_link_attach_name_guest">Войдите в SoundCloud, чтобы подписывать свои ссылки</string>
     <string name="share_link_copy">Копировать</string>
     <string name="settings_sharing_links">Ссылки для отправки</string>
@@ -2693,7 +2694,7 @@
     <string name="icon_by_artist">от %1$s</string>
     <string name="icon_name_england">Англия</string>
     <string name="icon_name_scotland">Шотландия</string>
-    <string name="icon_name_default">KittyTune</string>
+    <string name="icon_name_default">PurrWave</string>
     <string name="icon_name_black">Чёрный</string>
     <string name="icon_name_blue">Синий</string>
     <string name="icon_name_chrome">Хром</string>
@@ -2754,7 +2755,7 @@
     <string name="recap_pause">Пауза</string>
     <string name="recap_resume">Продолжить</string>
     <string name="recap_share">Поделиться</string>
-    <string name="recap_share_text">Мой %1$s в KittyTune</string>
+    <string name="recap_share_text">Мой %1$s в PurrWave</string>
     <string name="recap_replay">Повторить</string>
     <string name="recap_play">Слушать</string>
     <string name="recap_open_artist">Открыть исполнителя</string>
@@ -2810,7 +2811,7 @@
     <string name="recap_persona_devoted_desc">Редкий день обходится без музыки. Это часть вашей жизни.</string>
     <string name="recap_persona_eclectic">Эклектик</string>
     <string name="recap_persona_eclectic_desc">Всего понемногу и в любое время. Вас невозможно загнать в рамки.</string>
-    <string name="recap_summary_brand">Итоги KittyTune</string>
+    <string name="recap_summary_brand">Итоги PurrWave</string>
 
     <!-- Music Passport -->
     <string name="passport_title">Музыкальный паспорт</string>
@@ -2935,7 +2936,7 @@
     <string name="pet_ivy_badge">Пасхалка открыта</string>
     <string name="pet_ivy_title">Ты нашёл Айви!</string>
     <string name="pet_ivy_photo_desc">Айви, настоящий кот</string>
-    <string name="pet_ivy_body">Это Айви, кот создателя KittyTune. Теперь он живёт и в пикселях, со своей настоящей внешностью и своими моментами среди звёзд.</string>
+    <string name="pet_ivy_body">Это Айви, кот создателя PurrWave. Теперь он живёт и в пикселях, со своей настоящей внешностью и своими моментами среди звёзд.</string>
     <string name="pet_ivy_adopt">Завести Айви</string>
     <string name="pet_ivy_later">Не сейчас</string>
     <string name="pet_ivy_mode">Режим Айви</string>
@@ -3111,7 +3112,7 @@
     <string name="pet_desk_float">Плавающее окно</string>
     <string name="pet_desk_float_sub">Поверх остальных окон. Перетаскивай куда угодно по рабочему столу</string>
     <string name="pet_desk_inside">В окне</string>
-    <string name="pet_desk_inside_sub">Внутри окна KittyTune, никогда поверх других приложений. Он не может выйти из окна</string>
+    <string name="pet_desk_inside_sub">Внутри окна PurrWave, никогда поверх других приложений. Он не может выйти из окна</string>
     <string name="pet_desk_inside_show">Показать котика в окне</string>
     <string name="pet_desk_inside_show_sub">Перетаскивай его по окну: у краёв он останавливается и никогда не выходит наружу</string>
     <string name="pet_bar_title">На панели плеера</string>
@@ -3163,40 +3164,40 @@
     <string name="pref_drm_log_desc">Посмотреть подробности и скопировать их</string>
     <string name="pref_drm_ok">CDM загружен, защищённые треки будут играть и их можно скачать</string>
     <string name="pref_drm_failed">CDM не загружен. Установите Chrome, Chromium, Brave, Edge или Firefox либо укажите файл вручную</string>
-    <string name="pref_drm_hint">CDM берётся из уже установленного браузера (Chrome, Chromium, Brave, Edge, Firefox, Opera) или из файла, который вы выберете ниже. KittyTune никогда его не распространяет, а использует имеющийся.</string>
-    <string name="pref_drm_no_browser">KittyTune загружает Widevine CDM в собственный процесс. Без скрытого браузера и без WebView: именно это позволяет слушать защищённые треки SoundCloud.</string>
+    <string name="pref_drm_hint">CDM берётся из уже установленного браузера (Chrome, Chromium, Brave, Edge, Firefox, Opera) или из файла, который вы выберете ниже. PurrWave никогда его не распространяет, а использует имеющийся.</string>
+    <string name="pref_drm_no_browser">PurrWave загружает Widevine CDM в собственный процесс. Без скрытого браузера и без WebView: именно это позволяет слушать защищённые треки SoundCloud.</string>
     <string name="pref_drm_title_windows">Защищённые треки</string>
     <string name="drm_info_open">Как это работает</string>
     <string name="drm_info_how">Как это работает</string>
     <string name="drm_info_found">Как мы это нашли</string>
     <string name="drm_wiz_how_nobrowser_title">Никакого браузера в фоне</string>
-    <string name="drm_wiz_how_nobrowser">KittyTune никогда не открывает браузер: используется только модуль расшифровки, больше ничего.</string>
+    <string name="drm_wiz_how_nobrowser">PurrWave никогда не открывает браузер: используется только модуль расшифровки, больше ничего.</string>
     <string name="drm_wiz_start">Начнём</string>
     <string name="drm_wiz_next">Далее</string>
     <string name="drm_wiz_finish">Готово</string>
     <string name="drm_wiz_intro_title">Некоторые треки заблокированы</string>
     <string name="drm_wiz_intro_body">SoundCloud защищает часть каталога, в основном треки крупных лейблов, с помощью DRM: звук зашифрован, и только плеер, признанный SoundCloud, получает ключ для расшифровки.</string>
     <string name="drm_wiz_intro_without_title">Без DRM нет полного трека</string>
-    <string name="drm_wiz_intro_without">Без этого KittyTune приходится искать такие треки в другом источнике или довольствоваться 30-секундным отрывком.</string>
-    <string name="drm_wiz_how_title">Как это делает KittyTune</string>
+    <string name="drm_wiz_intro_without">Без этого PurrWave приходится искать такие треки в другом источнике или довольствоваться 30-секундным отрывком.</string>
+    <string name="drm_wiz_how_title">Как это делает PurrWave</string>
     <string name="drm_wiz_how_license_title">Лицензия, как в официальном приложении</string>
-    <string name="drm_wiz_how_license">Для каждого защищённого трека KittyTune запрашивает у SoundCloud лицензию, точно так же, как собственные приложения SoundCloud.</string>
+    <string name="drm_wiz_how_license">Для каждого защищённого трека PurrWave запрашивает у SoundCloud лицензию, точно так же, как собственные приложения SoundCloud.</string>
     <string name="drm_wiz_how_cdm_title">Модуль расшифровки</string>
-    <string name="drm_wiz_how_cdm">Лицензия передаётся CDM, модулю расшифровки браузера или системы. Ключ остаётся у него: KittyTune его никогда не видит.</string>
+    <string name="drm_wiz_how_cdm">Лицензия передаётся CDM, модулю расшифровки браузера или системы. Ключ остаётся у него: PurrWave его никогда не видит.</string>
     <string name="drm_wiz_how_fallback_title">План Б</string>
-    <string name="drm_wiz_how_fallback">Если защищённый трек не воспроизводится, KittyTune, как и раньше, переходит к другим источникам.</string>
-    <string name="drm_wiz_how_windows">KittyTune запускает Linux-модуль Widevine из Chrome в собственном процессе, с написанным для этого загрузчиком. Лицензия возвращается приложению, и оно само расшифровывает каждый фрагмент, поэтому эквалайзер, эффекты и визуализатор работают и на защищённых треках.</string>
-    <string name="drm_wiz_how_desktop">Здесь KittyTune использует Widevine CDM вашего браузера (Chrome, Firefox, Brave…). Он находит его сам.</string>
+    <string name="drm_wiz_how_fallback">Если защищённый трек не воспроизводится, PurrWave, как и раньше, переходит к другим источникам.</string>
+    <string name="drm_wiz_how_windows">PurrWave запускает Linux-модуль Widevine из Chrome в собственном процессе, с написанным для этого загрузчиком. Лицензия возвращается приложению, и оно само расшифровывает каждый фрагмент, поэтому эквалайзер, эффекты и визуализатор работают и на защищённых треках.</string>
+    <string name="drm_wiz_how_desktop">Здесь PurrWave использует Widevine CDM вашего браузера (Chrome, Firefox, Brave…). Он находит его сам.</string>
     <string name="drm_method_pro_light">Легко: около 60 МБ на диске, без виртуальной машины</string>
     <string name="drm_wiz_setup_start">Начать настройку</string>
     <string name="drm_wiz_setup_failed">Настройка не удалась на шаге «%1$s».</string>
     <string name="drm_wiz_details_show">Показать подробности</string>
     <string name="drm_wiz_details_hide">Скрыть подробности</string>
     <string name="drm_wiz_done_title">Всё готово</string>
-    <string name="drm_wiz_done_desktop">KittyTune будет использовать CDM вашего браузера. Запустите тест, чтобы проверить на настоящем треке.</string>
+    <string name="drm_wiz_done_desktop">PurrWave будет использовать CDM вашего браузера. Запустите тест, чтобы проверить на настоящем треке.</string>
     <string name="drm_wiz_test">Проверить сейчас</string>
     <string name="drm_wiz_test_failed">Тест не пройден. Подробности ниже объясняют почему.</string>
-    <string name="pref_drm_windows_intro">В Windows KittyTune воспроизводит защищённые треки одной частью Chrome: его модулем Widevine, который запускает сам. Chrome не запускается, и ничего не работает в фоне. Модуль ставится один раз; всё остальное автоматично.</string>
+    <string name="pref_drm_windows_intro">В Windows PurrWave воспроизводит защищённые треки одной частью Chrome: его модулем Widevine, который запускает сам. Chrome не запускается, и ничего не работает в фоне. Модуль ставится один раз; всё остальное автоматично.</string>
     <string name="pref_drm_group_method">Способ</string>
     <string name="pref_drm_group_help">Помощь</string>
     <string name="pref_drm_tour_title">Запустить помощник заново</string>
@@ -3208,7 +3209,7 @@
     <string name="pref_drm_test_desc">Проверяет воспроизведение на настоящем защищённом треке</string>
     <string name="pref_drm_testing">Идёт проверка…</string>
     <string name="pref_drm_attempt_title">Пробовать защищённые треки</string>
-    <string name="pref_drm_attempt_desc">Если отключено, KittyTune сразу переходит к другим источникам</string>
+    <string name="pref_drm_attempt_desc">Если отключено, PurrWave сразу переходит к другим источникам</string>
     <string name="pref_drm_windows_test_ok">Проверка пройдена, защищённые треки воспроизводятся на этом ПК</string>
     <string name="pref_drm_windows_test_failed">Проверка не пройдена, смотрите журнал ниже</string>
     <string name="drm_unavailable_toast_windows">Защищённый трек: здесь недоступен. См. Настройки, Разное, Защищённые треки</string>
@@ -3229,11 +3230,11 @@
     <!-- DRM: removing the WSL method -->
     <!-- DRM: protected tracks announcement and notices -->
     <string name="drm_method_native">Нативный</string>
-    <string name="drm_method_native_tagline">Модуль Widevine из Chrome, запускает KittyTune</string>
+    <string name="drm_method_native_tagline">Модуль Widevine из Chrome, запускает PurrWave</string>
     <string name="drm_method_pro_noreboot">Без администратора и перезагрузки</string>
     <string name="drm_info_native_title">Нативный модуль подробнее</string>
-    <string name="drm_info_native_how">KittyTune загружает Linux-модуль Widevine из Chrome в собственный процесс Windows с помощью специально написанного загрузчика. Лицензия возвращается приложению, и оно само расшифровывает каждый фрагмент: эквалайзер, эффекты, визуализатор и загрузки работают и для защищённых треков.</string>
-    <string name="drm_info_native_found">Модуль принадлежит Google, поэтому не поставляется вместе с приложением: при установке оно скачивает пакет Chrome с серверов Google и берёт модуль оттуда. Он остаётся в %LOCALAPPDATA%\KittyTune\cdm, около 60 МБ.</string>
+    <string name="drm_info_native_how">PurrWave загружает Linux-модуль Widevine из Chrome в собственный процесс Windows с помощью специально написанного загрузчика. Лицензия возвращается приложению, и оно само расшифровывает каждый фрагмент: эквалайзер, эффекты, визуализатор и загрузки работают и для защищённых треков.</string>
+    <string name="drm_info_native_found">Модуль принадлежит Google, поэтому не поставляется вместе с приложением: при установке оно скачивает пакет Chrome с серверов Google и берёт модуль оттуда. Он остаётся в %LOCALAPPDATA%\PurrWave\cdm, около 60 МБ.</string>
     <string name="pref_drm_native_ready">Модуль установлен и отвечает</string>
     <string name="pref_drm_native_not_set_up">Модуль не установлен</string>
     <string name="pref_drm_native_not_set_up_hint">Установка скачивает модуль (около 60 МБ) и занимает минуту. Без администратора, без перезагрузки, без виртуальной машины.</string>
@@ -3264,7 +3265,7 @@
     <string name="pref_drm_wsl_cleanup_partial">Удалено частично: посмотри подробности</string>
     <string name="drm_method_pro_effects">Эквалайзер, эффекты и визуализатор работают на защищённых треках</string>
     <string name="drm_method_pro_downloads">Защищённые треки можно скачать, и потом они играют без модуля</string>
-    <string name="drm_method_native_claim">Из Chrome KittyTune использует только модуль Widevine. Сам Chrome не запускается: ни окна, ни фонового процесса.</string>
+    <string name="drm_method_native_claim">Из Chrome PurrWave использует только модуль Widevine. Сам Chrome не запускается: ни окна, ни фонового процесса.</string>
     <string name="drm_method_pro_chrome_module">Один модуль из Chrome, больше ничего</string>
     <string name="connect_relay_url_hint">https://relay.example.ru</string>
     <string name="pref_drm_attempt_needs_module">Сначала установи модуль, строка ниже это делает</string>
@@ -3282,7 +3283,7 @@
     <string name="onboard_desktop_body">Выбери, что останется с тобой, пока занимаешься другим.</string>
     <string name="onboard_discord_label">Discord</string>
     <string name="onboard_discord_title">Хорошей музыкой делятся.</string>
-    <string name="onboard_discord_body">KittyTune показывает, что вы слушаете, когда на компьютере открыт Discord. Показ музыки можно отключить здесь или в настройках.</string>
+    <string name="onboard_discord_body">PurrWave показывает, что вы слушаете, когда на компьютере открыт Discord. Показ музыки можно отключить здесь или в настройках.</string>
     <string name="onboard_protected_label">Защищённые треки</string>
     <string name="onboard_protected_title">Необязательная установка</string>
     <string name="onboard_protected_body">Большинство треков играет и так. С этим компонентом некоторые защищённые треки звучат в оригинале.</string>
@@ -3299,10 +3300,10 @@
     <string name="onboard_skip">Не сейчас</string>
     <string name="onboard_finish">Начать слушать</string>
     <string name="onboard_background">Слушать после закрытия окна</string>
-    <string name="onboard_background_body">При закрытии окна оставлять KittyTune в области уведомлений, а не завершать приложение.</string>
+    <string name="onboard_background_body">При закрытии окна оставлять PurrWave в области уведомлений, а не завершать приложение.</string>
     <string name="onboard_library_label">Локальная музыка</string>
     <string name="onboard_library_title">Твоя музыка тоже здесь.</string>
-    <string name="onboard_library_body">Добавь нужные папки в медиатеку. KittyTune читает аудиофайлы из выбранных папок. Этот шаг можно пропустить.</string>
+    <string name="onboard_library_body">Добавь нужные папки в медиатеку. PurrWave читает аудиофайлы из выбранных папок. Этот шаг можно пропустить.</string>
     <string name="onboard_account_label">Аккаунт</string>
     <string name="onboard_account_title">Как хочешь слушать?</string>
     <string name="onboard_account_body">Подключи SoundCloud для доступа к избранному и плейлистам или слушай как гость. Аккаунт можно подключить позже.</string>
@@ -3335,9 +3336,9 @@
     <!-- macOS menus and updates -->
     <string name="menu_go">Переход</string>
     <string name="menu_window">Окно</string>
-    <string name="update_aur_managed">KittyTune установлен из AUR (%1$s): обновляйте его через AUR-помощник, например yay -Syu.</string>
-    <string name="update_mac_manual">Чтобы завершить обновление, откройте образ диска и скопируйте KittyTune в папку «Программы».</string>
-    <string name="update_mac_failed">KittyTune не удалось установить обновление. Подробности см. в журнале обновления.</string>
+    <string name="update_aur_managed">PurrWave установлен из AUR (%1$s): обновляйте его через AUR-помощник, например yay -Syu.</string>
+    <string name="update_mac_manual">Чтобы завершить обновление, откройте образ диска и скопируйте PurrWave в папку «Программы».</string>
+    <string name="update_mac_failed">PurrWave не удалось установить обновление. Подробности см. в журнале обновления.</string>
     <string name="pref_pause_listen_history">Не записывать историю прослушиваний</string>
     <string name="pref_pause_listen_history_sub">Пауза учёта статистики прослушиваний</string>
     <string name="pref_pause_search_history">Не записывать историю поиска</string>
@@ -3489,7 +3490,7 @@
     <string name="together_share_link">Поделиться ссылкой</string>
     <string name="together_copy_link">Скопировать ссылку</string>
     <string name="together_link_copied">Ссылка скопирована</string>
-    <string name="together_share_message">Слушай музыку со мной в прямом эфире в KittyTune! 🎧\n%1$s\nКод: %2$s</string>
+    <string name="together_share_message">Слушай музыку со мной в прямом эфире в PurrWave! 🎧\n%1$s\nКод: %2$s</string>
     <string name="together_lock_controls">Режим только прослушивания</string>
     <string name="together_lock_controls_desc">Запретить слушателям ставить на паузу, переключать треки и перехватывать управление</string>
     <string name="together_listen_only_badge">Режим только прослушивания — воспроизведением управляет ведущий</string>
@@ -3526,7 +3527,7 @@
     <string name="player_button_together_reactions_desc">Показывать кнопку реакций на панели плеера во время сеанса Together</string>
     <string name="together_copy_code">Скопировать код сеанса</string>
     <string name="together_invite_qr">QR-код приглашения в Together</string>
-    <string name="together_invite_qr_instructions">Отсканируйте код камерой, затем нажмите «Присоединиться» в KittyTune.</string>
+    <string name="together_invite_qr_instructions">Отсканируйте код камерой, затем нажмите «Присоединиться» в PurrWave.</string>
     <string name="together_listener_joined">%1$s теперь в вашем сеансе Together</string>
     <string name="together_local_not_shareable">Локальным треком нельзя поделиться</string>
     <string name="together_propose_playlist">Предложить плейлист в Together</string>
@@ -3662,20 +3663,20 @@
     <string name="performance_preset_saver">Экономия ресурсов</string>
     <string name="performance_preset_saver_sub">Меньший размер кэша экономит память и место на диске.</string>
     <string name="performance_preset_balanced">Сбалансированный</string>
-    <string name="performance_preset_balanced_sub">Настройки KittyTune по умолчанию для повседневного использования.</string>
+    <string name="performance_preset_balanced_sub">Настройки PurrWave по умолчанию для повседневного использования.</string>
     <string name="performance_preset_smooth">Плавный просмотр</string>
     <string name="performance_preset_smooth_sub">Хранит больше обложек для повторного просмотра страниц. Требует больше памяти и места на диске.</string>
     <string name="performance_graphics">Графика</string>
     <string name="performance_graphics_sub">Видеокарта и плавность анимации</string>
     <string name="performance_caches_sub">Обложки в памяти, графические ресурсы и место на диске</string>
-    <string name="performance_restart">Перезапустите KittyTune для применения изменений.</string>
+    <string name="performance_restart">Перезапустите PurrWave для применения изменений.</string>
     <string name="performance_pending">Изменения ожидают перезапуска.</string>
     <string name="performance_renderer">Режим отрисовки</string>
     <string name="performance_renderer_note">Оставьте автоматический режим, если приложение открывается нормально и изображение не мерцает.</string>
     <string name="performance_auto">Автоматически</string>
     <string name="performance_software">Использовать процессор (медленнее)</string>
     <string name="performance_gpu">Видеокарта</string>
-    <string name="performance_gpu_note">Выберите экономичную видеокарту для работы от батареи или более мощную для плавной отрисовки. Чтобы применить выбор, перезапустите KittyTune.</string>
+    <string name="performance_gpu_note">Выберите экономичную видеокарту для работы от батареи или более мощную для плавной отрисовки. Чтобы применить выбор, перезапустите PurrWave.</string>
     <string name="performance_integrated">Экономия заряда</string>
     <string name="performance_discrete">Повышенная производительность</string>
     <string name="performance_vsync">Синхронизировать анимацию с экраном</string>
@@ -3687,7 +3688,7 @@
     <string name="performance_cache_note">Более высокие лимиты могут ускорить повторное открытие страниц. Низкие лимиты экономят память и место на диске. Память выделяется по мере необходимости.</string>
     <string name="performance_reset">Восстановить настройки производительности</string>
     <string name="performance_windows_gpu">Выбрать видеокарту в Windows</string>
-    <string name="performance_windows_gpu_note">Добавьте KittyTune.exe и выберите нужную видеокарту. Настройка Windows может переопределить выбор в KittyTune.</string>
+    <string name="performance_windows_gpu_note">Добавьте PurrWave.exe и выберите нужную видеокарту. Настройка Windows может переопределить выбор в PurrWave.</string>
     <string name="performance_windows_gpu_error">Не удалось открыть настройки графики. Откройте Параметры, Система, Дисплей, Графика вручную.</string>
     <string name="arcade_title">Аркада</string>
     <string name="arcade_subtitle">Мини-игры между треками</string>
@@ -3808,7 +3809,7 @@
     <string name="performance_in_use">Сейчас используется: %s</string>
     <string name="performance_cpu">Процессор (без видеокарты)</string>
     <string name="performance_unknown">Драйвер не сообщил</string>
-    <string name="performance_gpu_mismatch">Запрошенная видеокарта (%s) неактивна в KittyTune. Попробуйте изменить настройки графики Windows ниже.</string>
+    <string name="performance_gpu_mismatch">Запрошенная видеокарта (%s) неактивна в PurrWave. Попробуйте изменить настройки графики Windows ниже.</string>
     <string name="performance_named_gpu_note">Выберите карту и перезапустите приложение. В режиме совместимости выберите её в настройках Windows ниже.</string>
     <string name="performance_detection_failed">Не удалось получить список карт. Используйте настройки графики Windows ниже.</string>
     <string name="performance_gpu_missing">%s недоступна. Выберите другую карту или автоматический режим.</string>
@@ -3956,7 +3957,7 @@
     <string name="settings_cat_privacy">Конфиденциальность</string>
     <string name="sc_telemetry_title">Телеметрия SoundCloud</string>
     <string name="sc_telemetry_entry_sub">Что отправлять в SoundCloud: прослушивания, минуты, Wrapped</string>
-    <string name="sc_telemetry_intro">SoundCloud строит вашу историю, статистику прослушиваний и итоговый Wrapped по отчётам о прослушивании, которые отправляет его приложение. KittyTune отправляет те же отчёты в том же формате, чтобы прослушивания здесь учитывались и там. Официальное приложение также сообщает о ваших нажатиях, открытых экранах, поиске и просмотренной рекламе: KittyTune всё это не отправляет, потому что на вашу статистику это не влияет. Больше ничего о вас не отправляется, и каждую часть ниже можно отключить.</string>
+    <string name="sc_telemetry_intro">SoundCloud строит вашу историю, статистику прослушиваний и итоговый Wrapped по отчётам о прослушивании, которые отправляет его приложение. PurrWave отправляет те же отчёты в том же формате, чтобы прослушивания здесь учитывались и там. Официальное приложение также сообщает о ваших нажатиях, открытых экранах, поиске и просмотренной рекламе: PurrWave всё это не отправляет, потому что на вашу статистику это не влияет. Больше ничего о вас не отправляется, и каждую часть ниже можно отключить.</string>
     <string name="sc_telemetry_group_what">Что передаётся</string>
     <string name="sc_telemetry_plays_title">Сообщать о прослушиваниях в SoundCloud</string>
     <string name="sc_telemetry_plays_sub">Прослушивания, прослушанные минуты и пропуски треков SoundCloud. Нужно для истории, статистики и Wrapped, а также засчитывается артистам. Выключено: ничего не отправляется.</string>
@@ -3982,7 +3983,7 @@
     <string name="sc_telemetry_downloads_title">Скачанные треки</string>
     <string name="sc_telemetry_downloads_sub">Сообщать о прослушивании скачанных треков, как официальное приложение при офлайн-прослушивании.</string>
     <string name="sc_telemetry_alt_title">Треки из другого сервиса</string>
-    <string name="sc_telemetry_alt_sub">Треки SoundCloud, которые KittyTune воспроизвёл через YouTube или другой сервис, всё равно засчитываются как прослушивания SoundCloud.</string>
+    <string name="sc_telemetry_alt_sub">Треки SoundCloud, которые PurrWave воспроизвёл через YouTube или другой сервис, всё равно засчитываются как прослушивания SoundCloud.</string>
     <string name="sc_telemetry_previews_title">Превью и режим трейлера</string>
     <string name="sc_telemetry_previews_sub">Также сообщать о коротких фрагментах в режиме трейлера.</string>
     <string name="player_button_private_session_desc">Приостанавливает отправку прослушиваний в SoundCloud, пока вы её не выключите или не перезапустите приложение.</string>
@@ -4016,8 +4017,8 @@
     <string name="detail_label">Лейбл</string>
     <string name="detail_license">Лицензия</string>
     <string name="detail_slow_sort_title">Сортировка всё ещё идёт…</string>
-    <string name="detail_slow_sort_playlists_body">SoundCloud не отдаёт плейлисты уже отсортированными по лайкам, поэтому KittyTune сканирует несколько страниц, чтобы поднять самые популярные (%1$d проверено).</string>
-    <string name="detail_slow_sort_users_body">SoundCloud не отдаёт профили уже отсортированными по подписчикам, поэтому KittyTune сканирует несколько страниц, чтобы поднять самые крупные аккаунты (%1$d проверено).</string>
+    <string name="detail_slow_sort_playlists_body">SoundCloud не отдаёт плейлисты уже отсортированными по лайкам, поэтому PurrWave сканирует несколько страниц, чтобы поднять самые популярные (%1$d проверено).</string>
+    <string name="detail_slow_sort_users_body">SoundCloud не отдаёт профили уже отсортированными по подписчикам, поэтому PurrWave сканирует несколько страниц, чтобы поднять самые крупные аккаунты (%1$d проверено).</string>
     <string name="detail_slow_sort_switch_recent">Показать недавние</string>
     <string name="btn_playing">Играет</string>
     <string name="btn_resume">Продолжить</string>
@@ -4253,7 +4254,7 @@
     <string name="shortcut_section_volume">Громкость</string>
     <string name="shortcut_section_track">Трек</string>
     <string name="shortcut_section_navigation">Навигация</string>
-    <string name="shortcut_background_sub">Управление воспроизведением, когда KittyTune в фоне</string>
+    <string name="shortcut_background_sub">Управление воспроизведением, когда PurrWave в фоне</string>
     <plurals name="notifications_new_count">
         <item quantity="one">%1$d новое</item>
         <item quantity="few">%1$d новых</item>
@@ -4381,7 +4382,7 @@
     <string name="home_customizer_show">Показать</string>
     <string name="home_customizer_forget">Удалить запись</string>
     <string name="home_customizer_source_sc">SoundCloud</string>
-    <string name="home_customizer_source_app">KittyTune</string>
+    <string name="home_customizer_source_app">PurrWave</string>
     <string name="home_customizer_empty_now">Сейчас пусто</string>
     <string name="home_customizer_absent_now">Сейчас не возвращается SoundCloud</string>
     <string name="home_customizer_preview_label">Предпросмотр</string>
@@ -4409,7 +4410,7 @@
     <string name="home_customize_card_action">Настроить</string>
     <string name="settings_experimental_title">Экспериментальное</string>
     <string name="pref_playlist_overflow_parts">Плейлисты больше 500 треков</string>
-    <string name="pref_playlist_overflow_parts_sub">После 500 треков остальное идёт в связанный «Название (2)», который KittyTune показывает как один плейлист</string>
+    <string name="pref_playlist_overflow_parts_sub">После 500 треков остальное идёт в связанный «Название (2)», который PurrWave показывает как один плейлист</string>
     <plurals name="playlist_full_enable_parts">
         <item quantity="one">Плейлист заполнен: SoundCloud хранит 500 треков, поэтому %1$d трек не добавлен. Включите плейлисты больше 500 треков, чтобы продолжить.</item>
         <item quantity="few">Плейлист заполнен: SoundCloud хранит 500 треков, поэтому %1$d трека не добавлено. Включите плейлисты больше 500 треков, чтобы продолжить.</item>
@@ -4419,7 +4420,7 @@
     <string name="playlist_full_enable_parts_action">Включить</string>
     <string name="playlist_spilled_to_part">Добавлено в «%1$s» на SoundCloud</string>
     <string name="linked_playlists_title">Связанные плейлисты</string>
-    <string name="linked_playlists_desc">Связанные плейлисты видны как один здесь и в KittyTune Android. На SoundCloud они остаются отдельными, а ссылка открывает первый.</string>
+    <string name="linked_playlists_desc">Связанные плейлисты видны как один здесь и в PurrWave Android. На SoundCloud они остаются отдельными, а ссылка открывает первый.</string>
     <string name="linked_playlists_failed">SoundCloud не принял изменение. Попробуйте ещё раз.</string>
     <string name="linked_playlists_parts">Части этого плейлиста</string>
     <string name="linked_playlists_add">Связать плейлист как следующую часть</string>
@@ -4473,7 +4474,7 @@
     <string name="theme_import">Импорт</string>
     <string name="theme_export">Экспорт в файл</string>
     <string name="theme_update_saved">Заменить текущим стилем</string>
-    <string name="theme_rejected">Этот файл не является темой KittyTune</string>
+    <string name="theme_rejected">Этот файл не является темой PurrWave</string>
     <string name="theme_save_failed">Не удалось сохранить тему</string>
     <string name="theme_delete_title">Удалить «%1$s»?</string>
     <string name="theme_delete_text">Тема исчезнет из списка навсегда. Текущий вид приложения не изменится.</string>
@@ -4530,7 +4531,7 @@
     <string name="translation_key_remove">Удалить</string>
     <string name="translation_signin">Войти в OpenRouter</string>
     <string name="translation_signin_sub">Не нужно создавать ключ самому</string>
-    <string name="translation_signin_steps">1. Откройте OpenRouter и разрешите доступ KittyTune.\n2. Скопируйте показанный код.\n3. Вставьте его сюда в течение десяти минут.</string>
+    <string name="translation_signin_steps">1. Откройте OpenRouter и разрешите доступ PurrWave.\n2. Скопируйте показанный код.\n3. Вставьте его сюда в течение десяти минут.</string>
     <string name="translation_signin_open">Открыть OpenRouter</string>
     <string name="translation_signin_code">Код</string>
     <string name="translation_signin_confirm">Войти</string>
@@ -4662,7 +4663,7 @@
     <string name="support_other_amount">Другая сумма</string>
     <string name="support_between">От %1$s до %2$s</string>
     <string name="support_pay">Перейти к оплате</string>
-    <string name="support_page_note">Оплата проходит на странице SoundCloud в браузере. KittyTune не видит данные карты.</string>
+    <string name="support_page_note">Оплата проходит на странице SoundCloud в браузере. PurrWave не видит данные карты.</string>
     <string name="support_thanks">Спасибо за поддержку исполнителя</string>
     <string name="support_not_paid">Платёж не прошёл</string>
     <string name="support_unchecked">Не удалось проверить платёж в SoundCloud</string>
@@ -4722,7 +4723,7 @@
     <string name="alarm_source_likes_sub">Ваши любимые треки</string>
     <string name="alarm_source_downloads_sub">Звонит без интернета</string>
     <string name="alarm_source_chime">Колокольчик</string>
-    <string name="alarm_source_chime_sub">Собственный звук KittyTune</string>
+    <string name="alarm_source_chime_sub">Собственный звук PurrWave</string>
     <string name="alarm_search_music">Поиск плейлистов и треков</string>
     <string name="alarm_playlists">Плейлисты</string>
     <string name="alarm_songs">Треки</string>
@@ -4758,15 +4759,15 @@
     <string name="alarm_paused_until">Пауза, снова: %1$s</string>
     <string name="alarm_deleted">Будильник %1$s удалён</string>
     <string name="alarm_undo">Отменить</string>
-    <string name="alarm_missed_off">Устройство было выключено, или KittyTune был остановлен.</string>
+    <string name="alarm_missed_off">Устройство было выключено, или PurrWave был остановлен.</string>
     <string name="alarm_missed_unanswered">Он звонил %1$d мин без ответа.</string>
     <string name="alarm_wake_computer">Будить компьютер</string>
-    <string name="alarm_wake_computer_text">Выводит его из сна и открывает KittyTune за минуту до звонка. Оставьте его в режиме сна, а не выключенным: на выключенном компьютере ничего не прозвенит.</string>
+    <string name="alarm_wake_computer_text">Выводит его из сна и открывает PurrWave за минуту до звонка. Оставьте его в режиме сна, а не выключенным: на выключенном компьютере ничего не прозвенит.</string>
     <string name="alarm_wake_blocked_title">Этот компьютер не проснётся сам</string>
     <string name="alarm_wake_blocked_text">Его настройки не дают приложениям будить его. Разрешите это или оставьте компьютер включённым.</string>
     <string name="alarm_wake_refused_text">Система отказалась будить его для будильника. Оставьте компьютер включённым.</string>
     <string name="alarm_allow">Разрешить</string>
-    <string name="alarm_tray_title">KittyTune продолжает работать</string>
+    <string name="alarm_tray_title">PurrWave продолжает работать</string>
     <string name="alarm_tray_text">Он ждёт в трее ваш будильник: %1$s</string>
     <string name="fluid_scene">Сцена</string>
     <string name="fluid_scene_mesh">Расплавленная обложка</string>
@@ -5047,7 +5048,7 @@
     <string name="studio_change_refused">SoundCloud отклонил изменение для некоторых треков: %1$d</string>
     <string name="studio_select_all">Выбрать все</string>
     <string name="studio_selected_count">Выбрано: %1$d</string>
-    <string name="studio_delete_kept">KittyTune по возможности сохраняет их данные и обложки на этом устройстве, но не звук.</string>
+    <string name="studio_delete_kept">PurrWave по возможности сохраняет их данные и обложки на этом устройстве, но не звук.</string>
     <string name="studio_deleted_title">Удалённые треки</string>
     <string name="studio_deleted_hint">Их данные хранятся на этом устройстве. Чтобы загрузить снова, нужен только аудиофайл.</string>
     <string name="studio_deleted_reuse">Загрузить снова</string>
@@ -5142,7 +5143,7 @@
     <string name="support_format_standard_sub">Лёгкий MP3, который играет везде</string>
     <string name="support_preparing">SoundCloud готовит файл, это может занять минуту</string>
     <string name="support_also_sold">Также продаёт этот артист</string>
-    <string name="support_honest_note">Эти ссылки выбрал артист. KittyTune ничего на них не зарабатывает.</string>
+    <string name="support_honest_note">Эти ссылки выбрал артист. PurrWave ничего на них не зарабатывает.</string>
     <string name="purchases_title">Мои покупки</string>
     <string name="support_link_title">Ссылка артиста</string>
     <string name="support_buy_original">Вы получите оригинальный файл от %1$s в полном качестве и напрямую поддержите артиста. Он останется у вас навсегда.</string>
@@ -5185,7 +5186,7 @@
     <string name="scacc_email_resend">Не подтверждён: нажмите, чтобы получить письмо ещё раз</string>
     <string name="scacc_group_account">Аккаунт</string>
     <string name="scacc_delete_title">Удалить мой аккаунт SoundCloud</string>
-    <string name="scacc_delete_sub">Навсегда, а не только в KittyTune</string>
+    <string name="scacc_delete_sub">Навсегда, а не только в PurrWave</string>
     <string name="scacc_delete_msg">Аккаунт, треки, комментарии и статистика будут удалены из SoundCloud. Это нельзя отменить.</string>
     <string name="scacc_delete_type">Введите %1$s для подтверждения</string>
     <string name="scacc_delete_action">Удалить навсегда</string>
@@ -5240,11 +5241,11 @@
     <string name="account_label_consumer_sub">Тариф для прослушивания</string>
     <string name="account_status_active">Активно</string>
     <string name="account_stat_quota">Квота загрузки</string>
-    <string name="scacc_delete_here">После этого KittyTune выйдет из аккаунта. Загрузки и созданные здесь плейлисты останутся на устройстве.</string>
+    <string name="scacc_delete_here">После этого PurrWave выйдет из аккаунта. Загрузки и созданные здесь плейлисты останутся на устройстве.</string>
     <string name="scacc_delete_subscribed">У вас активная подписка. Сначала отмените её.</string>
     <string name="scacc_delete_unknown">SoundCloud недоступен, поэтому неизвестно, удалён ли аккаунт. Проверьте соединение и попробуйте снова.</string>
     <string name="scacc_deleted_title">Ваш аккаунт SoundCloud удалён</string>
-    <string name="scacc_deleted_msg">Вы вышли из KittyTune. Загрузки и созданные здесь плейлисты остались на устройстве. Можно продолжить как гость или войти в другой аккаунт.</string>
+    <string name="scacc_deleted_msg">Вы вышли из PurrWave. Загрузки и созданные здесь плейлисты остались на устройстве. Можно продолжить как гость или войти в другой аккаунт.</string>
     <string name="release_upcoming">Скоро выйдет</string>
     <string name="release_latest">Последний релиз</string>
     <string name="release_album_in">До выхода альбома</string>

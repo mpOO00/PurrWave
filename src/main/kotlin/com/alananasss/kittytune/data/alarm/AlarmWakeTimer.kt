@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
 /**
- * Asks the system to wake the computer, and to open KittyTune if it was closed, a little before the next alarm.
+ * Asks the system to wake the computer, and to open PurrWave if it was closed, a little before the next alarm.
  * The alarm itself always rings from the app: a timer that starts it while it is already running changes nothing.
  *
  * systemd (user timer) on Linux and the Task Scheduler on Windows wake a sleeping computer by themselves, unless its
@@ -25,8 +25,8 @@ internal object AlarmWakeTimer {
     /** What the timers start the app with: no window until the alarm rings, and nothing at all if it is running. */
     const val ARGUMENT = "--alarm-wake"
     const val LEAD_MS = 60_000L
-    private const val NAME = "kittytune-alarm"
-    private const val WINDOWS_TASK = "KittyTune Alarm"
+    private const val NAME = "purrwave-alarm"
+    private const val WINDOWS_TASK = "PurrWave Alarm"
 
     private val os = System.getProperty("os.name").lowercase()
     private var scheduled: Long? = null
@@ -86,7 +86,7 @@ internal object AlarmWakeTimer {
 
     internal fun systemdTimer(at: Long, wake: Boolean) = """
         |[Unit]
-        |Description=KittyTune alarm
+        |Description=PurrWave alarm
         |
         |[Timer]
         |OnCalendar=@${at / 1000}
@@ -102,7 +102,7 @@ internal object AlarmWakeTimer {
     /** [environment]: the session's screen, which not every desktop passes on to systemd. */
     internal fun systemdService(exe: String, environment: Map<String, String> = emptyMap()) = """
         |[Unit]
-        |Description=KittyTune alarm
+        |Description=PurrWave alarm
         |
         |[Service]
         |Type=exec
@@ -172,7 +172,7 @@ internal object AlarmWakeTimer {
             run("schtasks", "/Delete", "/TN", WINDOWS_TASK, "/F")
             return State.IDLE
         }
-        val file = File.createTempFile("kittytune-alarm", ".xml")
+        val file = File.createTempFile("purrwave-alarm", ".xml")
         try {
             file.writeText(windowsTask(exe.path, at), Charsets.UTF_16)
             if (!run("schtasks", "/Create", "/TN", WINDOWS_TASK, "/XML", file.path, "/F")) return State.REFUSED
@@ -209,7 +209,7 @@ internal object AlarmWakeTimer {
     /** Replaces the wake-ups given to `pmset` earlier, and only ours: other apps have theirs in the same list. */
     internal fun macPermission(old: List<Long>, new: List<Long>, zone: ZoneId = ZoneId.systemDefault()): String {
         val format = DateTimeFormatter.ofPattern("MM/dd/yy HH:mm:ss", java.util.Locale.ROOT)
-        fun event(at: Long) = "wake '${format.format(Instant.ofEpochMilli(at).atZone(zone))}' KittyTune"
+        fun event(at: Long) = "wake '${format.format(Instant.ofEpochMilli(at).atZone(zone))}' PurrWave"
         val commands = old.map { "/usr/bin/pmset schedule cancel ${event(it)}" } + new.map { "/usr/bin/pmset schedule ${event(it)}" }
         return "do shell script \"${commands.joinToString("; ").ifEmpty { "true" }}\" with administrator privileges"
     }

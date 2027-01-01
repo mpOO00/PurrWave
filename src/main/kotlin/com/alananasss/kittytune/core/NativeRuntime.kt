@@ -154,7 +154,7 @@ object NativeRuntime {
         val usedMb = (runtime.totalMemory() - runtime.freeMemory()) / (1024 * 1024)
         val file = File(dir, "kittytune-$reason-${usedMb}mb-${System.currentTimeMillis()}.hprof")
         org.graalvm.nativeimage.VMRuntime.dumpHeap(file.absolutePath, true)
-        System.err.println("KittyTune: heap dump ($reason, $usedMb MB in use) written to ${file.absolutePath}")
+        System.err.println("PurrWave: heap dump ($reason, $usedMb MB in use) written to ${file.absolutePath}")
     }
 
     private const val HEAP_WATCH_DEFAULT_MB = 300L

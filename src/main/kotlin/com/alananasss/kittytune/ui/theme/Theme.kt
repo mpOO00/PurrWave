@@ -55,7 +55,7 @@ object ThemeState {
     var coverMeshColors by mutableStateOf<List<Int>>(emptyList())
 }
 
-internal val KittyTuneDefaultSeedColor = Color(0xFF1565C0)
+internal val PurrWaveDefaultSeedColor = Color(0xFF7C4DDB)
 
 /**
  * How long the palette takes to travel to a new cover's colour. Long enough to read as a
@@ -142,7 +142,7 @@ internal fun rememberSoundTuneColorScheme(
             @Suppress("UNUSED_VARIABLE")
             val unused = end4Colors
             val fallbackScheme = rememberDynamicColorScheme(
-                seedColor = KittyTuneDefaultSeedColor,
+                seedColor = PurrWaveDefaultSeedColor,
                 isDark = useDarkTheme,
                 isAmoled = pureBlack,
                 style = PaletteStyle.Expressive,
@@ -154,7 +154,7 @@ internal fun rememberSoundTuneColorScheme(
         coverSeed == null && wantsWindowsAccent && isWindowsHost -> {
             com.alananasss.kittytune.data.theme.WindowsThemeManager.startWatching()
             val winColor by com.alananasss.kittytune.data.theme.WindowsThemeManager.accentColor.collectAsState()
-            val effectiveWinColor = ThemeState.previewKeyColor?.let { Color(it) } ?: winColor ?: KittyTuneDefaultSeedColor
+            val effectiveWinColor = ThemeState.previewKeyColor?.let { Color(it) } ?: winColor ?: PurrWaveDefaultSeedColor
             val specVersion = remember(colorSpec) { parseMaterialKolorColorSpec(colorSpec) }
 
             rememberDynamicColorScheme(
@@ -180,7 +180,7 @@ internal fun rememberSoundTuneColorScheme(
                 when {
                     coverSeed != null -> Color(coverSeed)
                     effectiveKeyColor != 0 -> Color(effectiveKeyColor)
-                    else -> KittyTuneDefaultSeedColor
+                    else -> PurrWaveDefaultSeedColor
                 }
             }
 
@@ -230,7 +230,7 @@ internal fun previewScheme(
 ): ColorScheme {
     val base = ThemePalettes.byId(palette)?.let { paletteScheme(it, isDark, pureBlack) } ?: dynamicColorScheme(
         seedColor = com.alananasss.kittytune.data.theme.WindowsThemeManager.accentColor.value?.takeIf { colorStyle.startsWith(WINDOWS_ACCENT) }
-            ?: if (keyColor != 0) Color(keyColor) else KittyTuneDefaultSeedColor,
+            ?: if (keyColor != 0) Color(keyColor) else PurrWaveDefaultSeedColor,
         isDark = isDark,
         isAmoled = pureBlack,
         style = parseMaterialKolorPaletteStyle(colorStyle),

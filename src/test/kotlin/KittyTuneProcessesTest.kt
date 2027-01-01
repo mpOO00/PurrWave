@@ -8,10 +8,10 @@ class KittyTuneProcessesTest {
     fun windowsLauncherAndItsMediaBridgeAreNotOtherInstances() {
         val processes = listOf(
             AppProcessInfo(10, null, "C:\\Windows\\explorer.exe"),
-            AppProcessInfo(100, 10, "C:\\KittyTune\\KittyTune.exe"),
-            AppProcessInfo(101, 100, "C:\\KittyTune\\KittyTune.exe"),
-            AppProcessInfo(102, 101, "C:\\Temp\\kittytune_smtc\\hash\\KittyTune.exe"),
-            AppProcessInfo(200, 10, "D:\\Other copy\\KittyTune.exe"),
+            AppProcessInfo(100, 10, "C:\\PurrWave\\PurrWave.exe"),
+            AppProcessInfo(101, 100, "C:\\PurrWave\\PurrWave.exe"),
+            AppProcessInfo(102, 101, "C:\\Temp\\purrwave_smtc\\hash\\PurrWave.exe"),
+            AppProcessInfo(200, 10, "D:\\Other copy\\PurrWave.exe"),
         )
         assertEquals(setOf(200L), otherKittyTuneProcessIds(101, processes))
     }
@@ -19,10 +19,10 @@ class KittyTuneProcessesTest {
     @Test
     fun unixAndWindowsExecutablePathsAreRecognized() {
         val processes = listOf(
-            AppProcessInfo(100, null, "/opt/KittyTune/KittyTune"),
-            AppProcessInfo(200, null, "/usr/bin/kitty-tune"),
-            AppProcessInfo(300, null, "C:\\Programs\\KittyTune.exe"),
-            AppProcessInfo(400, null, "kittytune"),
+            AppProcessInfo(100, null, "/opt/PurrWave/PurrWave"),
+            AppProcessInfo(200, null, "/usr/bin/purrwave"),
+            AppProcessInfo(300, null, "C:\\Programs\\PurrWave.exe"),
+            AppProcessInfo(400, null, "purrwave"),
         )
         assertEquals(setOf(200L, 300L, 400L), otherKittyTuneProcessIds(100, processes))
     }
@@ -30,7 +30,7 @@ class KittyTuneProcessesTest {
     @Test
     fun javaDevelopmentInstancesAreRecognizedWithoutMatchingUnrelatedJava() {
         val processes = listOf(
-            AppProcessInfo(100, null, "kittytune"),
+            AppProcessInfo(100, null, "purrwave"),
             AppProcessInfo(200, null, "/jdk/bin/java", "java com.alananasss.kittytune.MainKt"),
             AppProcessInfo(300, null, "C:\\jdk\\bin\\javaw.exe", "javaw com.alananasss.kittytune.MainKt"),
             AppProcessInfo(400, null, "/jdk/bin/java", "java org.gradle.launcher.daemon.bootstrap.GradleDaemon kittytune"),
@@ -42,8 +42,8 @@ class KittyTuneProcessesTest {
     @Test
     fun missingParentsDoNotHideUnrelatedInstances() {
         assertEquals(setOf(200L), otherKittyTuneProcessIds(100, listOf(
-            AppProcessInfo(100, 99, "kittytune"),
-            AppProcessInfo(200, 99, "kittytune"),
+            AppProcessInfo(100, 99, "purrwave"),
+            AppProcessInfo(200, 99, "purrwave"),
         )))
     }
 }

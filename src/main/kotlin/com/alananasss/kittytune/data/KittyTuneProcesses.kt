@@ -27,7 +27,7 @@ internal fun otherKittyTuneProcessIds(currentPid: Long, processes: List<AppProce
         if (commandLine.contains("gradledaemon") || commandLine.contains("gradleworkermain") ||
             commandLine.contains("gradlewrappermain")) return@filter false
         val name = process.command.substringAfterLast('/').substringAfterLast('\\').lowercase(Locale.ROOT)
-        name in setOf("kittytune.exe", "kittytune", "kitty-tune") ||
+        name in setOf("purrwave.exe", "purrwave") ||
             (name in setOf("java.exe", "javaw.exe", "java") &&
                 commandLine.contains("com.alananasss.kittytune.mainkt"))
     }.mapTo(mutableSetOf()) { it.pid }

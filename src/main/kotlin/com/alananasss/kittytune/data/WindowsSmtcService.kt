@@ -56,7 +56,7 @@ class WindowsSmtcService(
     private fun open() {
         // The launcher, for the Start Menu shortcut a portable install has to be given (see
         // WindowsShortcutIdentity). Dev runs have none and only patch shortcuts that already exist.
-        val launcher = com.alananasss.kittytune.core.AppLocation.executable?.takeIf { it.name.equals("KittyTune.exe", ignoreCase = true) }
+        val launcher = com.alananasss.kittytune.core.AppLocation.executable?.takeIf { it.name.equals("PurrWave.exe", ignoreCase = true) }
         controls = WinRtSmtc(
             appUserModelId = APP_USER_MODEL_ID,
             launcher = launcher,
@@ -142,7 +142,7 @@ class WindowsSmtcService(
     }
 
     companion object {
-        const val APP_USER_MODEL_ID = "KittyTune.KittyTune"
+        const val APP_USER_MODEL_ID = "PurrWave.PurrWave"
 
         /** Where versions up to 1.7.0 installed the helper executable; the updater still stops one left running. */
         internal const val LEGACY_BRIDGE_PATH = "app/smtc/KittyTune.exe"

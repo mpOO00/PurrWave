@@ -19,28 +19,28 @@ class LinuxWorkingSetTest {
     }
 
     private fun dropped(smaps: String) =
-        LinuxWorkingSet.droppableRanges(smaps.byteInputStream()) { LinuxWorkingSet.isPermanent(it, "/opt/KittyTune") }
+        LinuxWorkingSet.droppableRanges(smaps.byteInputStream()) { LinuxWorkingSet.isPermanent(it, "/opt/PurrWave") }
 
     @Test
     fun `clean code and data of the app are dropped`() {
-        val smaps = entry("1000-3000", "r-xp", "/opt/KittyTune/KittyTune", 8, 0, 0) +
+        val smaps = entry("1000-3000", "r-xp", "/opt/PurrWave/PurrWave", 8, 0, 0) +
             entry("5000-6000", "r--p", "/usr/lib/libLLVM.so.23.1", 4, 0, 0)
         assertEquals(listOf(0x1000L..0x2fffL, 0x5000L..0x5fffL), dropped(smaps))
     }
 
     @Test
     fun `pages that exist only in memory are never dropped`() {
-        assertTrue(dropped(entry("1000-3000", "r--p", "/opt/KittyTune/KittyTune", 8, 4, 0)).isEmpty(), "relocated")
-        assertTrue(dropped(entry("1000-3000", "r--p", "/opt/KittyTune/KittyTune", 4, 0, 4)).isEmpty(), "swapped out")
-        assertTrue(dropped(entry("1000-3000", "r--p", "/opt/KittyTune/KittyTune", 8, 0, null)).isEmpty(), "swap unknown")
+        assertTrue(dropped(entry("1000-3000", "r--p", "/opt/PurrWave/PurrWave", 8, 4, 0)).isEmpty(), "relocated")
+        assertTrue(dropped(entry("1000-3000", "r--p", "/opt/PurrWave/PurrWave", 4, 0, 4)).isEmpty(), "swapped out")
+        assertTrue(dropped(entry("1000-3000", "r--p", "/opt/PurrWave/PurrWave", 8, 0, null)).isEmpty(), "swap unknown")
     }
 
     @Test
     fun `writable, shared, anonymous and unloadable mappings are left alone`() {
-        val smaps = entry("1000-3000", "rw-p", "/opt/KittyTune/KittyTune", 8, 0, 0) +
-            entry("4000-5000", "r--s", "/opt/KittyTune/KittyTune", 4, 0, 0) +
+        val smaps = entry("1000-3000", "rw-p", "/opt/PurrWave/PurrWave", 8, 0, 0) +
+            entry("4000-5000", "r--s", "/opt/PurrWave/PurrWave", 4, 0, 0) +
             entry("6000-7000", "r--p", "", 4, 0, 0) +
-            entry("8000-9000", "r--p", "/opt/KittyTune/fonts/kittytune_flex.ttf", 4, 0, 0) +
+            entry("8000-9000", "r--p", "/opt/PurrWave/fonts/kittytune_flex.ttf", 4, 0, 0) +
             entry("a000-b000", "r-xp", "/usr/lib/alsa-lib/libasound_module_pcm_pipewire.so", 4, 0, 0) +
             entry("c000-d000", "r-xp", "/home/me/libwidevinecdm.so", 4, 0, 0)
         assertTrue(dropped(smaps).isEmpty())
@@ -48,8 +48,8 @@ class LinuxWorkingSetTest {
 
     @Test
     fun `only the app's own directory counts as the app`() {
-        assertTrue(LinuxWorkingSet.isPermanent("/opt/KittyTune/lib/libskiko-linux-x64.so", "/opt/KittyTune"))
-        assertFalse(LinuxWorkingSet.isPermanent("/opt/KittyTuneOther/libskiko-linux-x64.so", "/opt/KittyTune"))
+        assertTrue(LinuxWorkingSet.isPermanent("/opt/PurrWave/lib/libskiko-linux-x64.so", "/opt/PurrWave"))
+        assertFalse(LinuxWorkingSet.isPermanent("/opt/PurrWaveOther/libskiko-linux-x64.so", "/opt/PurrWave"))
     }
 
     @Test
@@ -59,7 +59,7 @@ class LinuxWorkingSetTest {
             7f0000500000-7f0000501000 rw-p 00000000 00:00 0 
             7f0000600000-7f0000a00000 ---p 00000000 00:00 0 
             55c6c11a5000-55c6c5ee2000 rw-p 00000000 00:00 0                          [heap]
-            7f0001000000-7f0002000000 rw-p 00000000 00:23 10 /opt/KittyTune/KittyTune
+            7f0001000000-7f0002000000 rw-p 00000000 00:23 10 /opt/PurrWave/PurrWave
             ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
         """.trimIndent()
         assertEquals(
@@ -96,8 +96,8 @@ class LinuxWorkingSetTest {
         val maps = """
             7f0000000000-7f0000400000 rw-p 00000000 00:00 0
             55c6c11a5000-55c6c5ee2000 rw-p 00000000 00:00 0                          [heap]
-            7f0000500000-7f0000600000 rw-p 00000000 00:23 10 /opt/KittyTune/KittyTune
-            7f0000600000-7f0000700000 r-xp 00000000 00:23 10 /opt/KittyTune/KittyTune
+            7f0000500000-7f0000600000 rw-p 00000000 00:23 10 /opt/PurrWave/PurrWave
+            7f0000600000-7f0000700000 r-xp 00000000 00:23 10 /opt/PurrWave/PurrWave
             7f0000700000-7f0000800000 ---p 00000000 00:00 0
             7f0000800000-7f0000900000 rw-s 00000000 00:01 5 /memfd:gdk-wayland (deleted)
             7f0000900000-7f0000a00000 rw-p 00000000 00:05 9 /dev/nvidia0

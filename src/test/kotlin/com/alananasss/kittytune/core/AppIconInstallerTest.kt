@@ -86,17 +86,17 @@ class AppIconInstallerTest {
         val tempDir = Files.createTempDirectory("launcher_detect_test").toFile()
         try {
             // Case 1: Name contains "KittyTune"
-            val fileByName = File(tempDir, "KittyTune.lnk").apply { writeText("dummy") }
+            val fileByName = File(tempDir, "PurrWave.lnk").apply { writeText("dummy") }
             assertTrue(method.invoke(AppIconInstaller, fileByName) as Boolean)
 
             // Case 2: Content contains ASCII "KittyTune.exe"
             val fileAscii = File(tempDir, "shortcut_a.lnk")
-            fileAscii.writeBytes("Header_KittyTune.exe_Tail".toByteArray(Charsets.US_ASCII))
+            fileAscii.writeBytes("Header_PurrWave.exe_Tail".toByteArray(Charsets.US_ASCII))
             assertTrue(method.invoke(AppIconInstaller, fileAscii) as Boolean)
 
             // Case 3: Content contains UTF-16LE "KittyTune.exe"
             val fileUtf16 = File(tempDir, "shortcut_u.lnk")
-            fileUtf16.writeBytes("Header_KittyTune.exe_Tail".toByteArray(Charsets.UTF_16LE))
+            fileUtf16.writeBytes("Header_PurrWave.exe_Tail".toByteArray(Charsets.UTF_16LE))
             assertTrue(method.invoke(AppIconInstaller, fileUtf16) as Boolean)
 
             // Case 4: Unrelated file

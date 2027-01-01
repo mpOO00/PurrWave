@@ -14,22 +14,22 @@ class LinuxAudioIntegrationTest {
     @Test
     fun `routing selects streams by exact PID rather than application name`() {
         val input = """[
-            {"index":1,"properties":{"application.process.id":"42","application.name":"KittyTune"}},
-            {"index":2,"properties":{"application.process.id":"43","application.name":"KittyTune"}},
-            {"index":3,"properties":{"application.name":"KittyTune"}},
+            {"index":1,"properties":{"application.process.id":"42","application.name":"PurrWave"}},
+            {"index":2,"properties":{"application.process.id":"43","application.name":"PurrWave"}},
+            {"index":3,"properties":{"application.name":"PurrWave"}},
             {"index":4,"properties":{"application.process.id":42,"application.name":"Java"}}
         ]"""
         assertEquals(listOf("1", "4"), LinuxAudioIntegration.ownStreamIds(input, "42"))
     }
 
     @Test
-    fun `native audio environment identifies KittyTune on both Linux sound servers`() {
+    fun `native audio environment identifies PurrWave on both Linux sound servers`() {
         assumeTrue(System.getProperty("os.name").lowercase().contains("linux"))
         LinuxAudioIntegration.initialize()
         val props = LinuxAudioIntegration.nativeEnvironment("PIPEWIRE_ALSA").orEmpty()
-        assertTrue(props.contains("application.name=KittyTune"))
+        assertTrue(props.contains("application.name=PurrWave"))
         assertTrue(props.contains("application.icon-name=${LinuxAppIdHelper.APP_ID}"))
-        assertEquals("KittyTune", LinuxAudioIntegration.nativeEnvironment("PULSE_PROP_application.name"))
+        assertEquals("PurrWave", LinuxAudioIntegration.nativeEnvironment("PULSE_PROP_application.name"))
         assertEquals(LinuxAppIdHelper.APP_ID, LinuxAudioIntegration.nativeEnvironment("PULSE_PROP_application.icon_name"))
     }
 
@@ -46,7 +46,7 @@ class LinuxAudioIntegrationTest {
         try {
             val names = listOf("kittytune_test_a_${ProcessHandle.current().pid()}", "kittytune_test_b_${ProcessHandle.current().pid()}")
             for (name in names) modules += run("pactl", "load-module", "module-null-sink", "sink_name=$name",
-                "sink_properties=\"device.description=KittyTuneTest priority.session=0\"").trim()
+                "sink_properties=\"device.description=PurrWaveTest priority.session=0\"").trim()
             val baseline = assertNotNull(LinuxAudioManager.getDefaultSinkId())
             val foreign = inputs().associate { it.asJsonObject.get("index").asString to it.asJsonObject.get("sink").asString }
             val sinks = JsonParser.parseString(run("pactl", "--format=json", "list", "sinks")).asJsonArray
@@ -60,7 +60,7 @@ class LinuxAudioIntegrationTest {
                     for (item in streams) {
                         val stream = item.asJsonObject
                         val props = stream.getAsJsonObject("properties")
-                        assertEquals("KittyTune", props.get("application.name")?.asString)
+                        assertEquals("PurrWave", props.get("application.name")?.asString)
                         assertEquals(LinuxAppIdHelper.APP_ID,
                             (props.get("application.icon_name") ?: props.get("application.icon-name"))?.asString)
                         assertEquals(sinks[destination.ifEmpty { baseline }], stream.get("sink").asString)

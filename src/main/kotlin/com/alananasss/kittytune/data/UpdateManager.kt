@@ -86,21 +86,21 @@ object UpdateManager {
 
     fun testLocalInstall(installerFile: File? = null) {
         val downloadsDir = File(System.getProperty("user.home"), "Downloads")
-        val updateDir = File(System.getProperty("java.io.tmpdir"), "KittyTuneUpdates")
+        val updateDir = File(System.getProperty("java.io.tmpdir"), "PurrWaveUpdates")
         val isWin = System.getProperty("os.name", "").lowercase().contains("win")
         val validExts = if (isWin) listOf(".msi") else listOf(".deb", ".rpm", ".pkg.tar.zst", ".dmg", ".appimage")
         val file = installerFile
             // Check update temp dir for valid update file
             ?: updateDir.listFiles()
-                ?.filter { f -> (f.name.startsWith("update_") || f.name.startsWith("KittyTune", ignoreCase = true) || f.name.startsWith("kitty-tune", ignoreCase = true)) && validExts.any { f.name.endsWith(it, ignoreCase = true) } }
+                ?.filter { f -> (f.name.startsWith("update_") || f.name.startsWith("PurrWave", ignoreCase = true) || f.name.startsWith("kitty-tune", ignoreCase = true)) && validExts.any { f.name.endsWith(it, ignoreCase = true) } }
                 ?.maxByOrNull { it.lastModified() }
             // Check cache dir for valid update file
             ?: AppDirs.cacheDir.listFiles()
-                ?.filter { f -> (f.name.startsWith("update_") || f.name.startsWith("KittyTune", ignoreCase = true) || f.name.startsWith("kitty-tune", ignoreCase = true)) && validExts.any { f.name.endsWith(it, ignoreCase = true) } }
+                ?.filter { f -> (f.name.startsWith("update_") || f.name.startsWith("PurrWave", ignoreCase = true) || f.name.startsWith("kitty-tune", ignoreCase = true)) && validExts.any { f.name.endsWith(it, ignoreCase = true) } }
                 ?.maxByOrNull { it.lastModified() }
             // Check Downloads folder for valid KittyTune installer
             ?: downloadsDir.listFiles()
-                ?.filter { f -> (f.name.startsWith("KittyTune", ignoreCase = true) || f.name.startsWith("kitty-tune", ignoreCase = true)) && validExts.any { f.name.endsWith(it, ignoreCase = true) } }
+                ?.filter { f -> (f.name.startsWith("PurrWave", ignoreCase = true) || f.name.startsWith("kitty-tune", ignoreCase = true)) && validExts.any { f.name.endsWith(it, ignoreCase = true) } }
                 ?.maxByOrNull { it.lastModified() }
             ?: return
         downloadedInstallerFile = file
@@ -197,6 +197,17 @@ object UpdateManager {
             }
         }
 
+        if (testFeedUrl == null && !com.alananasss.kittytune.core.Brand.updatesEnabled) {
+            // PurrWave fork: no update channel of its own yet, so never pull KittyTune installers.
+            _status.value = if (isManual) UpdateStatus.NO_UPDATE else UpdateStatus.IDLE
+            if (isManual) {
+                com.alananasss.kittytune.core.Toaster.show(
+                    com.alananasss.kittytune.core.str("update_channel_unavailable")
+                )
+            }
+            return
+        }
+
         _status.value = UpdateStatus.CHECKING
 
         try {
@@ -205,8 +216,10 @@ object UpdateManager {
             val release = if (testFeedUrl != null) {
                 newestRelease(fetchTestFeed(testFeedUrl), currentVersion) ?: GithubRelease()
             } else {
-                runCatching { newestRelease(GithubClient.api.getReleases(), currentVersion) }.getOrNull()
-                    ?: GithubClient.api.getLatestRelease()
+                runCatching {
+                    newestRelease(GithubClient.api.getReleases(com.alananasss.kittytune.core.Brand.UPDATE_REPO), currentVersion)
+                }.getOrNull()
+                    ?: GithubClient.api.getLatestRelease(com.alananasss.kittytune.core.Brand.UPDATE_REPO)
             }
 
             releaseInfo = release
@@ -285,7 +298,7 @@ object UpdateManager {
 
     suspend fun downloadUpdate() {
         if (isRunningOnNix()) {
-            val url = releaseInfo?.releaseUrl ?: "https://github.com/alan7383/KittyTuneDesktop/releases"
+            val url = releaseInfo?.releaseUrl ?: com.alananasss.kittytune.core.Brand.releasesUrl
             com.alananasss.kittytune.core.openUrl(url)
             return
         }
@@ -300,7 +313,7 @@ object UpdateManager {
         // A stand-alone download is not an in-place update for a native-package user.
         if (asset.name.endsWith(".AppImage", ignoreCase = true) && portableImage == null) {
             _status.value = UpdateStatus.AVAILABLE
-            com.alananasss.kittytune.core.openUrl(releaseInfo?.releaseUrl ?: "https://github.com/alan7383/KittyTuneDesktop/releases")
+            com.alananasss.kittytune.core.openUrl(releaseInfo?.releaseUrl ?: com.alananasss.kittytune.core.Brand.releasesUrl)
             return
         }
 
@@ -309,7 +322,7 @@ object UpdateManager {
 
         withContext(Dispatchers.IO) {
             try {
-                val updateDir = File(System.getProperty("java.io.tmpdir"), "KittyTuneUpdates").apply { mkdirs() }
+                val updateDir = File(System.getProperty("java.io.tmpdir"), "PurrWaveUpdates").apply { mkdirs() }
                 // Use the exact asset name. Windows Installer (MSI) validates the package name against
                 // its registered database during repair/upgrades; an 'update_' prefix causes Error 1316/1603.
                 var file = File(updateDir, asset.name)
@@ -338,7 +351,7 @@ object UpdateManager {
 
                 val requestBuilder = Request.Builder()
                     .url(asset.browserDownloadUrl)
-                    .header("User-Agent", "KittyTuneDesktop")
+                    .header("User-Agent", "PurrWaveDesktop")
 
                 if (existingLength > 0) {
                     requestBuilder.header("Range", "bytes=$existingLength-")
@@ -394,7 +407,7 @@ object UpdateManager {
                             }
                         }
                     } catch (e: java.io.FileNotFoundException) {
-                        val fallbackFile = File(File(System.getProperty("java.io.tmpdir"), "KittyTuneUpdates"), "${System.currentTimeMillis()}_${asset.name}")
+                        val fallbackFile = File(File(System.getProperty("java.io.tmpdir"), "PurrWaveUpdates"), "${System.currentTimeMillis()}_${asset.name}")
                         body.byteStream().use { input ->
                             FileOutputStream(fallbackFile, false).use { output ->
                                 val buffer = ByteArray(8 * 1024)
@@ -538,15 +551,15 @@ object UpdateManager {
 
     internal fun resolveKittyTuneExe(): File? {
         com.alananasss.kittytune.core.AppLocation.executable?.let { exe ->
-            return exe.takeIf { it.isFile && it.name.equals("KittyTune.exe", ignoreCase = true) }
+            return exe.takeIf { it.isFile && it.name.equals("PurrWave.exe", ignoreCase = true) }
         }
         val possibleExePaths = mutableListOf<File>()
         possibleExePaths.addAll(listOfNotNull(
-            File(System.getenv("LOCALAPPDATA") ?: "", "Programs/KittyTune/kittytune/KittyTune.exe"),
-            File(System.getenv("LOCALAPPDATA") ?: "", "KittyTune/KittyTune.exe"),
-            File(System.getenv("LOCALAPPDATA") ?: "", "Programs/KittyTune/KittyTune.exe"),
-            File(System.getProperty("user.dir") ?: "", "KittyTune.exe"),
-            File(System.getenv("ProgramFiles") ?: "", "KittyTune/KittyTune.exe")
+            File(System.getenv("LOCALAPPDATA") ?: "", "Programs/PurrWave/purrwave/PurrWave.exe"),
+            File(System.getenv("LOCALAPPDATA") ?: "", "PurrWave/PurrWave.exe"),
+            File(System.getenv("LOCALAPPDATA") ?: "", "Programs/PurrWave/PurrWave.exe"),
+            File(System.getProperty("user.dir") ?: "", "PurrWave.exe"),
+            File(System.getenv("ProgramFiles") ?: "", "PurrWave/PurrWave.exe")
         ))
         return possibleExePaths.firstOrNull { it.exists() && it.isFile }
     }
@@ -662,7 +675,7 @@ object UpdateManager {
 
             Log "Stopping processes for ${'$'}exePath..."
             ${'$'}bridgePath = [IO.Path]::GetFullPath((Join-Path ${'$'}installDir '${WindowsSmtcService.LEGACY_BRIDGE_PATH}'))
-            ${'$'}procs = Get-Process -Name "KittyTune", "WindowsSmtcBridge" -ErrorAction SilentlyContinue | Where-Object {
+            ${'$'}procs = Get-Process -Name "PurrWave", "WindowsSmtcBridge" -ErrorAction SilentlyContinue | Where-Object {
                 try {
                     ${'$'}processPath = [IO.Path]::GetFullPath(${'$'}_.Path)
                     ${'$'}processPath.Equals(${'$'}exePath,[StringComparison]::OrdinalIgnoreCase) -or
@@ -737,7 +750,7 @@ object UpdateManager {
                             _status.value = UpdateStatus.ERROR
                             return
                         }
-                        val tmpDir = File(System.getProperty("java.io.tmpdir"), "KittyTuneUpdates")
+                        val tmpDir = File(System.getProperty("java.io.tmpdir"), "PurrWaveUpdates")
                         tmpDir.mkdirs()
                         val scriptFile = File(tmpDir, "update_install_${System.currentTimeMillis()}.ps1")
                         val logFile = File(tmpDir, "kittytune_updater.log")
@@ -917,7 +930,7 @@ object UpdateManager {
 
     private fun cleanupOldUpdateCache() {
         try {
-            val updateDir = File(System.getProperty("java.io.tmpdir"), "KittyTuneUpdates")
+            val updateDir = File(System.getProperty("java.io.tmpdir"), "PurrWaveUpdates")
             if (updateDir.exists()) {
                 updateDir.listFiles()?.forEach { f ->
                     if (f.canonicalFile != portableImage && f.isFile && (f.name.endsWith(".msi", ignoreCase = true) || f.name.endsWith(".exe", ignoreCase = true) || f.name.startsWith("update_"))) {
@@ -989,7 +1002,7 @@ object UpdateManager {
     private val testFeedUrl: String? = System.getenv("KITTYTUNE_UPDATE_FEED")?.trim()?.takeIf { it.isNotEmpty() }
 
     private fun fetchTestFeed(url: String): List<GithubRelease> {
-        val request = Request.Builder().url(url).header("User-Agent", "KittyTuneDesktop").build()
+        val request = Request.Builder().url(url).header("User-Agent", "PurrWaveDesktop").build()
         client.newCall(request).execute().use { response ->
             check(response.isSuccessful) { "Update feed answered HTTP ${response.code}" }
             return com.google.gson.Gson().fromJson(response.body.string(), Array<GithubRelease>::class.java).toList()

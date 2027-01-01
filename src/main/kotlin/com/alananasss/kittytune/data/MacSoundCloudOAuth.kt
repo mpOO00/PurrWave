@@ -11,7 +11,7 @@ import java.util.concurrent.Executors
 
 /** Uses the bundled app itself: no generated scripts, helper install, or persisted OAuth secrets. */
 internal object MacSoundCloudOAuth {
-    private const val BUNDLE_ID = "com.alananasss.kittytune"
+    private const val BUNDLE_ID = "com.purrwave.desktop"
     @Volatile private var installed = false
     @Volatile private var target: Target? = null
     private data class Target(val state: String, val port: Int)
@@ -60,21 +60,21 @@ internal object MacSoundCloudOAuth {
     }
 
     fun prepare(state: String, port: Int): AutoCloseable {
-        check(installed) { "macOS URL events unavailable. Please use the packaged KittyTune.app." }
+        check(installed) { "macOS URL events unavailable. Please use the packaged PurrWave.app." }
         // The bundle around the running executable; do not guess a user's Applications/home directory.
         val bundle = com.alananasss.kittytune.core.AppLocation.macBundle
-            ?: error("Please sign in using the packaged KittyTune.app, rather than Gradle run.")
+            ?: error("Please sign in using the packaged PurrWave.app, rather than Gradle run.")
         val cf = Native.load("CoreFoundation", CoreFoundation::class.java)
         val ls = Native.load("CoreServices", LaunchServices::class.java)
         val bytes = bundle.absolutePath.toByteArray(Charsets.UTF_8)
         val url = cf.CFURLCreateFromFileSystemRepresentation(null, bytes, bytes.size.toLong(), 1)
-            ?: error("Could not locate the KittyTune app bundle.")
+            ?: error("Could not locate the PurrWave app bundle.")
         val scheme = cf.CFStringCreateWithCString(null, "sc", 0x08000100)
         val identifier = cf.CFStringCreateWithCString(null, BUNDLE_ID, 0x08000100)
         try {
-            check(ls.LSRegisterURL(url, 1) == 0) { "Could not register KittyTune with macOS." }
+            check(ls.LSRegisterURL(url, 1) == 0) { "Could not register PurrWave with macOS." }
             check(ls.LSSetDefaultHandlerForURLScheme(scheme, identifier) == 0) {
-                "Could not select KittyTune for SoundCloud links. Check macOS permissions and retry."
+                "Could not select PurrWave for SoundCloud links. Check macOS permissions and retry."
             }
         } finally {
             cf.CFRelease(url)

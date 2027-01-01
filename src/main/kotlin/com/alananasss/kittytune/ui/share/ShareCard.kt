@@ -161,7 +161,7 @@ fun ShareCard(
                 modifier = Modifier.size(18.dp),
             )
             Text(
-                text = "KittyTune",
+                text = "PurrWave",
                 color = style.onBackground.copy(alpha = 0.78f),
                 fontSize = 13.sp,
                 fontWeight = FontWeight.SemiBold,

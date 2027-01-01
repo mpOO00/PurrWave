@@ -650,6 +650,7 @@ object R {
         const val btn_copy = "btn_copy"
         const val update_btn_download = "update_btn_download"
         const val update_downloading = "update_downloading"
+        const val update_channel_unavailable = "update_channel_unavailable"
         const val pref_auto_update = "pref_auto_update"
         const val action_unlike = "action_unlike"
         const val desc_selected = "desc_selected"

@@ -125,7 +125,7 @@ internal class DiscordRPC(
 
     @Synchronized
     fun copyLog(): String = buildString {
-        appendLine("KittyTune ${BuildConfig.VERSION_NAME} — Discord Rich Presence")
+        appendLine("PurrWave ${BuildConfig.VERSION_NAME} — Discord Rich Presence")
         appendLine("${System.getProperty("os.name")} ${System.getProperty("os.version")} (${System.getProperty("os.arch")})")
         appendLine()
         events.forEach { appendLine(it) }

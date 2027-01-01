@@ -35,7 +35,7 @@ object LinuxAppIdHelper {
 
     /**
      * Names the program for GTK, before anything initialises it. The windows are GTK windows, and GTK takes their
-     * Wayland app_id and X11 WM_CLASS from the program name, which is the executable's name ("KittyTune") unless set:
+     * Wayland app_id and X11 WM_CLASS from the program name, which is the executable's name ("PurrWave") unless set:
      * Nucleus' own startup.wm.class only reaches AWT windows. Without this the native build's windows did not match
      * kittytune.desktop, so docks and taskbars showed them without their launcher.
      */

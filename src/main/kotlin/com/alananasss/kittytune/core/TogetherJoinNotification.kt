@@ -11,7 +11,7 @@ import kotlinx.coroutines.withContext
  * no osascript, no D-Bus proxy of our own.
  */
 internal object TogetherJoinNotification {
-    private const val TITLE = "KittyTune Together"
+    private const val TITLE = "PurrWave Together"
 
     @Volatile
     private var ready = false

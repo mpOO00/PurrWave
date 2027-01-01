@@ -16,7 +16,7 @@ class CdmSurvivesUpdateTest {
     @Test fun aLegacyInstallIsMovedOutOfTheMsiFolderAndSurvivesItsRemoval() {
         assumeTrue(NativeCdmSetup.windows)
         val msiFolder = File(profile.root, "KittyTune")
-        val installDirectory = File(profile.root, "KittyTuneCdm")
+        val installDirectory = File(profile.root, "PurrWaveCdm")
         val config = File(installDirectory, "cdm-sidecar.json")
         val legacyConfig = File(msiFolder, config.name)
         NativeCdmSetup.migrateLegacyInstall(config, legacyConfig)

@@ -17,7 +17,7 @@ import kotlin.concurrent.thread
  */
 object ProtocolHandlerInstaller {
 
-    private const val BUNDLE_ID = "com.alananasss.kittytune"
+    private const val BUNDLE_ID = "com.purrwave.desktop"
     private const val STAMP_FILE_NAME = "protocol_handler_stamp.txt"
 
     @Volatile
@@ -53,7 +53,7 @@ object ProtocolHandlerInstaller {
     internal fun repairWindowsProtocolRegistration(baseKey: String, exePath: String): Boolean {
         val registry = WinReg.HKEY_CURRENT_USER
         val values = listOf(
-            Triple(baseKey, "", "URL:KittyTune Protocol"),
+            Triple(baseKey, "", "URL:PurrWave Protocol"),
             Triple(baseKey, "URL Protocol", ""),
             Triple("$baseKey\\DefaultIcon", "", "\"$exePath\",0"),
             Triple("$baseKey\\shell\\open\\command", "", buildWindowsOpenCommand(exePath)),
@@ -73,16 +73,16 @@ object ProtocolHandlerInstaller {
 
     internal fun locateWindowsExecutable(): File? {
         val candidates = buildList {
-            AppLocation.executable?.takeIf { it.name.equals("KittyTune.exe", ignoreCase = true) }?.let { add(it) }
+            AppLocation.executable?.takeIf { it.name.equals("PurrWave.exe", ignoreCase = true) }?.let { add(it) }
             System.getenv("LOCALAPPDATA")?.takeIf { it.isNotBlank() }?.let { localAppData ->
-                add(File(localAppData, "KittyTune\\KittyTune.exe"))
-                add(File(localAppData, "Programs\\KittyTune\\KittyTune.exe"))
+                add(File(localAppData, "PurrWave\\PurrWave.exe"))
+                add(File(localAppData, "Programs\\PurrWave\\PurrWave.exe"))
             }
             System.getenv("ProgramFiles")?.takeIf { it.isNotBlank() }?.let { pf ->
-                add(File(pf, "KittyTune\\KittyTune.exe"))
+                add(File(pf, "PurrWave\\PurrWave.exe"))
             }
         }
-        return candidates.firstOrNull { it.isFile && it.name.equals("KittyTune.exe", ignoreCase = true) }
+        return candidates.firstOrNull { it.isFile && it.name.equals("PurrWave.exe", ignoreCase = true) }
     }
 
     private fun registerLinux() {

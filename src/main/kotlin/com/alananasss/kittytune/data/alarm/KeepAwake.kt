@@ -16,7 +16,7 @@ internal class KeepAwake : AutoCloseable {
 
     init {
         when {
-            os.contains("win") -> thread(name = "KittyTune KeepAwake", isDaemon = true) {
+            os.contains("win") -> thread(name = "PurrWave KeepAwake", isDaemon = true) {
                 // The request belongs to the thread that makes it, so that thread has to stay.
                 runCatching {
                     // By name, not through an interface: the shipped executable only knows those traced for it.
@@ -30,7 +30,7 @@ internal class KeepAwake : AutoCloseable {
             os.contains("mac") -> start("caffeinate", "-dis", "-w", pid)
             // tail ends with the app: a crash must not leave the computer unable to sleep.
             else -> start(
-                "systemd-inhibit", "--what=idle:sleep:handle-lid-switch", "--who=KittyTune", "--why=Alarm", "--mode=block",
+                "systemd-inhibit", "--what=idle:sleep:handle-lid-switch", "--who=PurrWave", "--why=Alarm", "--mode=block",
                 "tail", "--pid=$pid", "-f", "/dev/null",
             )
         }

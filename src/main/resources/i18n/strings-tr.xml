@@ -4,7 +4,7 @@
     <string name="about_check_updates">Güncellemeleri denetle</string>
     <string name="about_credits">Katkıda Bulunanlar</string>
     <string name="about_credits_title">Emeği Geçenler ve Katkıda Bulunanlar</string>
-    <string name="about_credits_subtitle">KittyTune\'u daha iyi hale getirmeye yardımcı olan herkese içten teşekkürler.</string>
+    <string name="about_credits_subtitle">PurrWave\'u daha iyi hale getirmeye yardımcı olan herkese içten teşekkürler.</string>
     <string name="about_credits_dev_section">Geliştirme</string>
     <string name="about_credits_translation_section">Çeviriler</string>
     <string name="about_credits_community_section">Topluluk ve QA</string>
@@ -13,8 +13,8 @@
     <string name="about_credits_filter_translation">Çeviriler</string>
     <string name="about_credits_filter_community">Topluluk</string>
     <string name="about_credits_contribute_section">Katkıda bulunmak ister misiniz?</string>
-    <string name="about_credits_crowdin_title">KittyTune\'u Çevir</string>
-    <string name="about_credits_crowdin_desc">Crowdin\'de KittyTune\'un kendi dilinize kazandırılmasına yardımcı olun</string>
+    <string name="about_credits_crowdin_title">PurrWave\'u Çevir</string>
+    <string name="about_credits_crowdin_desc">Crowdin\'de PurrWave\'un kendi dilinize kazandırılmasına yardımcı olun</string>
     <string name="about_credits_discord_title">Discord Topluluğuna Katıl</string>
     <string name="about_credits_discord_desc">Toplulukla sohbet et, hataları bildir ve geri bildirim paylaş</string>
     <string name="about_credits_github_title">Koda Katkıda Bulunun</string>
@@ -28,7 +28,7 @@
     <string name="about_help_group">Yardım ve Açık Kaynak</string>
     <string name="about_kofi_btn">Ko-fi</string>
     <string name="about_kofi_desc">Bu proje tamamen ücretsiz ve açık kaynaklıdır. Çalışmalarımı beğeniyorsan, Ko-fi üzerinden bana bir kahve ısmarlayarak geliştirmeyi desteklemeyi düşünebilirsin!</string>
-    <string name="about_kofi_title">KittyTune\'u Destekle</string>
+    <string name="about_kofi_title">PurrWave\'u Destekle</string>
     <string name="about_role_dev">Yaratıcı ve Baş Geliştirici</string>
     <string name="about_role_dev_desc">Uygulama mimarisi, özellikler ve arayüz tasarımı</string>
     <string name="about_role_translation_ru">Rusça Çeviri</string>
@@ -42,10 +42,10 @@
     <string name="about_role_right_hand">Projenin yaratıcısının sağ kolu</string>
     <string name="about_role_right_hand_desc">Önerileri, uygulama testleri ve tablet deneyimine dair geri bildirimleriyle projenin gelişimine katkı sağlıyor</string>
     <string name="about_role_audio_performance">Geliştirici</string>
-    <string name="about_role_audio_performance_desc">Ses oynatma ve performans üzerine çalışarak KittyTune’un daha akıcı ve güvenilir olmasına katkı sağlayan önemli bir geliştirici.</string>
+    <string name="about_role_audio_performance_desc">Ses oynatma ve performans üzerine çalışarak PurrWave’un daha akıcı ve güvenilir olmasına katkı sağlayan önemli bir geliştirici.</string>
     <string name="about_role_community_contrib">Kod ve Topluluk</string>
     <string name="about_role_community_contrib_desc">Katkılar, geri bildirimler ve öneriler</string>
-    <string name="about_website_group">Her yerde KittyTune</string>
+    <string name="about_website_group">Her yerde PurrWave</string>
     <string name="about_website_title">Web Sitesi</string>
     <string name="action_pause">Duraklat</string>
     <string name="action_play">Çal</string>
@@ -87,7 +87,7 @@
     <string name="ambient_fireplace">Kamp Ateşi</string>
     <string name="ambient_ocean">Okyanus</string>
     <string name="ambient_rain">Yağmur</string>
-    <string name="app_name">KittyTune</string>
+    <string name="app_name">PurrWave</string>
     <string name="audio_fx_long_press_hint">Ayarlarını özelleştirmek için bir kutucuğa uzun basın</string>
     <string name="audio_fx_save_preset">Ön ayarı kaydet</string>
     <string name="audio_fx_preset_name">Ön ayar adı</string>
@@ -373,7 +373,7 @@
     <string name="comment_write_reply">Bir yanıt yaz…</string>
     <string name="completion_continue">Devam etmek için dokun</string>
     <string name="completion_legend">EFSANE</string>
-    <string name="completion_message">KittyTune\'u tamamladın</string>
+    <string name="completion_message">PurrWave\'u tamamladın</string>
     <string name="completion_thanks">Teşekkürler</string>
     <string name="completion_thanks_message">"Tüm başarımları kazanmak hiç de kolay bir iş değil. Müziğe olan tutkun, bu uygulamanın var olma sebebi.\n\nBu yolculuk için teşekkürler.\n\n~ Alan :3"</string>
     <string name="context_album">Albüm • %1$s</string>
@@ -442,17 +442,17 @@
     <string name="dialog_repost_delete_msg">Bu parça profil akışınızdan kaldırılacak</string>
     <string name="dialog_repost_delete_title">Yeniden Paylaşım Silinsin mi?</string>
     <string name="dialog_repost_title">Yeniden Paylaş</string>
-    <string name="dialog_upload_yaml_desc">Lyricsfile; düz, satır senkronize ve kelime senkronize (Karaoke) şarkı sözleri için açık, YAML tabanlı bir formattır. Kelime kelime hassas vurgulama sağlar.\n\nKelime senkronizasyonu özelliğini doğrudan KittyTune\'da test etmek için bilgisayarından bir .lyricsfile.yaml veya .lrc dosyası yükleyebilirsin!</string>
+    <string name="dialog_upload_yaml_desc">Lyricsfile; düz, satır senkronize ve kelime senkronize (Karaoke) şarkı sözleri için açık, YAML tabanlı bir formattır. Kelime kelime hassas vurgulama sağlar.\n\nKelime senkronizasyonu özelliğini doğrudan PurrWave\'da test etmek için bilgisayarından bir .lyricsfile.yaml veya .lrc dosyası yükleyebilirsin!</string>
     <string name="dialog_upload_yaml_title">Özel şarkı sözü yükle</string>
     <string name="discord_enable_rpc">Rich Presence\'ı Etkinleştir</string>
     <string name="discord_enable_rpc_desc">Çalan müziği Discord\'da göster</string>
     <string name="discord_desktop_ready">Discord masaüstü uygulaması bağlandı.</string>
     <string name="discord_desktop_hint">Ne dinlediğini paylaşmak için bu bilgisayarda Discord masaüstü uygulamasını aç.</string>
-    <string name="discord_status_activity">Etkinlik Adı (KittyTune)</string>
+    <string name="discord_status_activity">Etkinlik Adı (PurrWave)</string>
     <string name="discord_status_artist">Sanatçı Adı</string>
     <string name="discord_status_song">Şarkı Başlığı</string>
     <string name="discord_status_soundcloud">Etkinlik Adı (SoundCloud)</string>
-    <string name="download_comment">KittyTune ile</string>
+    <string name="download_comment">PurrWave ile</string>
     <string name="earrape_warning">Bu efekt aşırı yüksek sesli ve doygundur. İşitme hasarını önlemek için dikkatli kullanın.</string>
     <string name="edit_tiles_subtitle">Hızlı panele sabitlemek istediğiniz kutucukları seçin</string>
     <string name="effect_8d">8D Ses</string>
@@ -864,7 +864,7 @@
     <string name="menu_delete_folder">Klasörü sil</string>
     <string name="menu_details">Parça bilgisi</string>
     <string name="menu_edit_track">Parçayı düzenle</string>
-    <string name="menu_exit">KittyTune\'dan Çık</string>
+    <string name="menu_exit">PurrWave\'dan Çık</string>
     <string name="menu_go_artist">Sanatçıya git</string>
     <string name="menu_move_to_folder">Klasöre taşı</string>
     <string name="menu_move_to_library">Kitaplığa taşı</string>
@@ -890,7 +890,7 @@
     <string name="menu_repeat_one">Tekrarla (1)</string>
     <string name="menu_repost">Yeniden Paylaş</string>
     <string name="menu_reposted">Yeniden paylaşıldı</string>
-    <string name="menu_show_window">KittyTune\'u Göster</string>
+    <string name="menu_show_window">PurrWave\'u Göster</string>
     <string name="menu_mini_player_show">Mini Oynatıcıyı Göster</string>
     <string name="menu_mini_player_hide">Mini Oynatıcıyı Gizle</string>
     <string name="mini_player_title">Mini Oynatıcı</string>
@@ -1121,7 +1121,7 @@
     <string name="pref_animated_artist_profiles">Hareketli sanatçı profilleri</string>
     <string name="pref_animated_artist_profiles_desc">Sanatçı profili ekranlarında hareketli video görsellerini göster</string>
     <string name="pref_norm_info_body_1">Farklı şarkılar genellikle farklı ses yüksekliği seviyelerinde kaydedilir. Ses normalleştirme, her şarkının sürekli ayar yapmana gerek kalmadan tutarlı ve rahat bir ses seviyesinde çalması için parçalarını otomatik olarak dengeler.</string>
-    <string name="pref_norm_info_body_2">Nasıl çalışır:\n• KittyTune her şarkının gerçek ses yüksekliğini (LUFS cinsinden) ölçer.\n• Çalma sırasında ses seviyesi, seçtiğin hedef seviyeye uyacak şekilde dinamik olarak ayarlanır.\n• Entegre bir sınırlayıcı her türlü bozulmayı veya kırpılmayı önler.\n\nSeviyeler:\n• Sessiz (-19 LUFS): Gece dinleme veya kulaklıklar için idealdir.\n• Normal (-14 LUFS): Spotify ve YouTube tarafından kullanılan standart.\n• Yüksek (-11 LUFS): Gürültülü ortamlar veya dış mekan hoparlörleri için en iyisi.</string>
+    <string name="pref_norm_info_body_2">Nasıl çalışır:\n• PurrWave her şarkının gerçek ses yüksekliğini (LUFS cinsinden) ölçer.\n• Çalma sırasında ses seviyesi, seçtiğin hedef seviyeye uyacak şekilde dinamik olarak ayarlanır.\n• Entegre bir sınırlayıcı her türlü bozulmayı veya kırpılmayı önler.\n\nSeviyeler:\n• Sessiz (-19 LUFS): Gece dinleme veya kulaklıklar için idealdir.\n• Normal (-14 LUFS): Spotify ve YouTube tarafından kullanılan standart.\n• Yüksek (-11 LUFS): Gürültülü ortamlar veya dış mekan hoparlörleri için en iyisi.</string>
     <string name="pref_norm_info_title">Ses Seviyesi Normalleştirmesini Anlama</string>
     <string name="pref_norm_level_loud">Yüksek</string>
     <string name="pref_norm_level_normal">Normal</string>
@@ -1164,7 +1164,7 @@
     <string name="pref_zoom_compact">Kompakt</string>
     <string name="pref_zoom_default">Varsayılan</string>
     <string name="pref_zoom_level">Yakınlaştırma düzeyi</string>
-    <string name="pref_zoom_level_sub">Yakınlaştırma düzeyini ayarlayarak KittyTune\'u tercihlerine veya ihtiyaçlarına göre uyarlayabilirsin.\nAyrıca Ctrl - veya Ctrl + tuşlarına basarak da yakınlaştırma düzeyini değiştirebilirsin.</string>
+    <string name="pref_zoom_level_sub">Yakınlaştırma düzeyini ayarlayarak PurrWave\'u tercihlerine veya ihtiyaçlarına göre uyarlayabilirsin.\nAyrıca Ctrl - veya Ctrl + tuşlarına basarak da yakınlaştırma düzeyini değiştirebilirsin.</string>
     <string name="preset_asmr_sheen">Hava Işıltısı</string>
     <string name="preset_asmr_studio">Samimi Stüdyo</string>
     <string name="preset_asmr_whisper">Kulağın Dibinde</string>
@@ -1306,7 +1306,7 @@
     <string name="pref_queue_auto_archive_sub">Yeni bir sıra başladığında önceki sıraları otomatik olarak kaydet</string>
     <string name="radio">Radyo</string>
     <string name="recognition_history_title">Geçmiş</string>
-    <string name="recognition_listen_on_kittytune">KittyTune\'da dinle</string>
+    <string name="recognition_listen_on_kittytune">PurrWave\'da dinle</string>
     <string name="recognition_listening">Şarkı tanınıyor…</string>
     <string name="recognition_listening_desc">Çevrendeki müziği dinle</string>
     <string name="recognition_tap_to_identify">Müziği tanımak için dokun</string>
@@ -1455,14 +1455,15 @@
     <string name="update_downloading">Güncelleme indiriliyor…</string>
     <string name="update_installing_btn">Yükleniyor...</string>
     <string name="update_installing_step">2/2. Adım: Dosyalar hazırlanıyor...</string>
-    <string name="update_installing_title">KittyTune güncellemesi yükleniyor...</string>
-    <string name="update_multi_instance_desc">Şu anda başka bir KittyTune penceresi açık. Kuruluma devam etmek için kapatmak ister misiniz?</string>
+    <string name="update_installing_title">PurrWave güncellemesi yükleniyor...</string>
+    <string name="update_multi_instance_desc">Şu anda başka bir PurrWave penceresi açık. Kuruluma devam etmek için kapatmak ister misiniz?</string>
     <string name="update_multi_instance_title">Başka bir kopya algılandı</string>
     <string name="update_paused_title">İndirme duraklatıldı</string>
     <string name="update_release_notes">Sürüm Notları:</string>
     <string name="update_restarting_toast">Uygulama yeniden başlatılıyor...</string>
     <string name="update_no_update_toast">Zaten en güncel sürümü kullanıyorsunuz.</string>
     <string name="update_check_error_toast">Güncellemeler kontrol edilemedi. Lütfen bağlantınızı kontrol edin.</string>
+<string name="update_channel_unavailable">PurrWave güncellemeleri henüz ayarlanmadı. Bu sürüm KittyTune güncellemelerini indirmez.</string>
     <string name="update_success_title">Güncelleme başarıyla yüklendi</string>
     <string name="update_waiting_auth_btn">Kimlik doğrulaması bekleniyor…</string>
     <string name="update_waiting_auth_step">Lütfen kimlik doğrulama iletişim kutusundan onaylayın</string>
@@ -1472,7 +1473,7 @@
     <string name="warning_title">Uyarı</string>
     <string name="welcome_subtitle">Sınırsızca keşfet, dinle ve indir</string>
     <string name="welcome_sync_hint">Beğenilerini, çalma listelerini ve kitaplığını tüm cihazlarında eşitlemek için SoundCloud ile giriş yap!</string>
-    <string name="welcome_title">KittyTune\'a\nHoş Geldiniz</string>
+    <string name="welcome_title">PurrWave\'a\nHoş Geldiniz</string>
     <string name="error_not_enough_space">Yetersiz depolama alanı</string>
     <string name="lib_your_uploads">Yüklemelerin</string>
     <string name="lib_hide">Kitaplıktan gizle</string>
@@ -1770,7 +1771,7 @@
     <string name="proxy_test_success">Başarıyla bağlandı! (Ping: %1$d ms)</string>
     <string name="proxy_test_failed">Bağlantı başarısız oldu: %1$s</string>
     <string name="proxy_info_title">Neden proxy kullanılır?</string>
-    <string name="proxy_info_desc">SoundCloud ve medya akış sunucuları bazı ülkelerde (örneğin Rusya) kısıtlanmış veya engellenmiştir. Yerel bir proxy (V2Ray, Clash, Shadowsocks, Tor vb.) veya uzak bir proxy kurmak, KittyTune\'un müzik akışı yapmasına, parça meta verilerini almasına, albüm kapaklarını yüklemesine ve DRM korumalı parçaları kesintisiz çalmasına olanak tanır.</string>
+    <string name="proxy_info_desc">SoundCloud ve medya akış sunucuları bazı ülkelerde (örneğin Rusya) kısıtlanmış veya engellenmiştir. Yerel bir proxy (V2Ray, Clash, Shadowsocks, Tor vb.) veya uzak bir proxy kurmak, PurrWave\'un müzik akışı yapmasına, parça meta verilerini almasına, albüm kapaklarını yüklemesine ve DRM korumalı parçaları kesintisiz çalmasına olanak tanır.</string>
     <string name="proxy_status_enabled">%1$s • %2$s:%3$d</string>
     <string name="proxy_port_invalid">Geçersiz bağlantı noktası numarası</string>
     <string name="proxy_host_empty">Ana bilgisayar boş olamaz</string>
@@ -1818,12 +1819,12 @@
     <string name="pref_lyrics_wheel_step_value">%1$s satır</string>
     <string name="pref_themed_title_bar">Temalı başlık çubuğu</string>
     <string name="pref_themed_title_bar_sub">Pencere başlık çubuğunu sistem yerine uygulamanın renkleriyle renklendir</string>
-    <string name="pref_title_bar_style_sub">Klasik Windows başlık çubuğu ile özel KittyTune stilleri arasında seçim yap</string>
+    <string name="pref_title_bar_style_sub">Klasik Windows başlık çubuğu ile özel PurrWave stilleri arasında seçim yap</string>
     <string name="title_bar_style_native_themed">Windows (Temalı)</string>
     <string name="title_bar_style_native_themed_sub">Varsayılan · Temanın renkleriyle boyanmış yerel çubuk</string>
     <string name="title_bar_style_native_system">Windows (Sistem)</string>
     <string name="title_bar_style_native_system_sub">Standart temasız sistem başlık çubuğu</string>
-    <string name="title_bar_style_custom_material">KittyTune Material 3</string>
+    <string name="title_bar_style_custom_material">PurrWave Material 3</string>
     <string name="title_bar_style_custom_material_sub">Yuvarlatılmış Material 3 düğmeleri ve bütünleşik üst çubuk</string>
     <string name="title_bar_style_custom_dots">Renkli noktalar</string>
     <string name="title_bar_style_custom_dots_sub">Üzerine gelince simge gösteren yuvarlak renkli düğmeler</string>
@@ -1859,7 +1860,7 @@
     <string name="sync_state_never_sub">Her iki cihazın da aynı ağda olması bekleniyor.</string>
     <string name="sync_state_in_step">Her şey güncel ve eşzamanlı</string>
     <string name="sync_paired_with">%1$s ile eşlendi.</string>
-    <string name="sync_pair_instructions">Telefonunda KittyTune → Ayarlar → Cihaz eşitleme bölümünü aç ve bunu tara.</string>
+    <string name="sync_pair_instructions">Telefonunda PurrWave → Ayarlar → Cihaz eşitleme bölümünü aç ve bunu tara.</string>
     <string name="sync_waiting_for_device">Cihazın taraması bekleniyor…</string>
     <string name="sync_have_a_code">Bunun yerine yapıştıracak bir kodum var</string>
     <string name="sync_only_inbound">Bu cihaz gelen bağlantıyla eşitlenir.</string>
@@ -1885,7 +1886,7 @@
     <string name="sync_playback_sub">Başka bir cihazı açtığında son parçaya ve sıraya kaldığın yerden devam et</string>
     <string name="sync_device_name">Bu cihazın adı</string>
     <string name="sync_listener">Bağlantıları kabul et</string>
-    <string name="sync_listener_sub">Bu telefonun başlatmasını beklemek yerine bilgisayarının kendisinin eşitleme başlatmasına izin verir. Yalnızca KittyTune çalışırken geçerlidir.</string>
+    <string name="sync_listener_sub">Bu telefonun başlatmasını beklemek yerine bilgisayarının kendisinin eşitleme başlatmasına izin verir. Yalnızca PurrWave çalışırken geçerlidir.</string>
     <string name="sync_address">Bu cihaz</string>
     <string name="sync_copy_code">Kodu kopyala</string>
     <string name="sync_show_code">Göster</string>
@@ -1898,12 +1899,12 @@
     <string name="sync_bad_code">Bu geçerli bir eşleme kodu değil.</string>
     <string name="sync_unauthorized">Kod reddedildi. Bilgisayarında yeni bir kod oluşturup buraya yapıştır.</string>
     <string name="sync_failed">Ulaşılamadı: %1$s</string>
-    <string name="sync_error_unreachable">yanıt yok. O cihazda, aynı Wi-Fi ağında KittyTune\'u aç.</string>
+    <string name="sync_error_unreachable">yanıt yok. O cihazda, aynı Wi-Fi ağında PurrWave\'u aç.</string>
     <string name="sync_events_held">Günlükte %1$d olay var.</string>
     <string name="sync_forget_device">Unut</string>
     <string name="sync_all_done">Eşitleme tamamlandı.</string>
     <string name="sync_firewall_hint">Telefon bu bilgisayara hâlâ ulaşamıyorsa, güvenlik duvarında %1$d numaralı bağlantı noktasına izin ver.</string>
-    <string name="connect_error_lan">%1$s yerel ağda bulunamıyor. İki cihaz da aynı Wi-Fi ağında olmalı ve bilgisayarın güvenlik duvarı KittyTune’a izin vermeli.</string>
+    <string name="connect_error_lan">%1$s yerel ağda bulunamıyor. İki cihaz da aynı Wi-Fi ağında olmalı ve bilgisayarın güvenlik duvarı PurrWave’a izin vermeli.</string>
     <string name="connect_error_unauthorized">%1$s bu cihazı reddetti. Onları yeniden eşleştir.</string>
     <string name="connect_error_relay">İnternet aktarıcısına ulaşılamıyor (%1$s).</string>
     <string name="connect_internet_section">Evin dışında</string>
@@ -1912,7 +1913,7 @@
     <string name="sync_copy_diagnostics">Bağlantı günlüğünü kopyala</string>
     <string name="sync_diagnostics_copied">Bağlantı günlüğü kopyalandı</string>
     <string name="sync_firewall_card_title">Telefonunun bu bilgisayara ulaşmasına izin ver</string>
-    <string name="sync_firewall_card_body">Windows Güvenlik Duvarı telefonunu engelleyebilir: eşleştirme çalışır, sonra iki cihaz da çevrimdışı görünür. KittyTune buna yalnızca yerel ağında izin verebilir.</string>
+    <string name="sync_firewall_card_body">Windows Güvenlik Duvarı telefonunu engelleyebilir: eşleştirme çalışır, sonra iki cihaz da çevrimdışı görünür. PurrWave buna yalnızca yerel ağında izin verebilir.</string>
     <string name="sync_firewall_allow">Windows Güvenlik Duvarı’nda izin ver</string>
     <string name="sync_firewall_done">Windows Güvenlik Duvarı artık cihazlarının bağlanmasına izin veriyor</string>
     <string name="sync_firewall_failed">Windows Güvenlik Duvarı değiştirilmedi</string>
@@ -1927,7 +1928,7 @@
     <string name="listening_stats_all_plays">Tüm Çalmalar</string>
     <string name="listening_stats_all_tracks">Tüm Parçalar</string>
     <string name="listening_stats_all_artists">Tüm Sanatçılar</string>
-    <string name="listening_stats_disclaimer">Bu istatistikler KittyTune\'un çalma algoritmasına dayanır ve harici dinleme geçmişinizin tamamını yansıtmayabilir.</string>
+    <string name="listening_stats_disclaimer">Bu istatistikler PurrWave\'un çalma algoritmasına dayanır ve harici dinleme geçmişinizin tamamını yansıtmayabilir.</string>
     <string name="mix_card_subtitle">Sana özel oluşturulan kişisel miksini etkinleştir</string>
     <string name="mix_enable">Miksi etkinleştir</string>
     <string name="mix_vibe_my_taste">Benim Tarzım</string>
@@ -2143,9 +2144,9 @@
 
     <!-- Added translations for desktop & feature parity -->
     <string name="crossfade_gapless">Aynı albümdeki parçalara crossfade uygulama</string>
-    <string name="deezer_integration_info">Çözücü yalnızca şifrelenmiş Deezer medya URL\'sini bulur. KittyTune, oynatma veya indirmeler sırasında akışın şifresini yerel olarak çözer ve genel arama ile kapak resmi isteklerini Deezer oturumundan ayrı tutar.</string>
+    <string name="deezer_integration_info">Çözücü yalnızca şifrelenmiş Deezer medya URL\'sini bulur. PurrWave, oynatma veya indirmeler sırasında akışın şifresini yerel olarak çözer ve genel arama ile kapak resmi isteklerini Deezer oturumundan ayrı tutar.</string>
     <string name="deezer_web_login">Deezer Web girişi</string>
-    <string name="deezer_web_login_desc">WebView üzerinden Deezer ile giriş yap. KittyTune, yüksek kaliteli yayın ve indirmeler için Deezer oturum çerezini kaydeder.</string>
+    <string name="deezer_web_login_desc">WebView üzerinden Deezer ile giriş yap. PurrWave, yüksek kaliteli yayın ve indirmeler için Deezer oturum çerezini kaydeder.</string>
     <string name="player_like">Beğen</string>
     <string name="pref_lyrics_order">Sağlayıcı Öncelik Sırası</string>
     <string name="pref_lyrics_order_sub">Sağlayıcı önceliğini ve kullanılabilirliğini yönet</string>
@@ -2153,7 +2154,7 @@
     <string name="pref_lyrics_paxsenix_key_sub">Apple Music, Spotify ve Paxsenix Musixmatch için gereklidir</string>
     <string name="pref_lyrics_providers_category">Şarkı Sözü Sağlayıcıları</string>
     <string name="tidal_web_login">TIDAL Web girişi</string>
-    <string name="tidal_web_login_desc">WebView üzerinden TIDAL ile giriş yap. KittyTune, yüksek kaliteli yayın için kullanılan TIDAL çerezlerini ve tarayıcı kimlik doğrulama jetonlarını kaydeder.</string>
+    <string name="tidal_web_login_desc">WebView üzerinden TIDAL ile giriş yap. PurrWave, yüksek kaliteli yayın için kullanılan TIDAL çerezlerini ve tarayıcı kimlik doğrulama jetonlarını kaydeder.</string>
     <string name="volume_title">Ses Düzeyi</string>
     <string name="settings_page_themes">Tema ve renkler</string>
     <string name="settings_page_themes_sub">Açık veya koyu, Material 3 stilleri, kendi renklerin</string>
@@ -2212,7 +2213,7 @@
     <string name="listening_stats_streak">Art arda gün</string>
     <string name="listening_stats_active_days">Müzikle geçen gün sayısı: %1$d</string>
     <string name="listening_stats_since">%1$s – bugün</string>
-    <string name="zapret_sub">Engelleri aşma: KittyTune hangi hizmetlerinin engellendiğini kontrol eder ve bu alan adlarını zapret\'in kullanıcı listesine ekler.</string>
+    <string name="zapret_sub">Engelleri aşma: PurrWave hangi hizmetlerinin engellendiğini kontrol eder ve bu alan adlarını zapret\'in kullanıcı listesine ekler.</string>
     <string name="zapret_folder">Zapret klasörü</string>
     <string name="zapret_folder_none">Seçilmedi</string>
     <string name="zapret_detect">Bul</string>
@@ -2230,7 +2231,7 @@
     <string name="zapret_add_blocked">Engellenenleri aş (%1$d)</string>
     <string name="zapret_added">Aşma listesi güncellendi: %1$d alan adı</string>
     <string name="zapret_nothing_to_add">Engellenen tüm adresler zaten aşma listesinde</string>
-    <string name="zapret_own_title">KittyTune ile aşılanlar</string>
+    <string name="zapret_own_title">PurrWave ile aşılanlar</string>
     <string name="zapret_remove_own">Kaldır</string>
     <string name="storage_group_cache">Önbellek</string>
     <string name="storage_cache_audio">Çalınan parçaları önbelleğe al</string>
@@ -2248,9 +2249,9 @@
     <string name="storage_backup_create">Yedek oluştur</string>
     <string name="storage_backup_create_sub">Kitaplık, çalma listeleri, beğeniler, geçmiş, istatistikler ve ayarlar tek dosyada</string>
     <string name="storage_backup_restore">Yedekten geri yükle</string>
-    <string name="storage_backup_restore_sub">KittyTune\'un Android sürümünde oluşturulan yedekleri de okur</string>
+    <string name="storage_backup_restore_sub">PurrWave\'un Android sürümünde oluşturulan yedekleri de okur</string>
     <string name="storage_backup_done">Kaydedildi: %1$s</string>
-    <string name="storage_backup_restored">Geri yüklendi. Ayarları uygulamak için KittyTune\'u yeniden başlatın.</string>
+    <string name="storage_backup_restored">Geri yüklendi. Ayarları uygulamak için PurrWave\'u yeniden başlatın.</string>
     <string name="storage_backup_failed">İşlem başarısız oldu: %1$s</string>
     <string name="sync_what_title">Neler eşitlensin</string>
     <string name="sync_listens_title">Dinleme geçmişi ve istatistikleri</string>
@@ -2283,7 +2284,7 @@
     <string name="player_button_miniplayer_desc">Yüzen Resim İçinde Resim mini oynatıcı penceresine geçiş yap</string>
     <string name="player_button_panel_desc">Parça ayrıntıları, sözler ve efektlerin bulunduğu yan paneli açar</string>
     <string name="player_button_queue_desc">Sıradaki parçalar listesine doğrudan erişim</string>
-    <string name="player_button_devices_desc">Bağlı cihazlar paneline doğrudan erişim (KittyTune Connect)</string>
+    <string name="player_button_devices_desc">Bağlı cihazlar paneline doğrudan erişim (PurrWave Connect)</string>
     <string name="player_button_shuffle">Karıştır</string>
     <string name="player_button_shuffle_desc">Parça karıştırmayı etkinleştir veya devre dışı bırak</string>
     <string name="player_button_repeat">Tekrarla</string>
@@ -2455,7 +2456,7 @@
     <string name="share_link_shorten">Kısa bağlantı</string>
     <string name="share_link_shorten_desc">SoundCloud uygulamasındaki gibi bir on.soundcloud.com bağlantısı</string>
     <string name="share_link_attach_name">Benim olduğumu göster</string>
-    <string name="share_link_attach_name_desc">SoundCloud\'da veya KittyTune\'da açan kişi, bunu %1$s adlı kişinin paylaştığını görür</string>
+    <string name="share_link_attach_name_desc">SoundCloud\'da veya PurrWave\'da açan kişi, bunu %1$s adlı kişinin paylaştığını görür</string>
     <string name="share_link_attach_name_guest">Bağlantılarına adını eklemek için SoundCloud\'a giriş yap</string>
     <string name="share_link_copy">Kopyala</string>
     <string name="settings_sharing_links">Paylaşım bağlantıları</string>
@@ -2671,7 +2672,7 @@
     <string name="icon_by_artist">%1$s tarafından</string>
     <string name="icon_name_england">İngiltere</string>
     <string name="icon_name_scotland">İskoçya</string>
-    <string name="icon_name_default">KittyTune</string>
+    <string name="icon_name_default">PurrWave</string>
     <string name="icon_name_black">Siyah</string>
     <string name="icon_name_blue">Mavi</string>
     <string name="icon_name_chrome">Krom</string>
@@ -2725,7 +2726,7 @@
     <string name="recap_pause">Duraklat</string>
     <string name="recap_resume">Devam Et</string>
     <string name="recap_share">Paylaş</string>
-    <string name="recap_share_text">KittyTune\'daki %1$s özetim</string>
+    <string name="recap_share_text">PurrWave\'daki %1$s özetim</string>
     <string name="recap_replay">Tekrar Çal</string>
     <string name="recap_play">Çal</string>
     <string name="recap_open_artist">Sanatçıyı aç</string>
@@ -2781,7 +2782,7 @@
     <string name="recap_persona_devoted_desc">Müziksiz geçen bir günün bile yok neredeyse. Rutininin bir parçası.</string>
     <string name="recap_persona_eclectic">Eklektik</string>
     <string name="recap_persona_eclectic_desc">Her zaman her telden bir şeyler. Seni tek bir kalıba sığdırmak imkansız.</string>
-    <string name="recap_summary_brand">KittyTune özeti</string>
+    <string name="recap_summary_brand">PurrWave özeti</string>
 
     <!-- Music Passport -->
     <string name="passport_title">Müzik Pasaportu</string>
@@ -2906,7 +2907,7 @@
     <string name="pet_ivy_badge">Gizli sürpriz açıldı</string>
     <string name="pet_ivy_title">Ivy\'yi buldun!</string>
     <string name="pet_ivy_photo_desc">Ivy, gerçek kedi</string>
-    <string name="pet_ivy_body">Bu Ivy, KittyTune\'u yapan kişinin kedisi. Artık piksellerde de yaşıyor; gerçek görünümü ve yıldızlar arasındaki kendine özel anlarıyla.</string>
+    <string name="pet_ivy_body">Bu Ivy, PurrWave\'u yapan kişinin kedisi. Artık piksellerde de yaşıyor; gerçek görünümü ve yıldızlar arasındaki kendine özel anlarıyla.</string>
     <string name="pet_ivy_adopt">Ivy\'yi sahiplen</string>
     <string name="pet_ivy_later">Şimdi değil</string>
     <string name="pet_ivy_mode">Ivy modu</string>
@@ -3082,7 +3083,7 @@
     <string name="pet_desk_float">Yüzen pencere</string>
     <string name="pet_desk_float_sub">Her zaman en üstte, diğer uygulamaların üzerinde. Masaüstünde istediğin yere sürükle</string>
     <string name="pet_desk_inside">Pencerede</string>
-    <string name="pet_desk_inside_sub">KittyTune\'un penceresinde, asla diğer uygulamaların üzerinde değil. Pencereden çıkamaz</string>
+    <string name="pet_desk_inside_sub">PurrWave\'un penceresinde, asla diğer uygulamaların üzerinde değil. Pencereden çıkamaz</string>
     <string name="pet_desk_inside_show">Kediyi pencerede göster</string>
     <string name="pet_desk_inside_show_sub">Pencerenin içinde sürükle; kenarlarda durur ve asla dışarı çıkmaz</string>
     <string name="pet_bar_title">Oynatıcı çubuğunda</string>
@@ -3134,40 +3135,40 @@
     <string name="pref_drm_log_desc">Ayrıntıları gör ve kopyala</string>
     <string name="pref_drm_ok">CDM yüklendi, korumalı parçalar çalınacak ve indirilebilecek</string>
     <string name="pref_drm_failed">CDM yüklenmedi. Chrome, Chromium, Brave, Edge veya Firefox kur ya da dosyayı kendin seç</string>
-    <string name="pref_drm_hint">CDM, kurulu bir tarayıcıdan (Chrome, Chromium, Brave, Edge, Firefox, Opera) ya da aşağıda seçtiğin dosyadan gelir. KittyTune onu asla yeniden dağıtmaz, makinede olanı kullanır.</string>
-    <string name="pref_drm_no_browser">KittyTune, Widevine CDM'i kendi sürecine yükler. Gizli tarayıcı yok, WebView yok: korumalı SoundCloud parçalarının çalmasını sağlayan şey budur.</string>
+    <string name="pref_drm_hint">CDM, kurulu bir tarayıcıdan (Chrome, Chromium, Brave, Edge, Firefox, Opera) ya da aşağıda seçtiğin dosyadan gelir. PurrWave onu asla yeniden dağıtmaz, makinede olanı kullanır.</string>
+    <string name="pref_drm_no_browser">PurrWave, Widevine CDM'i kendi sürecine yükler. Gizli tarayıcı yok, WebView yok: korumalı SoundCloud parçalarının çalmasını sağlayan şey budur.</string>
     <string name="pref_drm_title_windows">Korumalı parçalar</string>
     <string name="drm_info_open">Nasıl çalışır</string>
     <string name="drm_info_how">Nasıl çalışır</string>
     <string name="drm_info_found">Nasıl bulduk</string>
     <string name="drm_wiz_how_nobrowser_title">Arka planda tarayıcı yok</string>
-    <string name="drm_wiz_how_nobrowser">KittyTune asla tarayıcı açmaz: yalnızca şifre çözme modülünü kullanır, başka bir şey değil.</string>
+    <string name="drm_wiz_how_nobrowser">PurrWave asla tarayıcı açmaz: yalnızca şifre çözme modülünü kullanır, başka bir şey değil.</string>
     <string name="drm_wiz_start">Başlayalım</string>
     <string name="drm_wiz_next">İleri</string>
     <string name="drm_wiz_finish">Bitir</string>
     <string name="drm_wiz_intro_title">Bazı parçalar kilitli</string>
     <string name="drm_wiz_intro_body">SoundCloud, kataloğunun bir kısmını, özellikle büyük plak şirketlerinin parçalarını DRM ile korur: ses şifrelidir ve şifreyi çözecek anahtarı yalnızca SoundCloud’un tanıdığı bir oynatıcı alır.</string>
     <string name="drm_wiz_intro_without_title">DRM olmadan tam parça yok</string>
-    <string name="drm_wiz_intro_without">Bu olmadan KittyTune bu parçaları başka bir kaynakta aramak ya da 30 saniyelik bir önizlemeyle yetinmek zorunda kalır.</string>
-    <string name="drm_wiz_how_title">KittyTune bunu nasıl yapar</string>
+    <string name="drm_wiz_intro_without">Bu olmadan PurrWave bu parçaları başka bir kaynakta aramak ya da 30 saniyelik bir önizlemeyle yetinmek zorunda kalır.</string>
+    <string name="drm_wiz_how_title">PurrWave bunu nasıl yapar</string>
     <string name="drm_wiz_how_license_title">Resmî uygulama gibi bir lisans</string>
-    <string name="drm_wiz_how_license">KittyTune her korumalı parça için SoundCloud’dan, tıpkı SoundCloud’un kendi uygulamaları gibi bir lisans ister.</string>
+    <string name="drm_wiz_how_license">PurrWave her korumalı parça için SoundCloud’dan, tıpkı SoundCloud’un kendi uygulamaları gibi bir lisans ister.</string>
     <string name="drm_wiz_how_cdm_title">Bir şifre çözme modülü</string>
-    <string name="drm_wiz_how_cdm">Lisans, bir tarayıcının ya da sistemin şifre çözme modülü olan CDM’e verilir. Anahtarı o saklar: KittyTune onu asla görmez.</string>
+    <string name="drm_wiz_how_cdm">Lisans, bir tarayıcının ya da sistemin şifre çözme modülü olan CDM’e verilir. Anahtarı o saklar: PurrWave onu asla görmez.</string>
     <string name="drm_wiz_how_fallback_title">B planı</string>
-    <string name="drm_wiz_how_fallback">Korumalı bir parça çalınamazsa KittyTune, eskisi gibi diğer kaynaklarına geçer.</string>
-    <string name="drm_wiz_how_windows">KittyTune, Chrome'un Linux Widevine modülünü bunun için yazılmış bir yükleyiciyle kendi sürecinde çalıştırır. Lisans uygulamaya döner ve uygulama her parçayı kendisi çözer, böylece ekolayzer, efektler ve görselleştirici korumalı parçalarda da çalışır.</string>
-    <string name="drm_wiz_how_desktop">Burada KittyTune tarayıcının Widevine CDM’ini kullanır (Chrome, Firefox, Brave…). Onu kendisi bulur.</string>
+    <string name="drm_wiz_how_fallback">Korumalı bir parça çalınamazsa PurrWave, eskisi gibi diğer kaynaklarına geçer.</string>
+    <string name="drm_wiz_how_windows">PurrWave, Chrome'un Linux Widevine modülünü bunun için yazılmış bir yükleyiciyle kendi sürecinde çalıştırır. Lisans uygulamaya döner ve uygulama her parçayı kendisi çözer, böylece ekolayzer, efektler ve görselleştirici korumalı parçalarda da çalışır.</string>
+    <string name="drm_wiz_how_desktop">Burada PurrWave tarayıcının Widevine CDM’ini kullanır (Chrome, Firefox, Brave…). Onu kendisi bulur.</string>
     <string name="drm_method_pro_light">Hafif: diskte yaklaşık 60 MB, sanal makine yok</string>
     <string name="drm_wiz_setup_start">Yapılandırmayı başlat</string>
     <string name="drm_wiz_setup_failed">Yapılandırma “%1$s” adımında başarısız oldu.</string>
     <string name="drm_wiz_details_show">Ayrıntıları göster</string>
     <string name="drm_wiz_details_hide">Ayrıntıları gizle</string>
     <string name="drm_wiz_done_title">Her şey hazır</string>
-    <string name="drm_wiz_done_desktop">KittyTune tarayıcının CDM’ini kullanacak. Gerçek bir parçayla doğrulamak için bir test başlat.</string>
+    <string name="drm_wiz_done_desktop">PurrWave tarayıcının CDM’ini kullanacak. Gerçek bir parçayla doğrulamak için bir test başlat.</string>
     <string name="drm_wiz_test">Şimdi test et</string>
     <string name="drm_wiz_test_failed">Test başarısız oldu. Aşağıdaki ayrıntılar nedenini açıklıyor.</string>
-    <string name="pref_drm_windows_intro">Windows'ta KittyTune, korumalı parçaları Chrome'un tek bir parçasıyla çalar: kendi çalıştırdığı Widevine modülüyle. Chrome hiç açılmaz ve arka planda hiçbir şey çalışmaz. Modül bir kez kurulur; gerisi otomatik.</string>
+    <string name="pref_drm_windows_intro">Windows'ta PurrWave, korumalı parçaları Chrome'un tek bir parçasıyla çalar: kendi çalıştırdığı Widevine modülüyle. Chrome hiç açılmaz ve arka planda hiçbir şey çalışmaz. Modül bir kez kurulur; gerisi otomatik.</string>
     <string name="pref_drm_group_method">Yöntem</string>
     <string name="pref_drm_group_help">Yardım</string>
     <string name="pref_drm_tour_title">Yardımcıyı yeniden başlat</string>
@@ -3179,7 +3180,7 @@
     <string name="pref_drm_test_desc">Oynatmayı gerçek bir korumalı parçayla kontrol eder</string>
     <string name="pref_drm_testing">Test ediliyor…</string>
     <string name="pref_drm_attempt_title">Korumalı parçaları dene</string>
-    <string name="pref_drm_attempt_desc">Kapalıyken KittyTune doğrudan diğer kaynaklara geçer</string>
+    <string name="pref_drm_attempt_desc">Kapalıyken PurrWave doğrudan diğer kaynaklara geçer</string>
     <string name="pref_drm_windows_test_ok">Test başarılı, korumalı parçalar bu bilgisayarda çalıyor</string>
     <string name="pref_drm_windows_test_failed">Test başarısız, aşağıdaki günlüğe bak</string>
     <string name="drm_unavailable_toast_windows">Korumalı parça: burada kullanılamıyor. Ayarlar, Diğer, Korumalı parçalar bölümüne bak</string>
@@ -3200,11 +3201,11 @@
     <!-- DRM: removing the WSL method -->
     <!-- DRM: protected tracks announcement and notices -->
     <string name="drm_method_native">Yerel</string>
-    <string name="drm_method_native_tagline">Chrome'un Widevine modülü, KittyTune çalıştırır</string>
+    <string name="drm_method_native_tagline">Chrome'un Widevine modülü, PurrWave çalıştırır</string>
     <string name="drm_method_pro_noreboot">Yönetici yok, yeniden başlatma yok</string>
     <string name="drm_info_native_title">Yerel modül ayrıntılı olarak</string>
-    <string name="drm_info_native_how">KittyTune, Chrome'un Linux Widevine modülünü bunun için yazılmış bir yükleyiciyle kendi Windows sürecine yükler. Lisans uygulamaya döner ve uygulama her parçayı kendisi çözer: ekolayzer, efektler, görselleştirici ve indirmeler korumalı parçalarda da çalışır.</string>
-    <string name="drm_info_native_found">Modül Google'a aittir, bu yüzden uygulamayla birlikte gelmez: kurulum sırasında uygulama Chrome'un paketini Google'dan indirir ve modülü ondan alır. %LOCALAPPDATA%\KittyTune\cdm içinde kalır, yaklaşık 60 MB.</string>
+    <string name="drm_info_native_how">PurrWave, Chrome'un Linux Widevine modülünü bunun için yazılmış bir yükleyiciyle kendi Windows sürecine yükler. Lisans uygulamaya döner ve uygulama her parçayı kendisi çözer: ekolayzer, efektler, görselleştirici ve indirmeler korumalı parçalarda da çalışır.</string>
+    <string name="drm_info_native_found">Modül Google'a aittir, bu yüzden uygulamayla birlikte gelmez: kurulum sırasında uygulama Chrome'un paketini Google'dan indirir ve modülü ondan alır. %LOCALAPPDATA%\PurrWave\cdm içinde kalır, yaklaşık 60 MB.</string>
     <string name="pref_drm_native_ready">Modül kurulu ve yanıt veriyor</string>
     <string name="pref_drm_native_not_set_up">Modül kurulu değil</string>
     <string name="pref_drm_native_not_set_up_hint">Kurulum modülü indirir (yaklaşık 60 MB) ve bir dakika sürer. Yönetici yok, yeniden başlatma yok, sanal makine yok.</string>
@@ -3235,7 +3236,7 @@
     <string name="pref_drm_wsl_cleanup_partial">Kısmen kaldırıldı: ayrıntılara bak</string>
     <string name="drm_method_pro_effects">Ekolayzer, efektler ve görselleştirici korumalı parçalarda çalışır</string>
     <string name="drm_method_pro_downloads">Korumalı parçalar indirilebilir ve sonrasında modül olmadan çalar</string>
-    <string name="drm_method_native_claim">KittyTune, Chrome'un yalnızca Widevine modülünü kullanır. Chrome'un kendisi hiç çalışmaz: pencere yok, arka plan süreci yok.</string>
+    <string name="drm_method_native_claim">PurrWave, Chrome'un yalnızca Widevine modülünü kullanır. Chrome'un kendisi hiç çalışmaz: pencere yok, arka plan süreci yok.</string>
     <string name="drm_method_pro_chrome_module">Chrome'dan yalnızca bir modül, başka bir şey değil</string>
     <string name="connect_relay_url_hint">https://relay.ornek.com</string>
     <string name="pref_drm_attempt_needs_module">Önce modülü kur, alttaki satır bunu yapar</string>
@@ -3253,7 +3254,7 @@
     <string name="onboard_desktop_body">Başka bir şey yaparken yanında ne kalacağını seç.</string>
     <string name="onboard_discord_label">Discord</string>
     <string name="onboard_discord_title">Güzel müzik paylaşılır.</string>
-    <string name="onboard_discord_body">Discord masaüstü uygulaması açıkken KittyTune ne dinlediğini gösterir. Paylaşımı buradan veya Ayarlar’dan kapatabilirsin.</string>
+    <string name="onboard_discord_body">Discord masaüstü uygulaması açıkken PurrWave ne dinlediğini gösterir. Paylaşımı buradan veya Ayarlar’dan kapatabilirsin.</string>
     <string name="onboard_protected_label">Korumalı parçalar</string>
     <string name="onboard_protected_title">İsteğe bağlı kurulum</string>
     <string name="onboard_protected_body">Çoğu parça hiçbir şey kurmadan çalar. Bu, bazı korumalı parçaların özgün sesini geri getirir.</string>
@@ -3270,10 +3271,10 @@
     <string name="onboard_skip">Şimdi değil</string>
     <string name="onboard_finish">Dinlemeye başla</string>
     <string name="onboard_background">Pencere kapanınca dinlemeye devam et</string>
-    <string name="onboard_background_body">Pencereyi kapattığında KittyTune’dan çıkmak yerine sistem tepsisinde çalışmaya devam et.</string>
+    <string name="onboard_background_body">Pencereyi kapattığında PurrWave’dan çıkmak yerine sistem tepsisinde çalışmaya devam et.</string>
     <string name="onboard_library_label">Yerel müzik</string>
     <string name="onboard_library_title">Kendi müziğini de getir.</string>
-    <string name="onboard_library_body">Kitaplığına eklemek istediğin klasörleri seç. KittyTune seçtiğin klasörlerdeki ses dosyalarını okur. Bu adımı atlayabilirsin.</string>
+    <string name="onboard_library_body">Kitaplığına eklemek istediğin klasörleri seç. PurrWave seçtiğin klasörlerdeki ses dosyalarını okur. Bu adımı atlayabilirsin.</string>
     <string name="onboard_account_label">Hesabın</string>
     <string name="onboard_account_title">Nasıl dinlemek istersin?</string>
     <string name="onboard_account_body">Beğenilerine ve çalma listelerine erişmek için SoundCloud’u bağla veya misafir olarak dinle. Daha sonra bir hesap bağlayabilirsin.</string>
@@ -3306,9 +3307,9 @@
     <!-- macOS menus and updates -->
     <string name="menu_go">Git</string>
     <string name="menu_window">Pencere</string>
-    <string name="update_aur_managed">KittyTune AUR\'dan kuruldu (%1$s): AUR yardımcınla güncelle, örneğin yay -Syu.</string>
-    <string name="update_mac_manual">Güncellemeyi tamamlamak için disk görüntüsünü aç ve KittyTune’u Uygulamalar klasörüne kopyala.</string>
-    <string name="update_mac_failed">KittyTune güncellemeyi yükleyemedi. Ayrıntılar için güncelleme günlüğünü aç.</string>
+    <string name="update_aur_managed">PurrWave AUR\'dan kuruldu (%1$s): AUR yardımcınla güncelle, örneğin yay -Syu.</string>
+    <string name="update_mac_manual">Güncellemeyi tamamlamak için disk görüntüsünü aç ve PurrWave’u Uygulamalar klasörüne kopyala.</string>
+    <string name="update_mac_failed">PurrWave güncellemeyi yükleyemedi. Ayrıntılar için güncelleme günlüğünü aç.</string>
     <string name="pref_pause_listen_history">Dinleme geçmişini duraklat</string>
     <string name="pref_pause_listen_history_sub">Bu açıkken çaldığınız hiçbir şey kaydedilmez</string>
     <string name="pref_pause_search_history">Arama geçmişini duraklat</string>
@@ -3460,7 +3461,7 @@
     <string name="together_share_link">Bağlantıyı paylaş</string>
     <string name="together_copy_link">Bağlantıyı kopyala</string>
     <string name="together_link_copied">Davet bağlantısı kopyalandı</string>
-    <string name="together_share_message">KittyTune üzerinde benimle canlı müzik dinle! 🎧\n%1$s\nKod: %2$s</string>
+    <string name="together_share_message">PurrWave üzerinde benimle canlı müzik dinle! 🎧\n%1$s\nKod: %2$s</string>
     <string name="together_lock_controls">Yalnızca dinleme modu</string>
     <string name="together_lock_controls_desc">Dinleyicilerin duraklatmasını, parça atlamasını veya kontrolü devralmasını engelle</string>
     <string name="together_listen_only_badge">Yalnızca dinleme oturumu — oynatmayı yayıncı kontrol ediyor</string>
@@ -3497,7 +3498,7 @@
     <string name="player_button_together_reactions_desc">Together oturumu sırasında oynatıcı çubuğunda tepki düğmesini göster</string>
     <string name="together_copy_code">Oturum kodunu kopyala</string>
     <string name="together_invite_qr">Together davet QR kodu</string>
-    <string name="together_invite_qr_instructions">Kodu kameranla tara, ardından KittyTune’da Katıl’a dokun.</string>
+    <string name="together_invite_qr_instructions">Kodu kameranla tara, ardından PurrWave’da Katıl’a dokun.</string>
     <string name="together_listener_joined">%1$s Together oturumuna katıldı</string>
     <string name="together_local_not_shareable">Yerel parçalar paylaşılamaz</string>
     <string name="together_propose_playlist">Together’da çalma listesi öner</string>
@@ -3633,20 +3634,20 @@
     <string name="performance_preset_saver">Kaynak tasarrufu</string>
     <string name="performance_preset_saver_sub">Daha küçük önbellekler daha az bellek ve disk alanı kullanır.</string>
     <string name="performance_preset_balanced">Dengeli</string>
-    <string name="performance_preset_balanced_sub">Günlük kullanım için KittyTune’un varsayılan ayarları.</string>
+    <string name="performance_preset_balanced_sub">Günlük kullanım için PurrWave’un varsayılan ayarları.</string>
     <string name="performance_preset_smooth">Akıcı gezinme</string>
     <string name="performance_preset_smooth_sub">Tekrar açtığınız sayfalar için daha fazla kapak görseli saklar. Daha fazla bellek ve disk alanı kullanır.</string>
     <string name="performance_graphics">Grafikler</string>
     <string name="performance_graphics_sub">Ekran kartı ve daha akıcı animasyonlar</string>
     <string name="performance_caches_sub">Bellekteki kapaklar, grafik kaynakları ve disk alanı</string>
-    <string name="performance_restart">Değişiklikleri uygulamak için KittyTune uygulamasını yeniden başlatın.</string>
+    <string name="performance_restart">Değişiklikleri uygulamak için PurrWave uygulamasını yeniden başlatın.</string>
     <string name="performance_pending">Değişiklikler yeniden başlatmayı bekliyor.</string>
     <string name="performance_renderer">Çizim modu</string>
     <string name="performance_renderer_note">Uygulama titremediği veya açılırken sorun yaşamadığı sürece otomatik modu kullanın.</string>
     <string name="performance_auto">Otomatik</string>
     <string name="performance_software">İşlemciyi kullan (daha yavaş)</string>
     <string name="performance_gpu">Ekran kartı</string>
-    <string name="performance_gpu_note">Pil ömrü için daha az güç tüketen, daha akıcı görüntüler için daha güçlü bir kart seçin. Değişikliği uygulamak için KittyTune’u yeniden başlatın.</string>
+    <string name="performance_gpu_note">Pil ömrü için daha az güç tüketen, daha akıcı görüntüler için daha güçlü bir kart seçin. Değişikliği uygulamak için PurrWave’u yeniden başlatın.</string>
     <string name="performance_integrated">Pil tasarrufu</string>
     <string name="performance_discrete">Daha yüksek performans</string>
     <string name="performance_vsync">Animasyonları ekranla eşitle</string>
@@ -3658,7 +3659,7 @@
     <string name="performance_cache_note">Daha yüksek sınırlar, daha önce ziyaret edilen sayfaların daha hızlı açılmasını sağlayabilir. Daha düşük sınırlar bellek ve disk alanı tasarrufu sağlar. Bellek gerektiğinde ayrılır.</string>
     <string name="performance_reset">Varsayılan performans ayarlarını geri yükle</string>
     <string name="performance_windows_gpu">Windows’ta ekran kartı seç</string>
-    <string name="performance_windows_gpu_note">KittyTune.exe dosyasını ekleyin ve istediğiniz kartı seçin. Windows, KittyTune’daki seçiminizi geçersiz kılabilir.</string>
+    <string name="performance_windows_gpu_note">PurrWave.exe dosyasını ekleyin ve istediğiniz kartı seçin. Windows, PurrWave’daki seçiminizi geçersiz kılabilir.</string>
     <string name="performance_windows_gpu_error">Grafik ayarları açılamadı. Ayarlar, Sistem, Ekran, Grafik bölümünü elle açın.</string>
     <string name="arcade_title">Oyun salonu</string>
     <string name="arcade_subtitle">İki şarkı arasında küçük oyunlar</string>
@@ -3779,7 +3780,7 @@
     <string name="performance_in_use">Şu anda kullanılan: %s</string>
     <string name="performance_cpu">İşlemci (ekran kartı olmadan)</string>
     <string name="performance_unknown">Sürücü bildirmedi</string>
-    <string name="performance_gpu_mismatch">KittyTune şu anda istenen ekran kartını (%s) kullanmıyor. Aşağıdaki Windows grafik ayarlarını deneyin.</string>
+    <string name="performance_gpu_mismatch">PurrWave şu anda istenen ekran kartını (%s) kullanmıyor. Aşağıdaki Windows grafik ayarlarını deneyin.</string>
     <string name="performance_named_gpu_note">Bir kart seçip yeniden başlatın. Uyumluluk modunda aşağıdaki Windows ayarlarından seçin.</string>
     <string name="performance_detection_failed">Ekran kartları listelenemedi. Aşağıdaki Windows grafik ayarlarını kullanın.</string>
     <string name="performance_gpu_missing">%s kullanılamıyor. Başka bir kart veya Otomatik seçin.</string>
@@ -3927,7 +3928,7 @@
     <string name="settings_cat_privacy">Gizlilik</string>
     <string name="sc_telemetry_title">SoundCloud telemetrisi</string>
     <string name="sc_telemetry_entry_sub">SoundCloud\'a neyin gideceğini seç: dinlemeler, dakikalar, Wrapped</string>
-    <string name="sc_telemetry_intro">SoundCloud geçmişini, dinleme istatistiklerini ve yıl sonu Wrapped\'ını uygulamasının gönderdiği dinleme raporlarından oluşturur. KittyTune aynı raporları aynı biçimde gönderir, böylece burada dinlediklerin orada da sayılır. Resmi uygulama dokunuşlarını, açtığın ekranları, aramalarını ve gördüğün reklamları da bildirir: KittyTune bunların hiçbirini göndermez, çünkü hiçbiri istatistiklerine sayılmaz. Hakkında başka hiçbir şey gönderilmez ve aşağıdaki her bölüm kapatılabilir.</string>
+    <string name="sc_telemetry_intro">SoundCloud geçmişini, dinleme istatistiklerini ve yıl sonu Wrapped\'ını uygulamasının gönderdiği dinleme raporlarından oluşturur. PurrWave aynı raporları aynı biçimde gönderir, böylece burada dinlediklerin orada da sayılır. Resmi uygulama dokunuşlarını, açtığın ekranları, aramalarını ve gördüğün reklamları da bildirir: PurrWave bunların hiçbirini göndermez, çünkü hiçbiri istatistiklerine sayılmaz. Hakkında başka hiçbir şey gönderilmez ve aşağıdaki her bölüm kapatılabilir.</string>
     <string name="sc_telemetry_group_what">Neler paylaşılıyor</string>
     <string name="sc_telemetry_plays_title">Dinlemeleri SoundCloud\'a bildir</string>
     <string name="sc_telemetry_plays_sub">SoundCloud parçalarının dinlemeleri, dinlenen dakikalar ve atlamalar. Geçmiş, istatistikler ve Wrapped için gerekir ve sanatçıların dinlenmelerine sayılır. Kapalı: hiçbir şey gönderilmez.</string>
@@ -3953,7 +3954,7 @@
     <string name="sc_telemetry_downloads_title">İndirilen parçalar</string>
     <string name="sc_telemetry_downloads_sub">İndirilen parçaların dinlemelerini, resmi uygulamanın çevrimdışı dinlemede yaptığı gibi bildirir.</string>
     <string name="sc_telemetry_alt_title">Başka bir hizmetten çalınan parçalar</string>
-    <string name="sc_telemetry_alt_sub">KittyTune\'un YouTube\'dan ya da başka bir hizmetten çalmak zorunda kaldığı SoundCloud parçaları yine SoundCloud dinlemesi sayılır.</string>
+    <string name="sc_telemetry_alt_sub">PurrWave\'un YouTube\'dan ya da başka bir hizmetten çalmak zorunda kaldığı SoundCloud parçaları yine SoundCloud dinlemesi sayılır.</string>
     <string name="sc_telemetry_previews_title">Önizlemeler ve fragman modu</string>
     <string name="sc_telemetry_previews_sub">Fragman modunda çalınan kısa bölümleri de bildirir.</string>
     <string name="player_button_private_session_desc">Kapatana ya da uygulamayı yeniden başlatana kadar dinlemelerinin SoundCloud\'a bildirilmesini duraklatır.</string>
@@ -3984,8 +3985,8 @@
     <string name="detail_label">Plak şirketi</string>
     <string name="detail_license">Lisans</string>
     <string name="detail_slow_sort_title">Sıralama hâlâ sürüyor…</string>
-    <string name="detail_slow_sort_playlists_body">SoundCloud çalma listelerini beğenilere göre sıralı döndürmediğinden KittyTune en popülerleri öne çıkarmak için birkaç sayfayı tarıyor (%1$d tarandı).</string>
-    <string name="detail_slow_sort_users_body">SoundCloud profilleri takipçiye göre sıralı döndürmediğinden KittyTune en büyük hesapları öne çıkarmak için birkaç sayfayı tarıyor (%1$d tarandı).</string>
+    <string name="detail_slow_sort_playlists_body">SoundCloud çalma listelerini beğenilere göre sıralı döndürmediğinden PurrWave en popülerleri öne çıkarmak için birkaç sayfayı tarıyor (%1$d tarandı).</string>
+    <string name="detail_slow_sort_users_body">SoundCloud profilleri takipçiye göre sıralı döndürmediğinden PurrWave en büyük hesapları öne çıkarmak için birkaç sayfayı tarıyor (%1$d tarandı).</string>
     <string name="detail_slow_sort_switch_recent">En yeniye geç</string>
     <string name="btn_playing">Çalınıyor</string>
     <string name="btn_resume">Devam et</string>
@@ -4217,7 +4218,7 @@
     <string name="shortcut_section_volume">Ses</string>
     <string name="shortcut_section_track">Parça</string>
     <string name="shortcut_section_navigation">Gezinme</string>
-    <string name="shortcut_background_sub">KittyTune arka plandayken oynatmayı kontrol et</string>
+    <string name="shortcut_background_sub">PurrWave arka plandayken oynatmayı kontrol et</string>
     <plurals name="notifications_new_count">
         <item quantity="one">%1$d yeni</item>
         <item quantity="other">%1$d yeni</item>
@@ -4337,7 +4338,7 @@
     <string name="home_customizer_show">Göster</string>
     <string name="home_customizer_forget">Kayıtlı öğeyi kaldır</string>
     <string name="home_customizer_source_sc">SoundCloud</string>
-    <string name="home_customizer_source_app">KittyTune</string>
+    <string name="home_customizer_source_app">PurrWave</string>
     <string name="home_customizer_empty_now">Şu an boş</string>
     <string name="home_customizer_absent_now">Şu an SoundCloud tarafından döndürülmüyor</string>
     <string name="home_customizer_preview_label">Canlı önizleme</string>
@@ -4365,7 +4366,7 @@
     <string name="home_customize_card_action">Özelleştir</string>
     <string name="settings_experimental_title">Deneysel</string>
     <string name="pref_playlist_overflow_parts">500'den fazla parçalı çalma listeleri</string>
-    <string name="pref_playlist_overflow_parts_sub">500 parçadan sonrası, KittyTune'un tek liste gibi gösterdiği bağlı bir "Başlık (2)" listesine gider</string>
+    <string name="pref_playlist_overflow_parts_sub">500 parçadan sonrası, PurrWave'un tek liste gibi gösterdiği bağlı bir "Başlık (2)" listesine gider</string>
     <plurals name="playlist_full_enable_parts">
         <item quantity="one">Bu çalma listesi dolu: SoundCloud 500 parça tutar, bu yüzden %1$d parça eklenmedi. Eklemeye devam etmek için 500'den fazla parçalı listeleri aç.</item>
         <item quantity="other">Bu çalma listesi dolu: SoundCloud 500 parça tutar, bu yüzden %1$d parça eklenmedi. Eklemeye devam etmek için 500'den fazla parçalı listeleri aç.</item>
@@ -4373,7 +4374,7 @@
     <string name="playlist_full_enable_parts_action">Aç</string>
     <string name="playlist_spilled_to_part">SoundCloud'da "%1$s" listesine eklendi</string>
     <string name="linked_playlists_title">Bağlı çalma listeleri</string>
-    <string name="linked_playlists_desc">Bağlı listeler burada ve KittyTune Android'ta tek liste gibi görünür. SoundCloud'da ayrı kalırlar ve paylaşım bağlantısı ilkini açar.</string>
+    <string name="linked_playlists_desc">Bağlı listeler burada ve PurrWave Android'ta tek liste gibi görünür. SoundCloud'da ayrı kalırlar ve paylaşım bağlantısı ilkini açar.</string>
     <string name="linked_playlists_failed">SoundCloud değişikliği kabul etmedi. Tekrar dene.</string>
     <string name="linked_playlists_parts">Bu listenin parçaları</string>
     <string name="linked_playlists_add">Bir listeyi sonraki parça olarak bağla</string>
@@ -4425,7 +4426,7 @@
     <string name="theme_import">İçe aktar</string>
     <string name="theme_export">Dosya olarak dışa aktar</string>
     <string name="theme_update_saved">Şu anki görünümle değiştir</string>
-    <string name="theme_rejected">Bu dosya bir KittyTune teması değil</string>
+    <string name="theme_rejected">Bu dosya bir PurrWave teması değil</string>
     <string name="theme_save_failed">Tema kaydedilemedi</string>
     <string name="theme_delete_title">\"%1$s\" silinsin mi?</string>
     <string name="theme_delete_text">Tema listenden kalıcı olarak silinir. Uygulamanın şu anki görünümü değişmez.</string>
@@ -4482,7 +4483,7 @@
     <string name="translation_key_remove">Kaldır</string>
     <string name="translation_signin">OpenRouter’a giriş yap</string>
     <string name="translation_signin_sub">Kendin anahtar oluşturman gerekmez</string>
-    <string name="translation_signin_steps">1. OpenRouter’ı aç ve KittyTune’a izin ver.\n2. Gösterilen kodu kopyala.\n3. On dakika içinde buraya yapıştır.</string>
+    <string name="translation_signin_steps">1. OpenRouter’ı aç ve PurrWave’a izin ver.\n2. Gösterilen kodu kopyala.\n3. On dakika içinde buraya yapıştır.</string>
     <string name="translation_signin_open">OpenRouter’ı aç</string>
     <string name="translation_signin_code">Kod</string>
     <string name="translation_signin_confirm">Giriş yap</string>
@@ -4614,7 +4615,7 @@
     <string name="support_other_amount">Başka tutar</string>
     <string name="support_between">%1$s ile %2$s arası</string>
     <string name="support_pay">Ödemeye devam et</string>
-    <string name="support_page_note">Ödemeyi tarayıcıda SoundCloud sayfasında yaparsın. KittyTune kartını hiç görmez.</string>
+    <string name="support_page_note">Ödemeyi tarayıcıda SoundCloud sayfasında yaparsın. PurrWave kartını hiç görmez.</string>
     <string name="support_thanks">Sanatçıyı desteklediğin için teşekkürler</string>
     <string name="support_not_paid">Ödeme tamamlanmadı</string>
     <string name="support_unchecked">Ödeme SoundCloud’da doğrulanamadı</string>
@@ -4674,7 +4675,7 @@
     <string name="alarm_source_likes_sub">En sevdiğin şarkılar</string>
     <string name="alarm_source_downloads_sub">İnternetsiz çalar</string>
     <string name="alarm_source_chime">Melodi</string>
-    <string name="alarm_source_chime_sub">KittyTune\'un kendi sesi</string>
+    <string name="alarm_source_chime_sub">PurrWave\'un kendi sesi</string>
     <string name="alarm_search_music">Liste ve şarkı ara</string>
     <string name="alarm_playlists">Çalma listeleri</string>
     <string name="alarm_songs">Şarkılar</string>
@@ -4710,15 +4711,15 @@
     <string name="alarm_paused_until">Duraklatıldı, dönüş: %1$s</string>
     <string name="alarm_deleted">%1$s alarmı silindi</string>
     <string name="alarm_undo">Geri al</string>
-    <string name="alarm_missed_off">Cihaz kapalıydı ya da KittyTune durdurulmuştu.</string>
+    <string name="alarm_missed_off">Cihaz kapalıydı ya da PurrWave durdurulmuştu.</string>
     <string name="alarm_missed_unanswered">%1$d dk boyunca yanıtsız çaldı.</string>
     <string name="alarm_wake_computer">Bu bilgisayarı uyandır</string>
-    <string name="alarm_wake_computer_text">Uyku modundan çıkarır ve KittyTune\'u bir dakika önce açar. Kapatmak yerine uykuda bırakın: kapalı bir bilgisayarda hiçbir şey çalamaz.</string>
+    <string name="alarm_wake_computer_text">Uyku modundan çıkarır ve PurrWave\'u bir dakika önce açar. Kapatmak yerine uykuda bırakın: kapalı bir bilgisayarda hiçbir şey çalamaz.</string>
     <string name="alarm_wake_blocked_title">Bu bilgisayar kendiliğinden uyanmayacak</string>
     <string name="alarm_wake_blocked_text">Ayarları bir uygulamanın onu uyandırmasına izin vermiyor. İzin verin ya da bilgisayarı açık bırakın.</string>
     <string name="alarm_wake_refused_text">Sistem, alarm için uyandırmayı reddetti. Bilgisayarı açık bırakın.</string>
     <string name="alarm_allow">İzin ver</string>
-    <string name="alarm_tray_title">KittyTune çalışmaya devam ediyor</string>
+    <string name="alarm_tray_title">PurrWave çalışmaya devam ediyor</string>
     <string name="alarm_tray_text">Alarmını sistem tepsisinde bekliyor: %1$s</string>
     <string name="fluid_scene">Sahne</string>
     <string name="fluid_scene_mesh">Erimiş kapak</string>
@@ -4995,7 +4996,7 @@
     <string name="studio_change_refused">SoundCloud bazı parçalarda değişikliği reddetti: %1$d</string>
     <string name="studio_select_all">Tümünü seç</string>
     <string name="studio_selected_count">%1$d seçildi</string>
-    <string name="studio_delete_kept">KittyTune mümkün olduğunda bilgilerini ve kapaklarını bu cihazda saklar, sesi asla saklamaz.</string>
+    <string name="studio_delete_kept">PurrWave mümkün olduğunda bilgilerini ve kapaklarını bu cihazda saklar, sesi asla saklamaz.</string>
     <string name="studio_deleted_title">Silinen parçalar</string>
     <string name="studio_deleted_hint">Bilgileri bu cihazda saklanır. Yeniden yüklemek için yalnızca ses dosyası gerekir.</string>
     <string name="studio_deleted_reuse">Yeniden yükle</string>
@@ -5090,7 +5091,7 @@
     <string name="support_format_standard_sub">Her yerde çalan hafif bir MP3</string>
     <string name="support_preparing">SoundCloud dosyayı hazırlıyor, bu bir dakika sürebilir</string>
     <string name="support_also_sold">Bu sanatçının sattığı diğer parçalar</string>
-    <string name="support_honest_note">Bu bağlantıları sanatçı seçti. KittyTune bunlardan hiçbir şey kazanmaz.</string>
+    <string name="support_honest_note">Bu bağlantıları sanatçı seçti. PurrWave bunlardan hiçbir şey kazanmaz.</string>
     <string name="purchases_title">Satın aldıklarım</string>
     <string name="support_link_title">Sanatçının bağlantısı</string>
     <string name="support_buy_original">%1$s tarafından yüklenen orijinal dosyayı tam kalitede alır ve sanatçıyı doğrudan desteklersin. Dosya hep senin kalır.</string>
@@ -5133,7 +5134,7 @@
     <string name="scacc_email_resend">Onaylanmadı: onay e-postasını yeniden almak için tıkla</string>
     <string name="scacc_group_account">Hesap</string>
     <string name="scacc_delete_title">SoundCloud hesabımı sil</string>
-    <string name="scacc_delete_sub">Kalıcı olarak, yalnızca KittyTune\'da değil</string>
+    <string name="scacc_delete_sub">Kalıcı olarak, yalnızca PurrWave\'da değil</string>
     <string name="scacc_delete_msg">Hesabın, parçaların, yorumların ve istatistiklerin SoundCloud\'dan silinecek. Bu geri alınamaz.</string>
     <string name="scacc_delete_type">Onaylamak için %1$s yaz</string>
     <string name="scacc_delete_action">Kalıcı olarak sil</string>
@@ -5188,11 +5189,11 @@
     <string name="account_label_consumer_sub">Dinleyici / Tüketici Planı</string>
     <string name="account_status_active">Etkin</string>
     <string name="account_stat_quota">Yükleme Kotası</string>
-    <string name="scacc_delete_here">KittyTune ardından oturumunu kapatır. İndirmelerin ve burada oluşturduğun listeler bu cihazda kalır.</string>
+    <string name="scacc_delete_here">PurrWave ardından oturumunu kapatır. İndirmelerin ve burada oluşturduğun listeler bu cihazda kalır.</string>
     <string name="scacc_delete_subscribed">Etkin bir aboneliğin var. Önce onu iptal et.</string>
     <string name="scacc_delete_unknown">SoundCloud\'a ulaşılamıyor, hesabın silinip silinmediği bilinmiyor. Bağlantını kontrol edip tekrar dene.</string>
     <string name="scacc_deleted_title">SoundCloud hesabın silindi</string>
-    <string name="scacc_deleted_msg">KittyTune oturumun kapatıldı. İndirmelerin ve burada oluşturduğun listeler hâlâ bu cihazda. Misafir olarak devam edebilir veya başka bir hesapla giriş yapabilirsin.</string>
+    <string name="scacc_deleted_msg">PurrWave oturumun kapatıldı. İndirmelerin ve burada oluşturduğun listeler hâlâ bu cihazda. Misafir olarak devam edebilir veya başka bir hesapla giriş yapabilirsin.</string>
     <string name="release_upcoming">Yakında</string>
     <string name="release_latest">Son çıkan</string>
     <string name="release_album_in">Albümün çıkmasına</string>

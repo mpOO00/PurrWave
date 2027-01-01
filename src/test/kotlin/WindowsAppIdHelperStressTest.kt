@@ -38,8 +38,8 @@ class WindowsAppIdHelperStressTest {
             }
 
             // Step 1: Initial patch when writable
-            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.KittyTune", icoPath = dummyIco1.canonicalPath)
-            assertEquals("KittyTune.KittyTune", getShortcutAppUserModelId(testLnk))
+            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.KittyTune", icoPath = dummyIco1.canonicalPath)
+            assertEquals("PurrWave.KittyTune", getShortcutAppUserModelId(testLnk))
             assertTrue(getShortcutIconLocation(testLnk).contains("icon_1.ico", ignoreCase = true))
 
             // Step 2: Make shortcut read-only
@@ -47,14 +47,14 @@ class WindowsAppIdHelperStressTest {
             assertTrue(setReadOnlySuccess || !testLnk.canWrite(), "File should be marked read-only")
 
             // Step 3: Attempt patch on read-only file — MUST NOT CRASH OR THROW UNHANDLED EXCEPTION
-            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.NewAppId", icoPath = dummyIco2.canonicalPath)
+            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.NewAppId", icoPath = dummyIco2.canonicalPath)
 
             // Step 4: Re-enable write permissions
             testLnk.setWritable(true)
 
             // Step 5: Now patching must succeed cleanly
-            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.RestoredId", icoPath = dummyIco2.canonicalPath)
-            assertEquals("KittyTune.RestoredId", getShortcutAppUserModelId(testLnk), "Should successfully update once writable")
+            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.RestoredId", icoPath = dummyIco2.canonicalPath)
+            assertEquals("PurrWave.RestoredId", getShortcutAppUserModelId(testLnk), "Should successfully update once writable")
             assertTrue(getShortcutIconLocation(testLnk).contains("icon_2.ico", ignoreCase = true))
         } finally {
             tempDir.listFiles()?.forEach { it.setWritable(true) }
@@ -80,15 +80,15 @@ class WindowsAppIdHelperStressTest {
             val lock = raf.channel.lock()
             try {
                 // Attempt to patch locked shortcut — must gracefully handle without JVM crash
-                WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.Locked", icoPath = dummyIco.canonicalPath)
+                WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.Locked", icoPath = dummyIco.canonicalPath)
             } finally {
                 lock.release()
                 raf.close()
             }
 
             // After releasing lock, patching must succeed
-            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.Unlocked", icoPath = dummyIco.canonicalPath)
-            assertEquals("KittyTune.Unlocked", getShortcutAppUserModelId(testLnk))
+            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.Unlocked", icoPath = dummyIco.canonicalPath)
+            assertEquals("PurrWave.Unlocked", getShortcutAppUserModelId(testLnk))
         } finally {
             tempDir.deleteRecursively()
         }
@@ -110,7 +110,7 @@ class WindowsAppIdHelperStressTest {
 
         try {
             // Shortcut filename with CJK, symbols, brackets, parentheses
-            val testLnk = File(complexSubdir, "快捷方式 (Music) [Player] & KittyTune.lnk")
+            val testLnk = File(complexSubdir, "快捷方式 (Music) [Player] & PurrWave.lnk")
             createTestShortcut(testLnk, "C:\\Windows\\notepad.exe")
             assertTrue(testLnk.exists(), "Complex Unicode shortcut should be created")
 
@@ -122,7 +122,7 @@ class WindowsAppIdHelperStressTest {
             // Patch shortcut with complex paths
             WindowsAppIdHelper.patchShortcuts(
                 listOf(testLnk),
-                appId = "KittyTune.KittyTune",
+                appId = "PurrWave.KittyTune",
                 icoPath = unicodeIco.canonicalPath
             )
 
@@ -134,12 +134,12 @@ class WindowsAppIdHelperStressTest {
             )
 
             val aumid = getShortcutAppUserModelId(testLnk)
-            assertEquals("KittyTune.KittyTune", aumid, "AUMID must be correctly set on complex unicode shortcut")
+            assertEquals("PurrWave.KittyTune", aumid, "AUMID must be correctly set on complex unicode shortcut")
 
             // Verify UTF-16LE binary representation
             val bytes = testLnk.readBytes()
             assertTrue(
-                containsSubarray(bytes, "KittyTune.KittyTune".toByteArray(Charsets.UTF_16LE)),
+                containsSubarray(bytes, "PurrWave.KittyTune".toByteArray(Charsets.UTF_16LE)),
                 "Binary shortcut must contain the UTF-16LE serialized AUMID"
             )
         } finally {
@@ -174,7 +174,7 @@ class WindowsAppIdHelperStressTest {
 
                 WindowsAppIdHelper.patchShortcuts(
                     listOf(testLnk),
-                    appId = "KittyTune.KittyTune",
+                    appId = "PurrWave.KittyTune",
                     icoPath = targetIco.canonicalPath
                 )
 
@@ -185,7 +185,7 @@ class WindowsAppIdHelperStressTest {
                 )
 
                 val aumid = getShortcutAppUserModelId(testLnk)
-                assertEquals("KittyTune.KittyTune", aumid, "Iteration $i: AUMID must be preserved")
+                assertEquals("PurrWave.KittyTune", aumid, "Iteration $i: AUMID must be preserved")
             }
         } finally {
             tempDir.deleteRecursively()
@@ -219,7 +219,7 @@ class WindowsAppIdHelperStressTest {
                     try {
                         WindowsAppIdHelper.patchShortcuts(
                             listOf(shortcuts[i]),
-                            appId = "KittyTune.Concurrent_$i",
+                            appId = "PurrWave.Concurrent_$i",
                             icoPath = icons[i].canonicalPath
                         )
                     } catch (t: Throwable) {
@@ -236,7 +236,7 @@ class WindowsAppIdHelperStressTest {
 
             for (i in 0 until count) {
                 val aumid = getShortcutAppUserModelId(shortcuts[i])
-                assertEquals("KittyTune.Concurrent_$i", aumid, "Shortcut $i should have received its thread-specific AUMID")
+                assertEquals("PurrWave.Concurrent_$i", aumid, "Shortcut $i should have received its thread-specific AUMID")
                 val loc = getShortcutIconLocation(shortcuts[i])
                 assertTrue(loc.contains("icon_${i + 1}.ico", ignoreCase = true), "Shortcut $i icon must match")
             }
@@ -262,14 +262,14 @@ class WindowsAppIdHelperStressTest {
             val dummyIco2 = File(tempDir, "ico2.ico").apply { writeBytes(byteArrayOf(0, 0, 1, 0, 1, 0)) }
 
             // Initial patch
-            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.KittyTune", icoPath = dummyIco1.canonicalPath)
+            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.KittyTune", icoPath = dummyIco1.canonicalPath)
             val initialSize = testLnk.length()
             assertTrue(initialSize > 0, "Initial shortcut file size should be > 0")
 
             // Patch repeatedly (12 iterations)
             for (i in 1..12) {
                 val ico = if (i % 2 == 1) dummyIco2 else dummyIco1
-                WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.KittyTune", icoPath = ico.canonicalPath)
+                WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.KittyTune", icoPath = ico.canonicalPath)
             }
 
             val finalSize = testLnk.length()
@@ -283,12 +283,12 @@ class WindowsAppIdHelperStressTest {
 
             // Verify COM Property Store reads cleanly without corruption
             val aumid = getShortcutAppUserModelId(testLnk)
-            assertEquals("KittyTune.KittyTune", aumid, "AUMID must be completely intact and uncorrupted after 12 patches")
+            assertEquals("PurrWave.KittyTune", aumid, "AUMID must be completely intact and uncorrupted after 12 patches")
 
             // Verify binary signature of AppUserModelID in UTF-16LE
             val bytes = testLnk.readBytes()
             assertTrue(
-                containsSubarray(bytes, "KittyTune.KittyTune".toByteArray(Charsets.UTF_16LE)),
+                containsSubarray(bytes, "PurrWave.KittyTune".toByteArray(Charsets.UTF_16LE)),
                 "Binary shortcut must cleanly retain UTF-16LE AUMID"
             )
         } finally {
@@ -313,9 +313,9 @@ class WindowsAppIdHelperStressTest {
             val dummyIco = File(tempDir, "valid_icon.ico").apply { writeBytes(byteArrayOf(0, 0, 1, 0, 1, 0)) }
 
             // Should succeed in updating shortcut icon and AUMID even if target does not exist
-            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "KittyTune.GhostTarget", icoPath = dummyIco.canonicalPath)
+            WindowsAppIdHelper.patchShortcuts(listOf(testLnk), appId = "PurrWave.GhostTarget", icoPath = dummyIco.canonicalPath)
 
-            assertEquals("KittyTune.GhostTarget", getShortcutAppUserModelId(testLnk))
+            assertEquals("PurrWave.GhostTarget", getShortcutAppUserModelId(testLnk))
             assertTrue(getShortcutIconLocation(testLnk).contains("valid_icon.ico", ignoreCase = true))
         } finally {
             tempDir.deleteRecursively()
@@ -356,10 +356,10 @@ class WindowsAppIdHelperStressTest {
             val mixedList = listOf(emptyFile, truncatedFile, noiseFile, nonExistentFile, fakeDir, validLnk)
 
             // Execute patch on mixed list — MUST NOT CRASH OR THROW UNHANDLED EXCEPTION
-            WindowsAppIdHelper.patchShortcuts(mixedList, appId = "KittyTune.ResilienceTest", icoPath = dummyIco.canonicalPath)
+            WindowsAppIdHelper.patchShortcuts(mixedList, appId = "PurrWave.ResilienceTest", icoPath = dummyIco.canonicalPath)
 
             // The valid shortcut must have been patched successfully despite the corrupted ones!
-            assertEquals("KittyTune.ResilienceTest", getShortcutAppUserModelId(validLnk))
+            assertEquals("PurrWave.ResilienceTest", getShortcutAppUserModelId(validLnk))
             assertTrue(getShortcutIconLocation(validLnk).contains("icon.ico", ignoreCase = true))
         } finally {
             tempDir.deleteRecursively()

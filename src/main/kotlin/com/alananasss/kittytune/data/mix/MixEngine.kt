@@ -127,7 +127,7 @@ object MixEngine {
             // Printed rather than swallowed, because the three numbers are the whole diagnosis: how many seeds were
             // drawn, how much they returned, and how much survived the filters. A mix that comes back short is one
             // of those three being small, and there is no way to tell which from the outside.
-            println("KittyTune mix: ${seeds.size} seeds -> ${candidates.size} candidates")
+            println("PurrWave mix: ${seeds.size} seeds -> ${candidates.size} candidates")
             if (candidates.isEmpty()) return@withContext Result.NothingFound(Result.Stage.NO_CANDIDATES)
 
             val eligible = if (recipe == Recipe.Official) candidates.filter { MixRanking.isOfficialArtist(it.track) } else candidates
@@ -140,7 +140,7 @@ object MixEngine {
                 youtubeFallback = youtubeFallback(),
                 prioritizeTrusted = prioritizeTrusted(),
             )
-            println("KittyTune mix: ${candidates.size} candidates -> ${tracks.size} tracks")
+            println("PurrWave mix: ${candidates.size} candidates -> ${tracks.size} tracks")
             if (tracks.isEmpty()) Result.NothingFound(Result.Stage.ALL_FILTERED)
             else Result.Mixed(tracks, describe(recipe, seeds))
         }

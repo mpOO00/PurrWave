@@ -60,7 +60,7 @@ fun getDynamicTypography(
         ).map { fw ->
             val adjustedWeight = (wght + (fw.weight - 400)).coerceIn(100, 1000)
             flexFont(
-                identity = "KittyTuneFlex-$fw-$adjustedWeight-$wdth-$slnt-$rond-$grad-$opsz",
+                identity = "PurrWaveFlex-$fw-$adjustedWeight-$wdth-$slnt-$rond-$grad-$opsz",
                 weight = fw,
                 variationSettings = FontVariation.Settings(
                     FontVariation.weight(adjustedWeight),
@@ -88,7 +88,7 @@ fun getDynamicTypography(
         ).map { fw ->
             val adjustedWeight = (wght + (fw.weight - 400)).coerceIn(100, 1000)
             flexFont(
-                identity = "KittyTuneFlexRounded-$fw-$adjustedWeight-$wdth-$slnt-$grad-$opsz",
+                identity = "PurrWaveFlexRounded-$fw-$adjustedWeight-$wdth-$slnt-$grad-$opsz",
                 weight = fw,
                 variationSettings = FontVariation.Settings(
                     FontVariation.weight(adjustedWeight),
@@ -190,7 +190,7 @@ object ExpressiveFlexFonts {
     val condensedDigits: FontFamily by lazy {
         FontFamily(
             flexFont(
-                identity = "KittyTuneFlex-CondensedDigits",
+                identity = "PurrWaveFlex-CondensedDigits",
                 weight = CONDENSED_WEIGHT,
                 variationSettings = FontVariation.Settings(
                     FontVariation.weight(860),
@@ -205,7 +205,7 @@ object ExpressiveFlexFonts {
     val editorialItalic: FontFamily by lazy {
         FontFamily(
             flexFont(
-                identity = "KittyTuneFlex-EditorialItalic",
+                identity = "PurrWaveFlex-EditorialItalic",
                 weight = EDITORIAL_WEIGHT,
                 variationSettings = FontVariation.Settings(
                     FontVariation.weight(900),
@@ -221,7 +221,7 @@ object ExpressiveFlexFonts {
     val roundedDisplay: FontFamily by lazy {
         FontFamily(
             flexFont(
-                identity = "KittyTuneFlex-RoundedDisplay",
+                identity = "PurrWaveFlex-RoundedDisplay",
                 weight = ROUNDED_WEIGHT,
                 variationSettings = FontVariation.Settings(
                     FontVariation.weight(880),
@@ -249,7 +249,7 @@ object AlarmDigitFonts {
         lazy {
             FontFamily(
                 flexFont(
-                    identity = "KittyTuneFlex-AlarmDigits-$step",
+                    identity = "PurrWaveFlex-AlarmDigits-$step",
                     weight = weight(step),
                     variationSettings = FontVariation.Settings(
                         FontVariation.weight(240 + step * 76),

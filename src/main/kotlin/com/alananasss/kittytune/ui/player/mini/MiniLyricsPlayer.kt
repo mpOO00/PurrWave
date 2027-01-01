@@ -293,7 +293,7 @@ fun MiniLyricsPlayerWindow(
         transparent = !compat,
         // Bounded resize handles below; the native frame has no limits of ours.
         resizable = false,
-        title = "KittyTune Mini Player",
+        title = "PurrWave Mini Player",
     ) {
         // Out of the taskbar and Alt+Tab from creation (hiddenFromDock), so it is shown at once.
         LaunchedEffect(window) { windowReady = true }
@@ -806,7 +806,7 @@ private fun MiniLyricsContent(
                         horizontalAlignment = layoutPlan.horizontalAlignment,
                     ) {
                         Text(
-                            text = "KittyTune",
+                            text = "PurrWave",
                             style = MaterialTheme.typography.titleMedium.copy(shadow = textShadow),
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.primary,
@@ -1038,7 +1038,7 @@ private fun MiniLyricsElongatedContent(
             when {
                 track == null -> {
                     Text(
-                        text = "KittyTune",
+                        text = "PurrWave",
                         style = MaterialTheme.typography.bodyMedium.copy(
                             fontWeight = FontWeight.Bold,
                             shadow = textShadow,
