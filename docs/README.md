@@ -34,6 +34,7 @@ Run repository commands from the repository root unless a guide says otherwise.
 - [PurrWave build and test commands](BUILDING.md)
 - [Themes and adaptive layouts](THEMING.md)
 - [Adding images](IMAGES.md)
+- [PurrWave brand guide](BRAND.md)
 - [PurrWave visual audit](development/purrwave-visual-audit.md)
 
 - [Native build tooling](../native/README.md)
