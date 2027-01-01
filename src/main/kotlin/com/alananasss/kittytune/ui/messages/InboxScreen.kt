@@ -445,19 +445,10 @@ internal fun MessagesSignedOut() {
 
 @Composable
 private fun InboxEmpty(title: String, subtitle: String?) {
-    Column(
-        Modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 56.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Box(
-            Modifier.size(112.dp).clip(MaterialShapes.SoftBurst.toShape()).background(MaterialTheme.colorScheme.secondaryContainer),
-            contentAlignment = Alignment.Center,
-        ) { Icon(Icons.Rounded.Forum, null, tint = MaterialTheme.colorScheme.onSecondaryContainer, modifier = Modifier.size(48.dp)) }
-        Spacer(Modifier.height(20.dp))
-        Text(title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
-        if (subtitle != null) {
-            Spacer(Modifier.height(6.dp))
-            Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center, modifier = Modifier.widthIn(max = 420.dp))
-        }
-    }
+    com.alananasss.kittytune.ui.common.EmptyStateView(
+        icon = Icons.Rounded.Forum,
+        title = title,
+        subtitle = subtitle,
+        modifier = Modifier.fillMaxWidth().padding(vertical = 24.dp),
+    )
 }

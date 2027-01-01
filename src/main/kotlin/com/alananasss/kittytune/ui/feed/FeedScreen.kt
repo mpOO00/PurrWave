@@ -146,12 +146,15 @@ fun FeedScreen(
 
 @Composable
 internal fun FeedMessage(message: String, onAction: (() -> Unit)? = null, actionLabel: String = "btn_retry") {
-    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(message, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            if (onAction != null) Button(onClick = onAction) { Text(str(actionLabel)) }
-        }
-    }
+    com.alananasss.kittytune.ui.common.EmptyStateView(
+        icon = Icons.Rounded.DynamicFeed,
+        title = message,
+        compact = true,
+        modifier = Modifier.fillMaxSize(),
+        action = onAction?.let { retry ->
+            { Button(onClick = retry) { Text(str(actionLabel)) } }
+        },
+    )
 }
 
 @OptIn(ExperimentalFoundationApi::class)

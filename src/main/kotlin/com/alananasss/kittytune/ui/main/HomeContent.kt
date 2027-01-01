@@ -126,6 +126,8 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material.icons.rounded.SearchOff
+import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.material.icons.rounded.Tag
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.HorizontalDivider
@@ -886,9 +888,11 @@ private fun AllPlatformsResults(
     ).filter { it.second.isNotEmpty() }
 
     if (groups.isEmpty() && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text(str("search_no_results"), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = Icons.Rounded.SearchOff,
+            title = str("search_no_results"),
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 
@@ -967,13 +971,11 @@ private fun SoundCloudResults(
     }
 
     if (tracks.isEmpty() && artists.isEmpty() && albums.isEmpty() && nonAlbumPlaylists.isEmpty() && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text(
-                text = str("search_no_results"),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = Icons.Rounded.SearchOff,
+            title = str("search_no_results"),
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 
@@ -1250,13 +1252,11 @@ private fun ProviderResults(
     }
 
     if (tracks.isEmpty() && artists.isEmpty() && albumsList.isEmpty() && playlistsList.isEmpty() && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text(
-                text = str("search_no_results"),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = Icons.Rounded.SearchOff,
+            title = str("search_no_results"),
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 
@@ -1477,13 +1477,11 @@ private fun YoutubeResults(
     val tracks = rememberFilteredTracks(vm.searchResultsYoutube)
 
     if (tracks.isEmpty() && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text(
-                text = str(if (vm.youtubeSearchFailed) "search_youtube_refused" else "search_no_results"),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = if (vm.youtubeSearchFailed) Icons.Rounded.CloudOff else Icons.Rounded.SearchOff,
+            title = str(if (vm.youtubeSearchFailed) "search_youtube_refused" else "search_no_results"),
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 
@@ -1508,13 +1506,11 @@ private fun YoutubeMusicResults(
     val tracks = rememberFilteredTracks(vm.searchResultsYoutubeMusic)
 
     if (tracks.isEmpty() && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text(
-                text = str(if (vm.youtubeSearchFailed) "search_youtube_refused" else "search_no_results"),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = if (vm.youtubeSearchFailed) Icons.Rounded.CloudOff else Icons.Rounded.SearchOff,
+            title = str(if (vm.youtubeSearchFailed) "search_youtube_refused" else "search_no_results"),
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 
@@ -1553,22 +1549,19 @@ private fun CatalogResults(
     listState: androidx.compose.foundation.lazy.LazyListState,
 ) {
     if (vm.searchResultsApple.isEmpty() && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
-            Text(
-                // "Nothing matched" and "this is not available where you are" look identical as an empty
-                // list and are not the same thing to read. Yandex has two such states — no token, and a
-                // country it does not serve — so it says which (issue #33).
-                text = when (vm.yandexNotice) {
-                    YandexNotice.NOT_CONNECTED -> str("yandex_not_connected")
-                    YandexNotice.REGION_BLOCKED -> str("yandex_region_blocked")
-                    YandexNotice.FAILED -> str("yandex_failed")
-                    null -> str("search_no_results")
-                },
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-            )
-        }
+        // "Nothing matched" and "this is not available where you are" look identical as an empty
+        // list and are not the same thing to read. Yandex has two such states — no token, and a
+        // country it does not serve — so it says which (issue #33).
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = if (vm.yandexNotice == null) Icons.Rounded.SearchOff else Icons.Rounded.CloudOff,
+            title = when (vm.yandexNotice) {
+                YandexNotice.NOT_CONNECTED -> str("yandex_not_connected")
+                YandexNotice.REGION_BLOCKED -> str("yandex_region_blocked")
+                YandexNotice.FAILED -> str("yandex_failed")
+                null -> str("search_no_results")
+            },
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 
@@ -1715,13 +1708,11 @@ private fun SpotifyResults(
     }
 
     if (!hasTracks && !hasArtists && !hasPlaylistsOrAlbums && !vm.isSearchLoading) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Text(
-                text = str("search_no_results"),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = Icons.Rounded.SearchOff,
+            title = str("search_no_results"),
+            modifier = Modifier.fillMaxSize(),
+        )
         return
     }
 

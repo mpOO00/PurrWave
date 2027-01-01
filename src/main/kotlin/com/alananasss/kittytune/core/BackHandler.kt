@@ -103,5 +103,6 @@ fun EscapableAlertDialog(
         dismissButton = dismissButton,
         shape = shape,
         containerColor = containerColor,
+        tonalElevation = 6.dp,
     )
 }

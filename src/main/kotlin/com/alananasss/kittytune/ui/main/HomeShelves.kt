@@ -8,6 +8,7 @@ package com.alananasss.kittytune.ui.main
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
@@ -709,6 +710,16 @@ internal fun ShelfCard(item: Any, note: String?, section: HomeSection, playerVie
     val interaction = remember { MutableInteractionSource() }
     val hovered by interaction.collectIsHoveredAsState()
     val corner by animateDpAsState(if (hovered) 30.dp else 18.dp, spring(dampingRatio = 0.6f, stiffness = Spring.StiffnessMediumLow), label = "cardCorner")
+    val ring by animateColorAsState(
+        if (hovered) MaterialTheme.colorScheme.primary.copy(alpha = 0.8f) else Color.Transparent,
+        tween(140),
+        label = "cardRing",
+    )
+    val titleColor by animateColorAsState(
+        if (hovered) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
+        tween(140),
+        label = "cardTitle",
+    )
     val playing = isPlayingTrack(item, playerViewModel)
     Column(
         Modifier
@@ -725,6 +736,8 @@ internal fun ShelfCard(item: Any, note: String?, section: HomeSection, playerVie
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.size(width).clip(RoundedCornerShape(corner)).background(MaterialTheme.colorScheme.surfaceContainerHighest),
             )
+            // A soft primary ring fades in over the cover while hovered, matching the shelf header's highlight.
+            Box(Modifier.matchParentSize().border(2.dp, ring, RoundedCornerShape(corner)))
             if (item is Track) {
                 HoverPlay(hovered, playing, Modifier.align(Alignment.BottomEnd).padding(10.dp)) { playFromShelf(section, item, playerViewModel) }
             }
@@ -733,7 +746,7 @@ internal fun ShelfCard(item: Any, note: String?, section: HomeSection, playerVie
             }
         }
         Spacer(Modifier.height(10.dp))
-        Text(itemTitle(item), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(itemTitle(item), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, color = titleColor, maxLines = 1, overflow = TextOverflow.Ellipsis)
         Text(
             note ?: itemSubtitle(item),
             style = MaterialTheme.typography.bodySmall,

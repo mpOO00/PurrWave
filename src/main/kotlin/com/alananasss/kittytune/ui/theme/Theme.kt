@@ -385,9 +385,14 @@ fun SoundTuneTheme(
         colorScheme = colorScheme,
         typography = remember(typography) { typography.withDesktopTextRendering() },
         // Menus, tooltips and snackbars use the extra-small shape; the stock 4 dp made every dropdown look
-        // square next to the app's 16–28 dp cards, so they all get the same softer corner.
+        // square next to the app's 16–28 dp cards, so they all get the same softer corner. The rest of the
+        // scale follows the app's own 16–32 dp cards so stock Material components sit in the same rhythm.
         shapes = androidx.compose.material3.Shapes(
             extraSmall = androidx.compose.foundation.shape.RoundedCornerShape(14.dp),
+            small = androidx.compose.foundation.shape.RoundedCornerShape(16.dp),
+            medium = androidx.compose.foundation.shape.RoundedCornerShape(20.dp),
+            large = androidx.compose.foundation.shape.RoundedCornerShape(24.dp),
+            extraLarge = androidx.compose.foundation.shape.RoundedCornerShape(32.dp),
         ),
         content = content,
         motionScheme = MotionScheme.expressive(),

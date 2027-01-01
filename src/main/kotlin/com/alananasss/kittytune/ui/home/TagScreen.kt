@@ -16,6 +16,8 @@ import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.rounded.Tag
+import androidx.compose.material.icons.rounded.ErrorOutline
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -128,14 +130,18 @@ fun TagScreen(
                         }
                     }
                     "EMPTY" -> {
-                        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                            Text(str("no_results"))
-                        }
+                        com.alananasss.kittytune.ui.common.EmptyStateView(
+                            icon = Icons.Rounded.Tag,
+                            title = str("no_results"),
+                            modifier = Modifier.fillMaxSize(),
+                        )
                     }
                     "ERROR" -> {
-                        Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                            Text(str("error_generic"))
-                        }
+                        com.alananasss.kittytune.ui.common.EmptyStateView(
+                            icon = Icons.Rounded.ErrorOutline,
+                            title = str("error_generic"),
+                            modifier = Modifier.fillMaxSize(),
+                        )
                     }
                     "SUCCESS" -> {
                         LazyColumn(

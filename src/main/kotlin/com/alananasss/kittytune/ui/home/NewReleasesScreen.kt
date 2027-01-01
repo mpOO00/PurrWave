@@ -22,6 +22,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.rounded.GraphicEq
+import androidx.compose.material.icons.rounded.NewReleases
 import androidx.compose.material3.*
 import androidx.compose.material3.ContainedLoadingIndicator
 
@@ -189,9 +190,11 @@ fun NewReleasesScreen(
                 }
             }
         } else if (viewModel.playlists.isEmpty()) {
-            Box(modifier = Modifier.fillMaxSize().padding(innerPadding), contentAlignment = Alignment.Center) {
-                Text(str("no_results"), color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
+            com.alananasss.kittytune.ui.common.EmptyStateView(
+                icon = Icons.Rounded.NewReleases,
+                title = str("no_results"),
+                modifier = Modifier.fillMaxSize().padding(innerPadding),
+            )
         } else {
             // main content in a vertically scrollable column
             LazyColumn(

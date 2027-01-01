@@ -52,6 +52,7 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.GraphicEq
+import androidx.compose.material.icons.rounded.LibraryMusic
 import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.NewReleases
 import androidx.compose.material.icons.rounded.TrendingUp
@@ -960,9 +961,11 @@ fun GenrePlaylistsScreen(
                 }
             }
         } else if (viewModel.playlists.isEmpty()) {
-            Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                Text(str("no_results"), color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
+            com.alananasss.kittytune.ui.common.EmptyStateView(
+                icon = Icons.Rounded.LibraryMusic,
+                title = str("no_results"),
+                modifier = Modifier.fillMaxSize(),
+            )
         } else {
             LazyVerticalGrid(
                 state = listState,

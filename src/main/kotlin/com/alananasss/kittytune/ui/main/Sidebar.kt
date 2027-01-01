@@ -111,6 +111,8 @@ import androidx.compose.runtime.*
 import androidx.compose.material.icons.rounded.*
 import com.alananasss.kittytune.ui.player.PlayerViewModel
 import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsHoveredAsState
+import androidx.compose.foundation.hoverable
 import com.alananasss.kittytune.ui.modifiers.squish
 
 import com.alananasss.kittytune.ui.home.HomeViewModel
@@ -1605,32 +1607,13 @@ private fun androidx.compose.foundation.layout.ColumnScope.LibraryContent(
     onRightClick: (LibEntry) -> (() -> Unit)?,
 ) {
     if (entries.isEmpty() && libraryViewModel.searchQuery.isNotBlank()) {
-        Column(
-            modifier = Modifier.weight(1f).fillMaxWidth().padding(24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.Center,
-        ) {
-            Icon(
-                Icons.Rounded.SearchOff,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.size(36.dp),
-            )
-            Spacer(Modifier.height(12.dp))
-            Text(
-                str("lib_no_results"),
-                style = MaterialTheme.typography.titleSmall,
-                fontWeight = FontWeight.Bold,
-                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-            )
-            Spacer(Modifier.height(4.dp))
-            Text(
-                str("lib_no_results_hint"),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-            )
-        }
+        com.alananasss.kittytune.ui.common.EmptyStateView(
+            icon = Icons.Rounded.SearchOff,
+            title = str("lib_no_results"),
+            subtitle = str("lib_no_results_hint"),
+            compact = true,
+            modifier = Modifier.weight(1f).fillMaxWidth(),
+        )
         return
     }
 
@@ -2153,21 +2136,23 @@ internal fun SidebarNavItem(
     // Material's navigation indicator: the current destination sits on a secondary-container pill,
     // eased in and out, instead of being told apart only by bold text.
     val scheme = MaterialTheme.colorScheme
+    val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+    val hovered by interaction.collectIsHoveredAsState()
     val indicator = com.alananasss.kittytune.ui.theme.animatePaletteColor(
         selected = selected,
         selectedColor = scheme.secondaryContainer,
-        unselectedColor = scheme.secondaryContainer.copy(alpha = 0f),
+        // Hovering an unselected row lights it softly, so the sidebar answers the pointer before a click.
+        unselectedColor = if (hovered) scheme.onSurface.copy(alpha = 0.07f) else scheme.secondaryContainer.copy(alpha = 0f),
         animationSpec = androidx.compose.animation.core.tween(180),
         label = "navIndicator",
     )
     val color = com.alananasss.kittytune.ui.theme.animatePaletteColor(
         selected = selected,
         selectedColor = scheme.onSecondaryContainer,
-        unselectedColor = scheme.onSurfaceVariant,
+        unselectedColor = if (hovered) scheme.onSurface else scheme.onSurfaceVariant,
         animationSpec = androidx.compose.animation.core.tween(180),
         label = "navContent",
     )
-    val interaction = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
 
     val focusManager = androidx.compose.ui.platform.LocalFocusManager.current
 
@@ -2183,6 +2168,7 @@ internal fun SidebarNavItem(
                 .padding(horizontal = NAV_ITEM_INSET)
                 .pressScale(interaction, pressedScale = 0.97f)
                 .clip(RoundedCornerShape(12.dp))
+                .hoverable(interaction)
                 .background(indicator)
                 .clickable(interactionSource = interaction, indication = androidx.compose.material3.ripple()) {
                     focusManager.clearFocus()

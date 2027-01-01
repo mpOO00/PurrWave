@@ -382,12 +382,24 @@ fun HistoryScreen(
                         ) {
                             groupedTracks.forEach { (dateHeader, items) ->
                                 item(key = "header_$dateHeader") {
-                                    Text(
-                                        text = dateHeader,
-                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                                        color = MaterialTheme.colorScheme.primary,
-                                        modifier = Modifier.padding(start = 8.dp, top = 16.dp, bottom = 6.dp)
-                                    )
+                                    Row(
+                                        modifier = Modifier.padding(start = 8.dp, top = 16.dp, bottom = 6.dp),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                    ) {
+                                        // A small primary accent bar turns the plain date label into a section header.
+                                        Box(
+                                            Modifier
+                                                .size(width = 4.dp, height = 14.dp)
+                                                .clip(RoundedCornerShape(2.dp))
+                                                .background(MaterialTheme.colorScheme.primary),
+                                        )
+                                        Spacer(Modifier.width(8.dp))
+                                        Text(
+                                            text = dateHeader,
+                                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = MaterialTheme.colorScheme.onSurface,
+                                        )
+                                    }
                                 }
 
                                 itemsIndexed(
@@ -460,12 +472,24 @@ fun HistoryScreen(
                         ) {
                             groupedContexts.forEach { (dateHeader, items) ->
                                 item(key = "header_ctx_$dateHeader") {
-                                    Text(
-                                        text = dateHeader,
-                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                                        color = MaterialTheme.colorScheme.primary,
-                                        modifier = Modifier.padding(start = 8.dp, top = 16.dp, bottom = 6.dp)
-                                    )
+                                    Row(
+                                        modifier = Modifier.padding(start = 8.dp, top = 16.dp, bottom = 6.dp),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                    ) {
+                                        // A small primary accent bar turns the plain date label into a section header.
+                                        Box(
+                                            Modifier
+                                                .size(width = 4.dp, height = 14.dp)
+                                                .clip(RoundedCornerShape(2.dp))
+                                                .background(MaterialTheme.colorScheme.primary),
+                                        )
+                                        Spacer(Modifier.width(8.dp))
+                                        Text(
+                                            text = dateHeader,
+                                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = MaterialTheme.colorScheme.onSurface,
+                                        )
+                                    }
                                 }
 
                                 itemsIndexed(
@@ -772,52 +796,19 @@ fun EmptyHistoryView(
     subtitle: String,
     onExploreClick: () -> Unit
 ) {
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(32.dp),
-        contentAlignment = Alignment.Center
-    ) {
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(16.dp)
-        ) {
-            Surface(
-                shape = CircleShape,
-                color = MaterialTheme.colorScheme.surfaceContainerHigh,
-                modifier = Modifier.size(80.dp)
-            ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        imageVector = Icons.Rounded.History,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.size(40.dp)
-                    )
-                }
-            }
-
-            Text(
-                text = title,
-                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                color = MaterialTheme.colorScheme.onSurface
-            )
-
-            if (subtitle.isNotBlank()) {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-
+    com.alananasss.kittytune.ui.common.EmptyStateView(
+        icon = Icons.Rounded.History,
+        title = title,
+        subtitle = subtitle.ifBlank { null },
+        modifier = Modifier.fillMaxSize(),
+        action = {
             Button(shapes = ButtonDefaults.shapes(), onClick = onExploreClick) {
                 Icon(Icons.Rounded.Explore, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(Modifier.width(8.dp))
                 Text(str("explorer_title"))
             }
-        }
-    }
+        },
+    )
 }
 
 private fun formatDateHeader(timestamp: Long): String {
