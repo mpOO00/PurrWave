@@ -1,0 +1,10 @@
+PurrWave is a fork of KittyTune Desktop by alananasss and its contributors.
+Upstream source: https://github.com/alan7383/KittyTuneDesktop
+Project credits: src/main/resources/credits.json
+
+PurrWave and the upstream code it incorporates are distributed under the
+GNU General Public License, version 3. See LICENSE for the full text.
+Existing copyright and license notices apply to their respective files.
+
+See CHANGES.md for a summary of PurrWave modifications.
+PurrWave source: https://github.com/mpOO00/PurrWave

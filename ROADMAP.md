@@ -155,7 +155,7 @@ $env:Path="C:\Users\User\.jdks\py-embed-3.12;C:\Users\User\.jdks\winlibs\mingw64
 
 ### Право и сообщество
 
-- [ ] 38. Файл `NOTICE`/`CHANGES`: перечень изменений форка и сохранение уведомлений GPL-3.0 об апстриме.
+- [x] 38. В `NOTICE` указаны авторы апстрима и лицензия GPL-3.0, в `CHANGES.md` описаны изменения форка.
 - [ ] 39. Блок «Об апстриме» в «О программе»: ссылка на KittyTune Desktop и автора alananasss (сейчас ссылки есть в разделе credits).
 - [ ] 40. Публичная страница релизов и канал обратной связи (issues/discussions) форка.
 
@@ -281,7 +281,7 @@ $env:Path="C:\Users\User\.jdks\py-embed-3.12;C:\Users\User\.jdks\winlibs\mingw64
 - [ ] 136. **Переименование пакета и нативки** (п. 2): `com.alananasss.kittytune` → `com.purrwave.desktop`, `libkittytune_*` → `libpurrwave_*` (аккуратно, с проверкой всех импортов и нативных вызовов).
 - [ ] 137. **Deep-link `purrwave://`** (п. 5) + обработка старых `kittytune://` как алиаса.
 - [ ] 138. **Остатки имён апстрима** (п. 6): шрифт «PurrWave Flex» в UI везде, маркеры частей плейлиста, ключи WSL/DRM.
-- [ ] 139. **`NOTICE` и `CHANGES.md`** (п. 38): перечень изменений форка, уведомления GPL-3.0.
+- [x] 139. **`NOTICE` и `CHANGES.md`** (п. 38): добавлены сведения об апстриме, лицензии и изменениях PurrWave.
 - [ ] 140. **Блок «Об апстриме»** (п. 39): ссылка на KittyTune Desktop и alananasss в «О программе».
 - [ ] 141. **README 2.0:** картинки-баннеры, GIF-демо, скриншоты, инструкция сборки, список отличий от апстрима.
 - [ ] 142. **Документация:** `docs/ARCHITECTURE.md`, `docs/BUILDING.md`, `docs/THEMING.md`, `docs/IMAGES.md` (как добавлять арт).
