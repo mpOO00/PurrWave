@@ -1,0 +1,13 @@
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like PurrWave to do?
+      description: Describe the situation where you would use this.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: How would it fit your workflow?
+      description: You can include a sketch or link a related item from ROADMAP.md.
