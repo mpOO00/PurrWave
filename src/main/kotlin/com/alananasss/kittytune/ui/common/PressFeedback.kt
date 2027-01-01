@@ -15,13 +15,21 @@ import androidx.compose.ui.graphics.graphicsLayer
  *
  * Reads the press from [interactionSource], so it must be the same source the element's
  * `clickable` uses. Only the draw layer is scaled: layout, and therefore the neighbours, do not move.
+ *
+ * Press and release use different springs on purpose: the surface meets the finger quickly (a stiff,
+ * well damped spring, so the press feels attached rather than delayed), and comes back with a softer,
+ * slightly bouncy one (the Expressive "settle") instead of snapping to rest.
  */
 @Composable
 fun Modifier.pressScale(interactionSource: InteractionSource, pressedScale: Float = PRESSED_SCALE): Modifier {
     val isPressed by interactionSource.collectIsPressedAsState()
     val scale by animateFloatAsState(
         targetValue = if (isPressed) pressedScale else 1f,
-        animationSpec = spring(dampingRatio = 0.55f, stiffness = 900f),
+        animationSpec = if (isPressed) {
+            spring(dampingRatio = 0.72f, stiffness = 1400f)
+        } else {
+            spring(dampingRatio = 0.48f, stiffness = 700f)
+        },
         label = "pressScale",
     )
     return graphicsLayer {

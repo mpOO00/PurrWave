@@ -15,7 +15,7 @@ object AppDirs {
     val dataDir: File = File(
         System.getenv("APPDATA") ?: (System.getProperty("user.home") + "/.config"),
         "PurrWave",
-    ).apply { mkdirs() }
+    ).apply { mkdirs() }.also { LegacyProfileImport.importIfNeeded(it) }
 
     val cacheDir: File = File(
         System.getenv("LOCALAPPDATA") ?: (System.getProperty("user.home") + "/.cache"),

@@ -252,7 +252,16 @@ object EqualizerPresets {
     val Classical = EqualizerPreset("Classical", listOf(3.0f, 2.5f, 2.0f, 1.5f, 0.0f, 0.0f, 0.0f, 0.5f, 1.0f, 1.5f, 2.0f, 2.5f, 3.0f, 3.0f, 2.5f, 2.0f), -1.0f)
     val Metal = EqualizerPreset("Metal", listOf(5.0f, 4.5f, 3.0f, 1.0f, -1.5f, -2.5f, -2.0f, -1.0f, 1.0f, 2.5f, 4.0f, 5.0f, 5.5f, 5.0f, 4.5f, 4.0f), -2.0f)
 
-    val all = listOf(Flat, BassBoost, TrebleBoost, Vocal, Pop, Rock, Electronic, HipHop, Acoustic, Jazz, Classical, Metal)
+    // PurrWave house curves: a lifted sub-bass, calm mids and an open top (the signature), a warm
+    // night curve that tames the highs, and a punchy club curve.
+    val PurrWave = EqualizerPreset("PurrWave", listOf(5.0f, 4.5f, 3.5f, 2.0f, 0.5f, -1.0f, -2.0f, -1.0f, 0.0f, 1.0f, 2.0f, 3.0f, 3.5f, 4.0f, 4.5f, 4.0f), -1.5f)
+    val PurrWaveNight = EqualizerPreset("PurrWave Night", listOf(4.5f, 4.0f, 2.5f, 1.0f, -0.5f, -1.5f, -1.5f, -1.0f, -0.5f, 0.0f, 0.5f, 1.0f, 1.5f, 1.5f, 1.0f, 0.5f), -2.0f)
+    val PurrWaveClub = EqualizerPreset("PurrWave Club", listOf(5.5f, 5.0f, 4.0f, 2.5f, 1.0f, -0.5f, -1.5f, -1.0f, 0.0f, 1.5f, 2.5f, 3.5f, 4.5f, 5.0f, 5.0f, 4.5f), -2.0f)
+
+    val all = listOf(
+        Flat, BassBoost, TrebleBoost, Vocal, Pop, Rock, Electronic, HipHop, Acoustic, Jazz, Classical, Metal,
+        PurrWave, PurrWaveNight, PurrWaveClub,
+    )
 
     fun getByName(name: String): EqualizerPreset = all.find { it.name.equals(name, ignoreCase = true) } ?: Flat
 }
