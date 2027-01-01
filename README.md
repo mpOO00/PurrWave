@@ -1,23 +1,10 @@
-<p align="center">
-  <a href="https://github.com/mpOO00/PurrWave/releases/latest">
-    <img src=".github/release-notes/banner-2.3.0.png" width="900" alt="KittyTune 2.3 release banner">
-  </a>
-</p>
+# PurrWave
 
-> **PurrWave** — это форк [KittyTune Desktop](https://github.com/alan7383/KittyTuneDesktop) (GPL-3.0, автор alananasss).
-> Репозиторий форка: [mpOO00/PurrWave](https://github.com/mpOO00/PurrWave). Форк переименован, получил свою палитру
-> и идентичность (папки данных, установщик, AUMID/MPRIS), а встроенные обновления привязаны к релизам форка.
-> Все заслуги за исходный проект — у его автора; PurrWave распространяется под той же лицензией GPL-3.0,
-> изменения и планы перечислены в [ROADMAP.md](ROADMAP.md).
->
-> **PurrWave** is a community fork of [KittyTune Desktop](https://github.com/alan7383/KittyTuneDesktop) (GPL-3.0) by alananasss.
-> Fork repository: [mpOO00/PurrWave](https://github.com/mpOO00/PurrWave). It ships its own name, palette and identity
-> (data folders, installer, AUMID/MPRIS) and updates from its own releases. All credit for the original project goes
-> to its author; see [ROADMAP.md](ROADMAP.md) for the plan.
+[Русский](README.ru.md)
 
-# KittyTune Desktop
+PurrWave is an open-source player for SoundCloud and local music on Windows, macOS, and Linux. It is a GPL-3.0 fork of KittyTune Desktop by alananasss and contributors. [Upstream project](https://github.com/alan7383/KittyTuneDesktop)
 
-Hi! KittyTune is a free, open-source music player for **SoundCloud**, made for Windows, macOS, and Linux. Sign in and your likes, playlists, and the artists you follow are all there!
+PurrWave adds its own icon, violet theme, profile directory, update channel, editable shortcuts, interface density controls, and audio presets. [Fork changes](CHANGES.md) · [Roadmap](ROADMAP.md) · [Build guide](docs/BUILDING.md)
 
 <p align="center">
   <a href="https://github.com/mpOO00/PurrWave/releases/latest"><img src="images/readme-download-windows.png" width="32%" alt="Download for Windows: MSI or portable ZIP"></a>
