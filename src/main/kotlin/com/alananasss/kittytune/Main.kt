@@ -197,6 +197,7 @@ fun main(args: Array<String>) {
     com.alananasss.kittytune.data.MacSoundCloudOAuth.installUriHandler()
     com.alananasss.kittytune.utils.StartupTimeline.mark("platform init")
     AppBootstrap.init(trainStartupCache = trainStartupCache)
+    com.alananasss.kittytune.ui.main.WhatsNew.checkAtStartup()
     com.alananasss.kittytune.utils.StartupTimeline.mark("AppBootstrap.init")
     // Opaque floating windows when RTSS is running or a floating window froze the app last time.
     com.alananasss.kittytune.core.FloatingWindowCompat.init()

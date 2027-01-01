@@ -2205,6 +2205,13 @@
     <string name="update_no_update_toast">Bạn đang sử dụng phiên bản mới nhất.</string>
     <string name="update_check_error_toast">Không thể kiểm tra bản cập nhật. Vui lòng kiểm tra kết nối mạng.</string>
 <string name="update_channel_unavailable">Bản cập nhật PurrWave chưa được thiết lập. Bản dựng này không tải bản cập nhật KittyTune.</string>
+<string name="whats_new_title">Có gì mới trong PurrWave</string>
+<string name="whats_new_version">Phiên bản %1$s</string>
+<string name="whats_new_brand">Tên mới, bảng màu tím đặc trưng cùng thư mục dữ liệu, trình cài đặt và danh tính hệ thống riêng của PurrWave.</string>
+<string name="whats_new_import">Ở lần khởi chạy đầu tiên, cài đặt, thư viện và giao diện của bạn được chuyển từ KittyTune sang.</string>
+<string name="whats_new_eq">Bộ cân bằng mới của PurrWave (PurrWave, Night, Club) và các thiết lập hiệu ứng có sẵn.</string>
+<string name="whats_new_motion">Chuyển màn hình mượt hơn và phản hồi khi nhấn nhanh nhạy hơn.</string>
+<string name="whats_new_updates">Các bản cập nhật giờ đến từ các bản phát hành GitHub riêng của PurrWave.</string>
     <string name="update_success_title">Cài đặt bản cập nhật thành công</string>
     <string name="update_waiting_auth_btn">Đang chờ xác thực…</string>
     <string name="update_waiting_auth_step">Vui lòng xác nhận trong hộp thoại xác thực</string>

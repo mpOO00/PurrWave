@@ -1464,6 +1464,13 @@
     <string name="update_no_update_toast">Zaten en güncel sürümü kullanıyorsunuz.</string>
     <string name="update_check_error_toast">Güncellemeler kontrol edilemedi. Lütfen bağlantınızı kontrol edin.</string>
 <string name="update_channel_unavailable">PurrWave güncellemeleri henüz ayarlanmadı. Bu sürüm KittyTune güncellemelerini indirmez.</string>
+<string name="whats_new_title">PurrWave yenilikleri</string>
+<string name="whats_new_version">Sürüm %1$s</string>
+<string name="whats_new_brand">Yeni bir ad, kendine özgü mor palet ve PurrWave’e ait veri klasörleri, yükleyici ve sistem kimliği.</string>
+<string name="whats_new_import">İlk açılışta ayarlarınız, kitaplığınız ve temalarınız KittyTune’dan aktarılır.</string>
+<string name="whats_new_eq">Yeni PurrWave ekolayzer ön ayarları (PurrWave, Night, Club) ve yerleşik efekt ön ayarları.</string>
+<string name="whats_new_motion">Daha akıcı ekran geçişleri ve daha duyarlı dokunma geri bildirimi.</string>
+<string name="whats_new_updates">Güncellemeler artık PurrWave’in kendi GitHub sürümlerinden geliyor.</string>
     <string name="update_success_title">Güncelleme başarıyla yüklendi</string>
     <string name="update_waiting_auth_btn">Kimlik doğrulaması bekleniyor…</string>
     <string name="update_waiting_auth_step">Lütfen kimlik doğrulama iletişim kutusundan onaylayın</string>

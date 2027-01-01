@@ -1486,6 +1486,13 @@
     <string name="update_no_update_toast">Você já está usando a versão mais recente.</string>
     <string name="update_check_error_toast">Não foi possível verificar se há atualizações. Verifique a conexão.</string>
 <string name="update_channel_unavailable">As atualizações do PurrWave ainda não estão configuradas. Esta versão não baixa atualizações do KittyTune.</string>
+<string name="whats_new_title">Novidades do PurrWave</string>
+<string name="whats_new_version">Versão %1$s</string>
+<string name="whats_new_brand">Um novo nome, paleta violeta própria e pastas de dados, instalador e identidade do sistema exclusivos do PurrWave.</string>
+<string name="whats_new_import">Na primeira execução, suas configurações, biblioteca e temas são trazidos do KittyTune.</string>
+<string name="whats_new_eq">Novas predefinições de equalizador PurrWave (PurrWave, Night, Club) e predefinições de efeitos integradas.</string>
+<string name="whats_new_motion">Transições entre telas mais suaves e resposta ao toque mais ágil.</string>
+<string name="whats_new_updates">As atualizações agora vêm das versões próprias do PurrWave no GitHub.</string>
     <string name="update_success_title">Atualização instalada com sucesso</string>
     <string name="update_waiting_auth_btn">Aguardando autenticação…</string>
     <string name="update_waiting_auth_step">Confirme na janela de autenticação</string>

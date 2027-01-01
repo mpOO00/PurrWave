@@ -1491,6 +1491,13 @@
     <string name="update_no_update_toast">У вас уже установлена последняя версия.</string>
     <string name="update_check_error_toast">Не удалось проверить обновления. Проверьте подключение к сети.</string>
 <string name="update_channel_unavailable">Обновления PurrWave пока не настроены. Эта сборка не загружает обновления KittyTune.</string>
+<string name="whats_new_title">Что нового в PurrWave</string>
+<string name="whats_new_version">Версия %1$s</string>
+<string name="whats_new_brand">Новое имя, фирменная фиолетовая палитра и собственные папки данных, установщик и идентичность в системе.</string>
+<string name="whats_new_import">При первом запуске настройки, библиотека и темы переносятся из KittyTune.</string>
+<string name="whats_new_eq">Новые пресеты эквалайзера PurrWave (PurrWave, Night, Club) и встроенные пресеты эффектов.</string>
+<string name="whats_new_motion">Более плавные переходы между экранами и отзывчивее отклик на нажатие.</string>
+<string name="whats_new_updates">Обновления теперь приходят из собственных релизов PurrWave на GitHub.</string>
     <string name="update_success_title">Обновление успешно установлено</string>
     <string name="update_waiting_auth_btn">Ожидание аутентификации…</string>
     <string name="update_waiting_auth_step">Пожалуйста, подтвердите в диалоговом окне</string>

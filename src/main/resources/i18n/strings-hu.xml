@@ -1451,6 +1451,13 @@
     <string name="update_no_update_toast">Már a legfrissebb verziót használod.</string>
     <string name="update_check_error_toast">Nem sikerült ellenőrizni a frissítéseket. Ellenőrizd a kapcsolatot.</string>
 <string name="update_channel_unavailable">A PurrWave frissítései még nincsenek beállítva. Ez a build nem tölti le a KittyTune frissítéseit.</string>
+<string name="whats_new_title">Újdonságok a PurrWave-ben</string>
+<string name="whats_new_version">%1$s verzió</string>
+<string name="whats_new_brand">Új név, saját lila színpaletta, valamint saját adatmappák, telepítő és rendszeridentitás.</string>
+<string name="whats_new_import">Első indításkor a beállítások, a könyvtár és a témák átkerülnek a KittyTune-ból.</string>
+<string name="whats_new_eq">Új PurrWave equalizer-előbeállítások (PurrWave, Night, Club) és beépített effekt-előbeállítások.</string>
+<string name="whats_new_motion">Gördülékenyebb képernyőváltások és gyorsabb nyomásvisszajelzés.</string>
+<string name="whats_new_updates">A frissítések most a PurrWave saját GitHub-kiadásaiból érkeznek.</string>
     <string name="update_success_title">A frissítés sikeresen telepítve</string>
     <string name="update_waiting_auth_btn">Hitelesítésre várva…</string>
     <string name="update_waiting_auth_step">Kérjük, erősítse meg a hitelesítési ablakban</string>

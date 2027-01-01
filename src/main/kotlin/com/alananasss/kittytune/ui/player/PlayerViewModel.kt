@@ -499,7 +499,7 @@ class PlayerViewModel(application: Application) : AndroidViewModel(application),
     var equalizerState by mutableStateOf(playerPrefs.getEqualizerState())
         private set
 
-    var audioFxPresets by mutableStateOf(playerPrefs.getAudioFxPresets())
+    var audioFxPresets by mutableStateOf(playerPrefs.getAudioFxPresets().ifEmpty { BuiltInAudioFxPresets.all() })
         private set
     private var audioFxPresetActivation by mutableStateOf(playerPrefs.getAudioFxPresetActivation())
 

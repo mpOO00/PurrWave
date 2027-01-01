@@ -450,6 +450,7 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
     }
 
     var showShortcutsDialog by remember { mutableStateOf(false) }
+    var showWhatsNew by remember { mutableStateOf(WhatsNew.pending) }
 
     // Sync the user's SoundCloud followings into the local DB at app startup.
     // This enables the social proof "liked by" feature in the player to correctly
@@ -2121,6 +2122,13 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
 
     if (showShortcutsDialog) {
         KeyboardShortcutsDialog(onDismiss = { showShortcutsDialog = false })
+    }
+
+    if (showWhatsNew) {
+        WhatsNewDialog(onDismiss = {
+            WhatsNew.markShown()
+            showWhatsNew = false
+        })
     }
 
     androidx.compose.runtime.LaunchedEffect(Unit) {
