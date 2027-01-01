@@ -775,7 +775,7 @@ internal fun WrappedTopHeaderBar(
                                 color = contentColor.copy(alpha = 0.72f),
                             )
                             Image(
-                                painter = appPainterResource(R.drawable.ic_kittytune_logo_tight),
+                                painter = appPainterResource("drawable/purrwave_mark.svg"),
                                 contentDescription = "PurrWave",
                                 contentScale = ContentScale.Fit,
                                 colorFilter = ColorFilter.tint(contentColor),

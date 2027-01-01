@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="440" viewBox="140 290 750 440">
+  <g transform="translate(20)" fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M651 462
+             C646 440 640 422 629 404
+             L604 315 L531 390
+             C507 379 478 375 453 375
+             C425 375 397 380 373 390
+             L298 315 L272 405
+             C246 445 229 487 229 535
+             C229 639 318 706 453 706
+             C568 706 644 658 665 574"/>
+    <path d="M310 532 H343
+             C366 532 374 519 384 502
+             C397 478 408 482 420 507
+             L443 553
+             C454 576 468 578 480 552
+             L506 499
+             C519 472 531 471 544 496
+             C556 519 567 532 593 532 H707
+             C767 532 816 506 831 462
+             C846 415 824 378 788 374
+             C761 371 739 386 731 408"/>
+  </g>
+
+  <g transform="translate(20)" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M327 442 Q348 417 369 442 M536 442 Q557 417 578 442"/>
+    <path d="M449 609 H465 L457 617 Z" fill="#FFFFFF" stroke-width="9"/>
+    <path d="M195 575 L141 560 M202 608 L149 627
+             M700 575 L754 560 M693 608 L746 627"/>
+  </g>
+</svg>

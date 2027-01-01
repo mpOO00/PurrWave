@@ -11,7 +11,7 @@ PurrWave — форк KittyTune Desktop (GPL-3.0). Ниже — 40 пункто�
 - [x] Свои идентификаторы ОС: AUMID `PurrWave.PurrWave`, MPRIS `org.mpris.MediaPlayer2.purrwave`, Linux app_id `purrwave`, macOS bundle `com.purrwave.desktop`.
 - [x] Своя палитра темы PurrWave (фиолетовый неон, тёмная и светлая) и новый цвет по умолчанию.
 - [x] Отключены встроенные обновления KittyTune: форк не скачивает чужие установщики (`core/Brand.kt`).
-- [ ] 1. Новый логотип и полный набор иконок (`.ico`, `.icns`, `.png`, `kittytune.svg`, варианты иконок, иконка в трее) — сейчас стоят иконки апстрима.
+- [x] 1. Новый логотип PurrWave (кот-волна): `kittytune.ico` (16–256 px), `kittytune.icns`, `kittytune.png`, `kittytune_linux.png`, `kittytune.svg`, `variants/default.png`, монохромный `drawable/purrwave_mark.svg` для шер-карточек и годового обзора; остальные альтернативные иконки-варианты — от апстрима.
 - [ ] 2. Переименовать Kotlin-пакет `com.alananasss.kittytune` → `com.purrwave.desktop` и нативные библиотеки (`libkittytune_*`), чтобы полностью отвязаться от пространства имён апстрима.
 - [x] 3. GitHub-репозиторий форка создан — [mpOO00/PurrWave](https://github.com/mpOO00/PurrWave); ссылки в README и «О программе» переведены на него; отдельный сайт — в планах.
 - [x] 4. Канал обновлений привязан к `mpOO00/PurrWave` (`Brand.UPDATE_REPO`); осталось опубликовать релиз с установщиком/ZIP.

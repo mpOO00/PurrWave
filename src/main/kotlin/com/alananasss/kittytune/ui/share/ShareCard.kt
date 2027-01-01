@@ -156,7 +156,7 @@ fun ShareCard(
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Image(
-                painter = appPainterResource("drawable/ic_kittytune_logo.xml"),
+                painter = appPainterResource("icons/kittytune.svg"),
                 contentDescription = null,
                 modifier = Modifier.size(18.dp),
             )
