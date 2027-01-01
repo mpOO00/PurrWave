@@ -12,7 +12,7 @@ plugins {
     kotlin("plugin.serialization") version "2.5.0"
     id("org.jetbrains.compose") version "1.13.0"
     id("org.jetbrains.kotlin.plugin.compose") version "2.5.0"
-    id("dev.nucleusframework") version "3.0.9"
+    id("dev.nucleusframework") version "3.0.12"
 }
 
 group = "com.alananasss"
