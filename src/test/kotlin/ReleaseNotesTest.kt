@@ -27,7 +27,9 @@ class ReleaseNotesTest {
     /** 2.0.0 and older show every line as text, with links as [label](url): nothing else may be in there. */
     @Test
     fun `the notes of 2_1 read well in the versions that update to it`() {
-        val shown = File(".github/release-notes/v2.1.0.md").readText().replace(Regex("""\[(.*?)]\((https?://[^\s)]+)\)"""), "$1")
+        val shown = File(".github/release-notes/v2.1.0.md").readText()
+            .replace("\r\n", "\n")
+            .replace(Regex("""\[(.*?)]\((https?://[^\s)]+)\)"""), "$1")
         assertTrue(shown.startsWith("## KittyTune 2.1 is here!\n"), shown.take(80))
         assertFalse(Regex("""</?[a-z]|]\(|!\[""").containsMatchIn(shown), "markup would show as text")
     }

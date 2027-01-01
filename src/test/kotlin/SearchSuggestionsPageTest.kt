@@ -73,11 +73,17 @@ class SearchSuggestionsPageTest {
                 var time = 0L
                 suspend fun advance(frames: Int = 28) = repeat(frames) { time += 17_000_000L; scene.render(time).close(); delay(8) }
                 fun nodes() = scene.semanticsOwners.flatMap { it.rootSemanticsNode.flatten() }
+                fun labels(node: SemanticsNode) = node.flatten().flatMap { item ->
+                    item.config.getOrNull(SemanticsProperties.Text).orEmpty().map { it.text }
+                }
                 fun card() = nodes().firstOrNull { n ->
-                    n.config.getOrNull(SemanticsActions.OnClick) != null && n.config.getOrNull(SemanticsProperties.Text)?.map { it.text } == listOf("Zorblax Trio", str("search_kind_artist"))
+                    n.config.getOrNull(SemanticsActions.OnClick) != null &&
+                        labels(n).containsAll(listOf(artist.username, str("search_kind_artist")))
                 }
                 advance()
-                val field = nodes().first { it.config.getOrNull(SemanticsActions.SetText) != null }
+                val field = nodes().first {
+                    it.config.getOrNull(SemanticsActions.SetText) != null && str("search_hint") in labels(it)
+                }
                 field.config[SemanticsActions.RequestFocus].action!!()
                 advance(5)
                 field.config[SemanticsActions.SetText].action!!(AnnotatedString("zorb"))
