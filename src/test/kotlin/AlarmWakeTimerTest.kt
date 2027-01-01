@@ -70,9 +70,9 @@ class AlarmWakeTimerTest {
     fun macOnlyReplacesItsOwnWakeUps() {
         val script = AlarmWakeTimer.macPermission(old = listOf(at - 86_400_000), new = listOf(at, at + 86_400_000), zone)
         assertEquals(
-            "do shell script \"/usr/bin/pmset schedule cancel wake '12/25/26 06:59:00' KittyTune; " +
-                "/usr/bin/pmset schedule wake '12/26/26 06:59:00' KittyTune; " +
-                "/usr/bin/pmset schedule wake '12/27/26 06:59:00' KittyTune\" with administrator privileges",
+            "do shell script \"/usr/bin/pmset schedule cancel wake '12/25/26 06:59:00' PurrWave; " +
+                "/usr/bin/pmset schedule wake '12/26/26 06:59:00' PurrWave; " +
+                "/usr/bin/pmset schedule wake '12/27/26 06:59:00' PurrWave\" with administrator privileges",
             script,
         )
     }
