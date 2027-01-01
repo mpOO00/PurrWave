@@ -30,6 +30,12 @@ Run repository commands from the repository root unless a guide says otherwise.
 
 ## Development
 
+- [PurrWave architecture](ARCHITECTURE.md)
+- [PurrWave build and test commands](BUILDING.md)
+- [Themes and adaptive layouts](THEMING.md)
+- [Adding images](IMAGES.md)
+- [PurrWave visual audit](development/purrwave-visual-audit.md)
+
 - [Native build tooling](../native/README.md)
 - [Release 1.9 / 2.0 notes](RELEASE-1.9-2.0.md)
 - [Windows icon and shell integration work notes](development/windows-icons.md)
