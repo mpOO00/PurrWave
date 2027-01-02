@@ -1208,8 +1208,9 @@
     <string name="btn_retry">Thử lại</string>
     <string name="recognition_track_not_found">Không tìm thấy bài hát</string>
     <!-- About Screen Redesign -->
-    <string name="about_kofi_title">Ủng hộ PurrWave</string>
-    <string name="about_kofi_desc">Dự án này hoàn toàn miễn phí và có mã nguồn mở. Nếu bạn yêu thích sản phẩm, hãy cân nhắc ủng hộ sự phát triển bằng cách mời tôi một ly cà phê trên Ko-fi!</string>
+    <string name="about_kofi_title">Ủng hộ KittyTune Desktop</string>
+    <string name="about_upstream">Dự án gốc</string>
+    <string name="about_kofi_desc">Bạn có thể ủng hộ alananasss, tác giả KittyTune Desktop, trên Ko-fi.</string>
     <string name="about_kofi_btn">Ko-fi</string>
     <string name="about_website_group">PurrWave mọi nơi</string>
     <string name="about_website_title">Trang web</string>
@@ -3546,6 +3547,7 @@
     <string name="together_start_live">Bắt đầu phiên trực tiếp</string>
     <string name="together_stop_live">Dừng phiên trực tiếp</string>
     <string name="together_share_link">Chia sẻ liên kết</string>
+    <string name="together_copy_app_link">Sao chép liên kết PurrWave</string>
     <string name="together_copy_link">Sao chép liên kết</string>
     <string name="together_link_copied">Đã sao chép liên kết mời</string>
     <string name="together_share_message">Nghe nhạc trực tiếp cùng mình trên PurrWave! 🎧\n%1$s\nMã: %2$s</string>

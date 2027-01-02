@@ -27,8 +27,9 @@
     <string name="about_github">Source Code (GitHub)</string>
     <string name="about_help_group">Help &amp; Open Source</string>
     <string name="about_kofi_btn">Ko-fi</string>
-    <string name="about_kofi_desc">This project is entirely free and open-source. If you enjoy my work, please consider supporting its development by buying me a coffee on Ko-fi!</string>
-    <string name="about_kofi_title">Support PurrWave</string>
+    <string name="about_kofi_desc">Ko-fi supports alananasss, the author of KittyTune Desktop.</string>
+    <string name="about_kofi_title">Support KittyTune Desktop</string>
+    <string name="about_upstream">Upstream project</string>
     <string name="about_role_dev">Creator &amp; Lead Developer</string>
     <string name="about_role_dev_desc">App architecture, features &amp; UI design</string>
     <string name="about_role_translation_ru">Russian Translation</string>
@@ -3473,6 +3474,7 @@
     <string name="together_start_live">Start live session</string>
     <string name="together_stop_live">Stop live session</string>
     <string name="together_share_link">Share link</string>
+    <string name="together_copy_app_link">Copy PurrWave link</string>
     <string name="together_copy_link">Copy link</string>
     <string name="together_link_copied">Invite link copied</string>
     <string name="together_share_message">Listen along live with me on PurrWave! 🎧\n%1$s\nCode: %2$s</string>

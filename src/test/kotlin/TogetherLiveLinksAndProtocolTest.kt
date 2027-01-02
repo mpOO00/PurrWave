@@ -67,7 +67,10 @@ class TogetherLiveLinksAndProtocolTest {
         assertEquals(code, TogetherLinks.extractCodeFromUri("https://kittytune-invite.kt-net.workers.dev/?together=ABCD-EFGH"))
         assertNull(TogetherLinks.extractCodeFromUri("https://kittytune.pages.dev/ABCD-EFGH-extra"))
         val appLink = TogetherLinks.appDeepLink(code)
-        assertEquals("kittytune://together/ABCD-EFGH", appLink)
+        assertEquals("purrwave://together/ABCD-EFGH", appLink)
+        assertEquals("ABCDEFGH", TogetherLinks.extractCodeFromUri("kittytune://together/ABCD-EFGH"))
+        assertTrue(TogetherLinks.isCustomSchemeUri("kittytune://together/ABCD-EFGH"))
+        assertEquals(appLink, TogetherLinks.formatCodeInput(appLink))
         assertEquals(code, TogetherLinks.extractCodeFromUri(appLink))
         assertEquals(code, TogetherLinks.extractCodeFromUri("$appLink?join=1"))
         assertTrue(TogetherLinks.isCustomSchemeUri(appLink))
@@ -361,7 +364,7 @@ class TogetherLiveLinksAndProtocolTest {
             hidden = false,
         )
         assertTrue(desktopContent.contains("Exec=/opt/kitty-tune/bin/KittyTune %U"))
-        assertTrue(desktopContent.contains("x-scheme-handler/kittytune;"))
+        assertTrue(desktopContent.contains("x-scheme-handler/purrwave;"))
     }
 
     @Test

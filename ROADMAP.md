@@ -102,7 +102,7 @@ $env:Path="C:\Users\User\.jdks\py-embed-3.12;C:\Users\User\.jdks\winlibs\mingw64
 - [ ] 2. Переименовать Kotlin-пакет `com.alananasss.kittytune` → `com.purrwave.desktop` и нативные библиотеки (`libkittytune_*`), чтобы полностью отвязаться от пространства имён апстрима.
 - [x] 3. GitHub-репозиторий форка создан — [mpOO00/PurrWave](https://github.com/mpOO00/PurrWave); ссылки в README и «О программе» переведены на него; отдельный сайт — в планах.
 - [x] 4. Канал обновлений привязан к `mpOO00/PurrWave` (`Brand.UPDATE_REPO`); осталось опубликовать релиз с установщиком/ZIP.
-- [ ] 5. Свой deep-link `purrwave://` для Together/Connect (сейчас оставлен `kittytune://` ради совместимости с приглашениями апстрима).
+- [ ] 5. Свой deep-link `purrwave://` для Together/Connect. Ссылки Together готовы, интеграция Connect остаётся открытой.
 - [ ] 6. Заменить остатки внутренних имён апстрима: шрифт «KittyTune Flex», маркеры частей плейлистов `↳ KittyTune · part`, ключи WSL/DRM.
 - [ ] 7. Собственные сборки: портативный ZIP, MSI, `.deb`, `.rpm`, AppImage и подпись кода (Authenticode) для Windows. (Портативный ZIP уже собирается; остальное впереди.)
 

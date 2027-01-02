@@ -21,7 +21,8 @@ object TogetherLinks {
 
     /** The short address that serves the personalized invite preview. */
     const val INVITE_BASE_URL = "https://kittytune.pages.dev/"
-    const val APP_SCHEME = "kittytune"
+    const val APP_SCHEME = "purrwave"
+    private const val LEGACY_APP_SCHEME = "kittytune"
     const val APP_HOST_TOGETHER = "together"
 
     private val SHORT_INVITE_REGEX = Regex(
@@ -33,7 +34,7 @@ object TogetherLinks {
         RegexOption.IGNORE_CASE
     )
     private val DIRECT_LINK_REGEX = Regex(
-        """(?:(?:kittytune|sc)://(?:together|listen)(?:/|\?(?:code|together)=)|kittytune-website/(?:together|listen)(?:/|\?(?:code|together)=))([A-Za-z0-9-]{8,12})""",
+        """(?:(?:$APP_SCHEME|$LEGACY_APP_SCHEME|sc)://(?:together|listen)(?:/|\?(?:code|together)=)|kittytune-website/(?:together|listen)(?:/|\?(?:code|together)=))([A-Za-z0-9-]{8,12})""",
         RegexOption.IGNORE_CASE
     )
     private val LABELED_CODE_REGEX = Regex(
@@ -59,6 +60,7 @@ object TogetherLinks {
         if (raw.isNullOrBlank()) return false
         val trimmed = raw.trim()
         return trimmed.startsWith("$APP_SCHEME://", ignoreCase = true) ||
+            trimmed.startsWith("$LEGACY_APP_SCHEME://", ignoreCase = true) ||
             trimmed.startsWith("sc://together", ignoreCase = true) ||
             trimmed.startsWith("sc://listen", ignoreCase = true)
     }
@@ -74,7 +76,7 @@ object TogetherLinks {
         val trimmed = raw.trimStart()
         if (trimmed.startsWith("https", ignoreCase = true) ||
             trimmed.startsWith("http", ignoreCase = true) ||
-            trimmed.startsWith("kittytune://", ignoreCase = true)
+            isCustomSchemeUri(trimmed)
         ) {
             return raw.trim()
         }
@@ -146,6 +148,13 @@ object TogetherLinks {
         val url = inviteUrl(code)
         runCatching {
             com.alananasss.kittytune.core.AppClipboard.set(StringSelection(url))
+            Toaster.show(str("together_link_copied"))
+        }
+    }
+
+    fun copyAppLink(code: String) {
+        runCatching {
+            com.alananasss.kittytune.core.AppClipboard.set(StringSelection(appDeepLink(code)))
             Toaster.show(str("together_link_copied"))
         }
     }

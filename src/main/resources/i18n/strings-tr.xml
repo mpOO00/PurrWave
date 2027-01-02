@@ -27,8 +27,9 @@
     <string name="about_github">Kaynak Kodu (GitHub)</string>
     <string name="about_help_group">Yardım ve Açık Kaynak</string>
     <string name="about_kofi_btn">Ko-fi</string>
-    <string name="about_kofi_desc">Bu proje tamamen ücretsiz ve açık kaynaklıdır. Çalışmalarımı beğeniyorsan, Ko-fi üzerinden bana bir kahve ısmarlayarak geliştirmeyi desteklemeyi düşünebilirsin!</string>
-    <string name="about_kofi_title">PurrWave\'u Destekle</string>
+    <string name="about_kofi_desc">Ko-fi üzerinden KittyTune Desktop’ın yazarı alananasss’ı destekleyebilirsiniz.</string>
+    <string name="about_kofi_title">KittyTune Desktop’ı destekle</string>
+    <string name="about_upstream">Kaynak proje</string>
     <string name="about_role_dev">Yaratıcı ve Baş Geliştirici</string>
     <string name="about_role_dev_desc">Uygulama mimarisi, özellikler ve arayüz tasarımı</string>
     <string name="about_role_translation_ru">Rusça Çeviri</string>
@@ -3466,6 +3467,7 @@
     <string name="together_start_live">Canlı oturumu başlat</string>
     <string name="together_stop_live">Canlı oturumu durdur</string>
     <string name="together_share_link">Bağlantıyı paylaş</string>
+    <string name="together_copy_app_link">PurrWave bağlantısını kopyala</string>
     <string name="together_copy_link">Bağlantıyı kopyala</string>
     <string name="together_link_copied">Davet bağlantısı kopyalandı</string>
     <string name="together_share_message">PurrWave üzerinde benimle canlı müzik dinle! 🎧\n%1$s\nKod: %2$s</string>

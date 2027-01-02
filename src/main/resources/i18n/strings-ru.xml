@@ -27,8 +27,9 @@
     <string name="about_github">Исходный код (GitHub)</string>
     <string name="about_help_group">Помощь и открытый код</string>
     <string name="about_kofi_btn">Ko-fi</string>
-    <string name="about_kofi_desc">Этот проект совершенно бесплатный и имеет открытый исходный код. Если вам понравится моя работа, пожалуйста, поддержите его развитие, купив мне кофе на Ko-fi!</string>
-    <string name="about_kofi_title">Поддержка PurrWave</string>
+    <string name="about_kofi_desc">На Ko-fi можно поддержать alananasss, автора KittyTune Desktop.</string>
+    <string name="about_kofi_title">Поддержать KittyTune Desktop</string>
+    <string name="about_upstream">Исходный проект</string>
     <string name="about_role_dev">Создатель &amp; Главный разработчик</string>
     <string name="about_role_dev_desc">Архитектура приложения, функции и UI дизайн</string>
     <string name="about_role_translation_ru">Русский перевод</string>
@@ -3495,6 +3496,7 @@
     <string name="together_start_live">Начать прямой эфир</string>
     <string name="together_stop_live">Остановить эфир</string>
     <string name="together_share_link">Поделиться ссылкой</string>
+    <string name="together_copy_app_link">Копировать ссылку PurrWave</string>
     <string name="together_copy_link">Скопировать ссылку</string>
     <string name="together_link_copied">Ссылка скопирована</string>
     <string name="together_share_message">Слушай музыку со мной в прямом эфире в PurrWave! 🎧\n%1$s\nКод: %2$s</string>

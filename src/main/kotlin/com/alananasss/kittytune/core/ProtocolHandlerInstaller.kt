@@ -11,8 +11,7 @@ import java.util.concurrent.TimeUnit
 import kotlin.concurrent.thread
 
 /**
- * Registers the `kittytune://` custom URL protocol for the current user so clicking
- * "Open KittyTune" on the Live Listen Along web invite page launches or wakes KittyTune Desktop
+ * Registers the `purrwave://` URL protocol so PurrWave invitations launch or wake PurrWave
  * on Windows, Linux, and macOS without requiring administrator privileges.
  */
 object ProtocolHandlerInstaller {

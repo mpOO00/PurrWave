@@ -27,8 +27,9 @@
     <string name="about_github">Forráskód (GitHub)</string>
     <string name="about_help_group">Súgó és Nyílt forráskód</string>
     <string name="about_kofi_btn">Ko-fi</string>
-    <string name="about_kofi_desc">Ez a projekt teljesen ingyenes és nyílt forráskódú. Ha tetszik a munkám, kérlek fontold meg a fejlesztés támogatását egy kávé meghívásával a Ko-fi-n!</string>
-    <string name="about_kofi_title">PurrWave támogatása</string>
+    <string name="about_kofi_desc">A Ko-fi oldalon támogathatod alananasss-t, a KittyTune Desktop szerzőjét.</string>
+    <string name="about_kofi_title">A KittyTune Desktop támogatása</string>
+    <string name="about_upstream">Eredeti projekt</string>
     <string name="about_role_dev">Készítő &amp; Fő fejlesztő</string>
     <string name="about_role_dev_desc">Alkalmazás-architektúra, funkciók és UI design</string>
     <string name="about_role_translation_ru">Orosz fordítás</string>
@@ -3464,6 +3465,7 @@
     <string name="together_start_live">Élő munkamenet indítása</string>
     <string name="together_stop_live">Élő munkamenet leállítása</string>
     <string name="together_share_link">Link megosztása</string>
+    <string name="together_copy_app_link">PurrWave-hivatkozás másolása</string>
     <string name="together_copy_link">Link másolása</string>
     <string name="together_link_copied">Meghívólink másolva</string>
     <string name="together_share_message">Hallgasd velem élőben a zenét a PurrWave-on! 🎧\n%1$s\nKód: %2$s</string>

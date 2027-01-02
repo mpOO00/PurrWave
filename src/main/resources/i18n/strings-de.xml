@@ -1339,8 +1339,9 @@
     <string name="btn_retry">Erneut versuchen</string>
     <string name="recognition_track_not_found">Titel nicht gefunden</string>
     <!-- About Screen Redesign -->
-    <string name="about_kofi_title">PurrWave unterstützen</string>
-    <string name="about_kofi_desc">Dieses Projekt ist vollständig kostenlos und quelloffen. Wenn dir meine Arbeit gefällt, unterstütze ihre Entwicklung gerne mit einem Kaffee auf Ko-fi!</string>
+    <string name="about_kofi_title">KittyTune Desktop unterstützen</string>
+    <string name="about_upstream">Ursprungsprojekt</string>
+    <string name="about_kofi_desc">Auf Ko-fi kannst du alananasss, den Autor von KittyTune Desktop, unterstützen.</string>
     <string name="about_kofi_btn">Ko-fi</string>
     <string name="about_website_group">PurrWave überall</string>
     <string name="about_website_title">Webseite</string>
@@ -3695,6 +3696,7 @@
     <string name="together_start_live">Live-Sitzung starten</string>
     <string name="together_stop_live">Live-Sitzung beenden</string>
     <string name="together_share_link">Link teilen</string>
+    <string name="together_copy_app_link">PurrWave-Link kopieren</string>
     <string name="together_copy_link">Link kopieren</string>
     <string name="together_link_copied">Einladungslink kopiert</string>
     <string name="together_share_message">Hör live bei mir auf PurrWave mit! 🎧\n%1$s\nCode: %2$s</string>

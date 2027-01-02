@@ -29,6 +29,7 @@ import com.alananasss.kittytune.core.str
 import com.alananasss.kittytune.data.local.PlayerPreferences
 import com.alananasss.kittytune.data.UpdateManager
 import com.alananasss.kittytune.data.UpdateStatus
+import com.alananasss.kittytune.core.Brand
 import com.alananasss.kittytune.ui.common.SettingsGroup
 import com.alananasss.kittytune.ui.common.SettingsItem
 import kotlinx.coroutines.launch
@@ -226,8 +227,9 @@ fun AboutDialog(
                                 SettingsItem(
                                     shape = shape,
                                     icon = Icons.Rounded.Language,
-                                    title = str("about_website_title"),
-                                    onClick = { uriHandler.openUri("https://alan7383.github.io/kittytune-website/") }
+                                    title = str("about_upstream"),
+                                    subtitle = "${Brand.UPSTREAM_NAME} Desktop · ${Brand.UPSTREAM_AUTHOR}",
+                                    onClick = { uriHandler.openUri(Brand.UPSTREAM_URL) }
                                 )
                             },
                             { shape ->
@@ -236,7 +238,7 @@ fun AboutDialog(
                                     icon = Icons.Rounded.Download,
                                     title = str("about_downloads_title"),
                                     subtitle = str("about_downloads_desc"),
-                                    onClick = { uriHandler.openUri("https://alan7383.github.io/kittytune-website/download") }
+                                    onClick = { uriHandler.openUri(Brand.releasesUrl) }
                                 )
                             }
                         )

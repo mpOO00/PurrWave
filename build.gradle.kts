@@ -371,7 +371,7 @@ nucleus {
                         </dict>
                         <dict>
                             <key>CFBundleURLName</key><string>PurrWave Live Session</string>
-                            <key>CFBundleURLSchemes</key><array><string>kittytune</string></array>
+                            <key>CFBundleURLSchemes</key><array><string>purrwave</string></array>
                             <key>CFBundleTypeRole</key><string>Viewer</string>
                         </dict>
                         </array>

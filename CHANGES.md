@@ -11,5 +11,6 @@ introduced in the fork after the upstream snapshot at `ee0d95f4`.
 - Added editable keyboard shortcuts, adjustable interface density, and a lyrics-only
   mini-player layout.
 - Updated screen transitions, card interactions, and empty states.
+- Added PurrWave app links for Together and a link to the upstream project in About.
 
 See [NOTICE](NOTICE) for upstream attribution and [LICENSE](LICENSE) for GPL-3.0.

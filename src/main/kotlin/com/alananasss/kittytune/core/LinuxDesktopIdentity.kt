@@ -50,7 +50,7 @@ internal object LinuxDesktopIdentity {
         set("Categories", (categories + listOf("AudioVideo", "Audio", "Music", "Player"))
             .filter { it.isNotBlank() }.distinct().joinToString(";", postfix = ";"))
         val mimeTypes = get("MimeType")?.let { lines[it].substringAfter('=').split(';') }.orEmpty()
-        set("MimeType", (mimeTypes + listOf("x-scheme-handler/kittytune"))
+        set("MimeType", (mimeTypes + listOf("x-scheme-handler/purrwave"))
             .filter { it.isNotBlank() }.distinct().joinToString(";", postfix = ";"))
         set("Icon", "$APP_ID-$variant")
         set("StartupWMClass", APP_ID)
