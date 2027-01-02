@@ -10,7 +10,7 @@ import java.io.PrintWriter
  */
 object StateTrace {
     fun installIfRequested() {
-        val path = System.getenv("KITTYTUNE_TRACE_STATE") ?: System.getProperty("kittytune.traceState") ?: return
+        val path = purrwaveEnv("TRACE_STATE") ?: System.getProperty("purrwave.traceState") ?: System.getProperty("kittytune.traceState") ?: return
         val out = PrintWriter(File(path).bufferedWriter(), true)
         val t0 = System.nanoTime()
         fun ts() = "%8.3f".format((System.nanoTime() - t0) / 1e9)

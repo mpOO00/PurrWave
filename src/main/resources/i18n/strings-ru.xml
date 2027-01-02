@@ -5315,4 +5315,14 @@
     <string name="mini_player_style_desc">Форма мини-плеера</string>
     <string name="mini_player_style_standard">Карточка</string>
     <string name="mini_player_style_lyrics_card">Только текст песни</string>
+    <string name="command_palette_hint">Введите раздел или действие…</string>
+    <string name="command_palette_empty">Ничего не найдено</string>
+    <string name="command_palette_section_navigation">Разделы</string>
+    <string name="command_palette_section_actions">Действия плеера</string>
+    <string name="command_palette_footer">↑↓ — выбор · Enter — выполнить · Esc — закрыть</string>
+    <string name="whats_new_310_palette">Командная палитра: Ctrl+K открывает любой раздел и действия плеера прямо с клавиатуры.</string>
+    <string name="whats_new_310_shortcuts">Редактор горячих клавиш с обменом клавиш, плотность интерфейса (компактная, обычная, просторная) и стиль мини-плеера «Только текст песни».</string>
+    <string name="whats_new_310_design">Единая шапка страниц со значком на шести экранах, общие пустые состояния, мягкие скругления и отзывчивее подсветка карточек.</string>
+    <string name="whats_new_310_links">Ссылки приглашений PurrWave для Together (purrwave://) и строка об исходном проекте в «О программе».</string>
+    <string name="whats_new_310_setup">Новый установщик PurrWave для Windows вместе с портативным ZIP; обновлены документация, бренд-гайд и релизные инструменты.</string>
 </resources>

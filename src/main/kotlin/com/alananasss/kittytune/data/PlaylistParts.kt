@@ -22,8 +22,11 @@ import kotlinx.coroutines.flow.update
  */
 object PlaylistParts {
 
-    private const val MARKER_PREFIX = "↳ KittyTune · part"
-    private val MARKER = Regex("""↳ KittyTune · part (\d+) of soundcloud:playlists:(\d+)""")
+    private const val MARKER_PREFIX = "↳ PurrWave · part"
+
+    /** Parts created by KittyTune before the fork still carry the old marker; they are read and stripped too. */
+    private const val LEGACY_MARKER_PREFIX = "↳ KittyTune · part"
+    private val MARKER = Regex("""↳ (?:PurrWave|KittyTune) · part (\d+) of soundcloud:playlists:(\d+)""")
     private val NUMBERED_TITLE = Regex("""^(.*?)\s*(?:\((\d+)\)|#\s*(\d+))\s*$""")
 
     /** A part: which head it continues, and its place, 2 for the first part. */
@@ -42,8 +45,10 @@ object PlaylistParts {
 
     /** [description] without any part line, as the user wrote it. */
     fun withoutMarker(description: String?): String =
-        description.orEmpty().lines().filterNot { it.trim().startsWith(MARKER_PREFIX) }
-            .joinToString("\n").trimEnd()
+        description.orEmpty().lines().filterNot {
+            val line = it.trim()
+            line.startsWith(MARKER_PREFIX) || line.startsWith(LEGACY_MARKER_PREFIX)
+        }.joinToString("\n").trimEnd()
 
     /** [description] with its part line set to [headId] / [index], keeping what the user wrote above it. */
     fun withMarker(description: String?, headId: Long, index: Int): String {

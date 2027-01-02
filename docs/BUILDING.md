@@ -18,7 +18,7 @@
 Укажите фактический путь к GraalVM и дайте Gradle доступ к инструментам сборки. Перед пересборкой закройте запущенный экземпляр PurrWave.
 
 ```powershell
-.\gradlew.bat -PdesktopOnly=true --no-daemon createGraalvmNativeDistributable zipWindowsPortable "-PgraalvmHome=C:\path\to\graalvm-jdk-25" --console=plain
+.\gradlew.bat -PdesktopOnly=true --no-daemon enableSegmentHeap packageGraalvmExe zipWindowsPortable "-PgraalvmHome=C:\path\to\graalvm-jdk-25" --console=plain
 ```
 
-Для версии 3.0.0 исполняемый файл находится в `build/compose/binaries/3.0.0/main/graalvm-app/PurrWave/PurrWave.exe`, архив — в `release/PurrWave-3.0.0-Windows-Portable-x64.zip`. Для смоук-проверки извлеките архив целиком, запустите EXE и проверьте, что открывается ожидаемое окно.
+`packageGraalvmExe` собирает установщик Windows (NSIS через electron-builder): готовый файл появляется в `build/compose/binaries/<версия>/main/graalvm-exe/purrwave-<версия>-win-x64.exe`, а `scripts/build-windows.ps1` копирует его в `release/PurrWave-<версия>-Setup.exe` и считает SHA-256. `zipWindowsPortable` кладёт портативный архив в `release/PurrWave-<версия>-Windows-Portable-x64.zip`. Для версии 3.1.0 исполняемый файл приложения — в `build/compose/binaries/3.1.0/main/graalvm-app/PurrWave/PurrWave.exe`. Для смоук-проверки извлеките архив целиком (или запустите Setup.exe), запустите приложение и проверьте, что открывается ожидаемое окно.

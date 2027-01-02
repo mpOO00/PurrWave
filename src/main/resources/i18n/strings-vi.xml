@@ -5342,4 +5342,14 @@
     <string name="mini_player_style_desc">Hình dạng trình phát nhỏ</string>
     <string name="mini_player_style_standard">Thẻ</string>
     <string name="mini_player_style_lyrics_card">Chỉ lời bài hát</string>
+    <string name="command_palette_hint">Nhập trang hoặc hành động…</string>
+    <string name="command_palette_empty">Không có kết quả</string>
+    <string name="command_palette_section_navigation">Trang</string>
+    <string name="command_palette_section_actions">Hành động trình phát</string>
+    <string name="command_palette_footer">↑↓ — chọn · Enter — chạy · Esc — đóng</string>
+    <string name="whats_new_310_palette">Bảng lệnh: nhấn Ctrl+K để mở bất kỳ trang nào hoặc chạy hành động trình phát bằng bàn phím.</string>
+    <string name="whats_new_310_shortcuts">Phím tắt có thể gán lại và hoán đổi, mật độ giao diện (gọn, vừa phải, thoáng) và bố cục trình phát nhỏ “Chỉ lời bài hát”.</string>
+    <string name="whats_new_310_design">Tiêu đề trang đồng nhất với huy hiệu biểu tượng trên sáu màn hình, trạng thái trống dùng chung, góc bo mềm hơn và phản hồi khi rê chuột rõ hơn.</string>
+    <string name="whats_new_310_links">Liên kết mời PurrWave cho Together (purrwave://) và dòng dự án gốc trong “Giới thiệu”.</string>
+    <string name="whats_new_310_setup">Trình cài đặt Windows mới đi kèm ZIP di động; tài liệu, hướng dẫn thương hiệu và công cụ phát hành được cập nhật.</string>
 </resources>

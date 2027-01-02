@@ -5271,4 +5271,14 @@
     <string name="mini_player_style_desc">Formato do mini player</string>
     <string name="mini_player_style_standard">Cartão</string>
     <string name="mini_player_style_lyrics_card">Só a letra</string>
+    <string name="command_palette_hint">Digite uma página ou ação…</string>
+    <string name="command_palette_empty">Nada encontrado</string>
+    <string name="command_palette_section_navigation">Páginas</string>
+    <string name="command_palette_section_actions">Ações do player</string>
+    <string name="command_palette_footer">↑↓ — escolher · Enter — executar · Esc — fechar</string>
+    <string name="whats_new_310_palette">Paleta de comandos: pressione Ctrl+K para abrir qualquer página ou executar ações do player pelo teclado.</string>
+    <string name="whats_new_310_shortcuts">Atalhos redefiníveis com troca de teclas, densidade da interface (compacta, confortável, espaçosa) e o layout do mini player “Só a letra”.</string>
+    <string name="whats_new_310_design">Cabeçalho de página único com selo de ícone em seis telas, estados vazios compartilhados, cantos mais suaves e destaque ao passar o mouse.</string>
+    <string name="whats_new_310_links">Links de convite do PurrWave para o Together (purrwave://) e linha do projeto original em “Sobre”.</string>
+    <string name="whats_new_310_setup">Novo instalador para Windows junto ao ZIP portátil; documentação, guia de marca e ferramentas de lançamento atualizados.</string>
 </resources>

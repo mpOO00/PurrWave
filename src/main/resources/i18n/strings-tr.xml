@@ -5263,4 +5263,14 @@
     <string name="mini_player_style_desc">Mini oynatıcının biçimi</string>
     <string name="mini_player_style_standard">Kart</string>
     <string name="mini_player_style_lyrics_card">Sadece şarkı sözü</string>
+    <string name="command_palette_hint">Bir sayfa veya eylem yazın…</string>
+    <string name="command_palette_empty">Eşleşme yok</string>
+    <string name="command_palette_section_navigation">Sayfalar</string>
+    <string name="command_palette_section_actions">Oynatıcı eylemleri</string>
+    <string name="command_palette_footer">↑↓ — seç · Enter — çalıştır · Esc — kapat</string>
+    <string name="whats_new_310_palette">Komut paleti: Ctrl+K ile herhangi bir sayfayı açın veya oynatıcı eylemlerini klavyeden çalıştırın.</string>
+    <string name="whats_new_310_shortcuts">Tuş değiştirme destekli yeniden atanabilir kısayollar, arayüz yoğunluğu (kompakt, rahat, geniş) ve “Sadece şarkı sözü” mini oynatıcı düzeni.</string>
+    <string name="whats_new_310_design">Altı ekranda simge rozetli tek tip sayfa başlığı, ortak boş durumlar, daha yumuşak köşeler ve daha belirgin fareyle üzerine gelme geri bildirimi.</string>
+    <string name="whats_new_310_links">Together için PurrWave davet bağlantıları (purrwave://) ve “Hakkında” bölümünde kaynak proje satırı.</string>
+    <string name="whats_new_310_setup">Taşınabilir ZIP’in yanında yeni Windows kurulum dosyası; belgeler, marka rehberi ve sürüm araçları yenilendi.</string>
 </resources>

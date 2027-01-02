@@ -384,7 +384,7 @@ object KaraokeManager {
      * Extracts and returns the native demucs executable bundled with KittyTune.
      */
     fun getNativeDemucsBinary(): File? {
-        System.getenv("KITTYTUNE_DEMUCS")?.takeIf { it.isNotBlank() }?.let {
+        com.alananasss.kittytune.core.purrwaveEnv("DEMUCS")?.takeIf { it.isNotBlank() }?.let {
             return configuredDemucsBinary(it)
         }
         val platform = nativeDemucsPlatform(System.getProperty("os.name", ""), System.getProperty("os.arch", "")) ?: return null

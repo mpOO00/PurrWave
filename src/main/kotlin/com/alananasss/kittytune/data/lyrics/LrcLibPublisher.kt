@@ -22,7 +22,7 @@ import java.security.MessageDigest
 object LrcLibPublisher {
 
     private const val BASE = "https://lrclib.net/api"
-    private const val USER_AGENT = "PurrWaveDesktop/3.0 (fork of KittyTune Desktop; https://github.com/alan7383/KittyTuneDesktop)"
+    private const val USER_AGENT = "PurrWaveDesktop/3.1 (fork of KittyTune Desktop; https://github.com/alan7383/KittyTuneDesktop)"
     private val gson = Gson()
     private val json = "application/json".toMediaType()
 

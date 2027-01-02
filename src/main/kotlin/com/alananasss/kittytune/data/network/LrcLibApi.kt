@@ -56,7 +56,7 @@ object LrcLibClient {
         ProxyManager.getOkHttpClient().newBuilder()
             .addInterceptor { chain ->
                 val request = chain.request().newBuilder()
-                    .header("User-Agent", "PurrWaveDesktop/3.0 (fork of KittyTune Desktop; https://github.com/alan7383/KittyTuneDesktop)")
+                    .header("User-Agent", "PurrWaveDesktop/3.1 (fork of KittyTune Desktop; https://github.com/alan7383/KittyTuneDesktop)")
                     .build()
                 chain.proceed(request)
             }

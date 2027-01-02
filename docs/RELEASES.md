@@ -2,6 +2,7 @@
 
 | Версия | Заметки | Сборки |
 |---|---|---|
+| 3.1.0 | [Изменения PurrWave](../CHANGES.md) | [GitHub Releases](https://github.com/mpOO00/PurrWave/releases) |
 | 3.0.0 | [Изменения PurrWave](../CHANGES.md) | [GitHub Releases](https://github.com/mpOO00/PurrWave/releases) |
 
 Локальные пакеты Windows появляются в `release/` после выполнения команд из [руководства по сборке](BUILDING.md).

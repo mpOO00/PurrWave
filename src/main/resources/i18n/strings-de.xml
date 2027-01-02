@@ -5493,4 +5493,14 @@
     <string name="mini_player_style_desc">Form des Mini-Players</string>
     <string name="mini_player_style_standard">Karte</string>
     <string name="mini_player_style_lyrics_card">Nur Songtext</string>
+    <string name="command_palette_hint">Seite oder Aktion eingeben…</string>
+    <string name="command_palette_empty">Keine Treffer</string>
+    <string name="command_palette_section_navigation">Seiten</string>
+    <string name="command_palette_section_actions">Player-Aktionen</string>
+    <string name="command_palette_footer">↑↓ — wählen · Enter — ausführen · Esc — schließen</string>
+    <string name="whats_new_310_palette">Befehlspalette: Mit Strg+K springst du zu jeder Seite oder führst Player-Aktionen per Tastatur aus.</string>
+    <string name="whats_new_310_shortcuts">Frei belegbare Tastenkürzel mit Tauschen, Oberflächendichte (kompakt, bequem, geräumig) und das Mini-Player-Layout „Nur Songtext“.</string>
+    <string name="whats_new_310_design">Einheitlicher Seitenkopf mit Symbol-Badge auf sechs Bildschirmen, gemeinsame Leerzustände, weichere Ecken und klareres Hover-Feedback.</string>
+    <string name="whats_new_310_links">PurrWave-Einladungslinks für Together (purrwave://) und die Zeile zum Ursprungsprojekt in „Über“.</string>
+    <string name="whats_new_310_setup">Neuer Windows-Setup-Installer neben dem portablen ZIP; Dokumentation, Brand-Guide und Release-Werkzeuge aktualisiert.</string>
 </resources>

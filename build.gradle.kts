@@ -16,7 +16,7 @@ plugins {
 }
 
 group = "com.alananasss"
-version = "3.0.0"
+version = "3.1.0"
 
 val desktopIsWindows = System.getProperty("os.name").startsWith("Windows", ignoreCase = true)
 val desktopIsLinux = System.getProperty("os.name").startsWith("Linux", ignoreCase = true)
@@ -263,6 +263,7 @@ nucleus {
             targetFormats(
                 TargetFormat.Dmg,
                 TargetFormat.Msi,
+                TargetFormat.Exe,
                 TargetFormat.Deb,
                 TargetFormat.Rpm,
                 TargetFormat.AppImage

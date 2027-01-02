@@ -116,7 +116,7 @@ object NativeRuntime {
      */
     fun startHeapWatch() {
         if (!isNativeImage) return
-        val thresholdMb = System.getenv("KITTYTUNE_HEAP_DUMP_MB")?.toLongOrNull() ?: HEAP_WATCH_DEFAULT_MB
+        val thresholdMb = purrwaveEnv("HEAP_DUMP_MB")?.toLongOrNull() ?: HEAP_WATCH_DEFAULT_MB
         Thread({
             runCatching {
                 val cutoff = System.currentTimeMillis() - 14L * 24 * 60 * 60 * 1000

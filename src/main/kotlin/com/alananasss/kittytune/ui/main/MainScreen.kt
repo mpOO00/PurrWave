@@ -450,6 +450,7 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
     }
 
     var showShortcutsDialog by remember { mutableStateOf(false) }
+    var showCommandPalette by remember { mutableStateOf(false) }
     var showWhatsNew by remember { mutableStateOf(WhatsNew.pending) }
     // The shortcut editor writes bindings to prefs; the key handler reads the latest map through this state.
     val shortcutPrefsTick by com.alananasss.kittytune.core.Prefs.flow.collectAsState()
@@ -487,6 +488,12 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
                 val isAlt = event.isAltPressed
                 val isMeta = event.isMetaPressed
                 val noModifiers = !isShift && !isCtrl && !isAlt && !isMeta
+
+                // Ctrl+K opens (or closes) the command palette: pages and player actions from the keyboard.
+                if (isCtrl && !isAlt && !isMeta && event.key == Key.K) {
+                    showCommandPalette = !showCommandPalette
+                    return@collect
+                }
 
                 if (noModifiers && event.key == Key.Escape) {
                     if (playerViewModel.showEqualizerScreen) {
@@ -2122,6 +2129,33 @@ private fun MainAccountScreen(playerViewModel: PlayerViewModel) {
         com.alananasss.kittytune.ui.player.QueueHistoryDialog(
             viewModel = playerViewModel,
             onDismiss = { playerViewModel.showQueueHistoryDialog = false }
+        )
+    }
+
+    if (showCommandPalette) {
+        CommandPaletteDialog(
+            commands = buildPaletteCommands(
+                bindings = shortcutBindingsState.value,
+                onNavigate = { route -> navController.navigate(route) { launchSingleTop = true } },
+                onSearch = {
+                    navController.navigate("home") { launchSingleTop = true }
+                    homeViewModel.activateSearch()
+                },
+                onPlayPause = { playerViewModel.togglePlayPause() },
+                onNext = { playerViewModel.playNext() },
+                onPrevious = { playerViewModel.smartPrevious() },
+                onShuffle = { playerViewModel.toggleShuffle() },
+                onRepeat = { playerViewModel.toggleRepeatMode() },
+                onLike = { playerViewModel.toggleLike() },
+                onMute = { playerViewModel.toggleMute() },
+                onVolumeUp = { playerViewModel.volumeUp() },
+                onVolumeDown = { playerViewModel.volumeDown() },
+                onShowShortcuts = {
+                    showCommandPalette = false
+                    showShortcutsDialog = true
+                },
+            ),
+            onDismiss = { showCommandPalette = false },
         )
     }
 

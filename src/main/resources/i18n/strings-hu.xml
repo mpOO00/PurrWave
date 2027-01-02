@@ -5261,4 +5261,14 @@
     <string name="mini_player_style_desc">A mini lejátszó formája</string>
     <string name="mini_player_style_standard">Kártya</string>
     <string name="mini_player_style_lyrics_card">Csak a dalszöveg</string>
+    <string name="command_palette_hint">Írj be egy oldalt vagy műveletet…</string>
+    <string name="command_palette_empty">Nincs találat</string>
+    <string name="command_palette_section_navigation">Oldalak</string>
+    <string name="command_palette_section_actions">Lejátszó műveletek</string>
+    <string name="command_palette_footer">↑↓ — választás · Enter — futtatás · Esc — bezárás</string>
+    <string name="whats_new_310_palette">Parancspaletta: a Ctrl+K bármely oldalra elvisz, vagy lejátszó műveletet indít a billentyűzetről.</string>
+    <string name="whats_new_310_shortcuts">Átírható gyorsbillentyűk cserével, felület sűrűsége (kompakt, kényelmes, tágas) és a mini lejátszó „Csak a dalszöveg” elrendezése.</string>
+    <string name="whats_new_310_design">Egységes oldalfejléc ikon-jelvénnyel hat képernyőn, közös üres állapotok, lágyabb sarkok és kifejezőbb lebegési visszajelzés.</string>
+    <string name="whats_new_310_links">PurrWave meghívó linkek a Togetherhöz (purrwave://) és az eredeti projekt sora a „Névjegy“ben.</string>
+    <string name="whats_new_310_setup">Új Windows-telepítő a hordozható ZIP mellett; frissített dokumentáció, arculati útmutató és kiadási eszközök.</string>
 </resources>

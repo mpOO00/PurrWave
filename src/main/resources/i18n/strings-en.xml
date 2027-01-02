@@ -5271,4 +5271,14 @@
     <string name="mini_player_style_desc">Shape of the mini player</string>
     <string name="mini_player_style_standard">Card</string>
     <string name="mini_player_style_lyrics_card">Lyrics text only</string>
+    <string name="command_palette_hint">Type a page or action…</string>
+    <string name="command_palette_empty">Nothing matches</string>
+    <string name="command_palette_section_navigation">Pages</string>
+    <string name="command_palette_section_actions">Player actions</string>
+    <string name="command_palette_footer">↑↓ — choose · Enter — run · Esc — close</string>
+    <string name="whats_new_310_palette">Command palette: press Ctrl+K to jump to any page or run player actions from the keyboard.</string>
+    <string name="whats_new_310_shortcuts">Rebindable hotkeys with key swapping, interface density (compact, comfortable, spacious) and the lyrics-only mini player layout.</string>
+    <string name="whats_new_310_design">One consistent page header with an icon badge on six screens, shared empty states, softer corners and richer hover feedback.</string>
+    <string name="whats_new_310_links">PurrWave app links for Together (purrwave://) and the upstream project row in About.</string>
+    <string name="whats_new_310_setup">New Windows Setup installer next to the portable ZIP; documentation, brand guide and release tooling refreshed.</string>
 </resources>

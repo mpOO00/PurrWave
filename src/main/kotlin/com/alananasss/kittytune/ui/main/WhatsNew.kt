@@ -13,7 +13,7 @@ import com.alananasss.kittytune.core.Prefs
  */
 object WhatsNew {
     /** Bump when the card's list of changes changes. */
-    const val CARD_ID = "3.0.0+2"
+    const val CARD_ID = "3.1.0+1"
 
     const val SEEN_CARD_KEY = "whats_new_seen_card"
     private const val LAST_RUN_KEY = "whats_new_last_run"

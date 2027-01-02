@@ -1,5 +1,15 @@
 # PurrWave changes
 
+## 3.1.0
+
+- Added the Ctrl+K command palette with pages and player actions, including shortcut hints that follow rebinding.
+- Unified page headers with icon badges on charts, releases, tags, history, library and explorer screens; shared empty states across pages.
+- Added a Windows Setup installer (NSIS via `packageGraalvmExe`) next to the portable ZIP; `scripts/build-windows.ps1` builds both.
+- Replaced remaining upstream markers and environment variables (`↳ PurrWave · part`, `PURRWAVE_*` with `KITTYTUNE_*` fallbacks) and bumped the LrcLib user agent.
+- Updated the “What’s new” card for 3.1.0.
+
+## 3.0.0
+
 PurrWave 3.0.0 is a fork of KittyTune Desktop. The following changes were
 introduced in the fork after the upstream snapshot at `ee0d95f4`.
 

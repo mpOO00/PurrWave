@@ -14,7 +14,11 @@ class PlaylistPartsTest {
         assertEquals("Late night stuff\nvol. 2", PlaylistParts.withoutMarker(desc))
         // Setting it again replaces the line instead of adding a second one.
         val moved = PlaylistParts.withMarker(desc, headId = 123L, index = 3)
-        assertEquals(1, moved.lines().count { it.contains("KittyTune · part") })
+        assertEquals(1, moved.lines().count { it.contains("PurrWave · part") })
+        // Parts written by KittyTune before the rename are still recognised and cleaned up.
+        val legacy = "Late night stuff\n\n↳ KittyTune · part 2 of soundcloud:playlists:123"
+        assertEquals(PlaylistParts.PartRef(123L, 2), PlaylistParts.parse(legacy))
+        assertEquals("Late night stuff", PlaylistParts.withoutMarker(legacy))
         assertEquals(PlaylistParts.PartRef(123L, 3), PlaylistParts.parse(moved))
         assertEquals(PlaylistParts.marker(9L, 2), PlaylistParts.withMarker("", 9L, 2))
     }

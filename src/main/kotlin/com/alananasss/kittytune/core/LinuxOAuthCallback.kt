@@ -3,7 +3,7 @@ package com.alananasss.kittytune.core
 internal fun linuxOAuthCallbackScript(
     port: Int,
     parameters: List<String>,
-    curlExecutable: String = System.getenv("KITTYTUNE_CURL") ?: "curl"
+    curlExecutable: String = purrwaveEnv("CURL") ?: "curl"
 ): String {
     require(port in 1..65535)
     require(parameters.isNotEmpty() && parameters.all { it.matches(Regex("[a-zA-Z0-9_]+")) })

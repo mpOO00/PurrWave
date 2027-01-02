@@ -87,11 +87,11 @@ fun WhatsNewDialog(onDismiss: () -> Unit) {
                         .verticalScroll(rememberScrollState()),
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
-                    WhatsNewLine("whats_new_brand")
-                    WhatsNewLine("whats_new_import")
-                    WhatsNewLine("whats_new_eq")
-                    WhatsNewLine("whats_new_motion")
-                    WhatsNewLine("whats_new_updates")
+                    WhatsNewLine("whats_new_310_palette")
+                    WhatsNewLine("whats_new_310_shortcuts")
+                    WhatsNewLine("whats_new_310_design")
+                    WhatsNewLine("whats_new_310_links")
+                    WhatsNewLine("whats_new_310_setup")
                 }
                 Row(
                     modifier = Modifier.fillMaxWidth(),
