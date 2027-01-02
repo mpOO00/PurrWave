@@ -149,7 +149,7 @@ $env:Path="C:\Users\User\.jdks\py-embed-3.12;C:\Users\User\.jdks\winlibs\mingw64
 - [ ] 32. Починить тесты, которые ждут старых имён KittyTune (AppIconInstallerTest, DiscordPresenceTest, LinuxAppIdHelperTest, MprisServiceTest и др.).
 - [ ] 33. CI форка: GitHub Actions для Windows portable ZIP + MSI, Linux, macOS; кэш Gradle.
 - [ ] 34. Автообновление через собственные GitHub Releases с подписью.
-- [ ] 35. Актуализировать документацию: README, `docs/WINDOWS.md`, `native/README.md` под PurrWave.
+- [x] 35. Обновлены ссылки исходников и сборки в README, имена пакетов и пути профиля в `docs/WINDOWS.md`, статус нативной сборки в `native/README.md`.
 - [ ] 36. Свой CLI: `purrwave play/pause/next`, экспорт и управление плеером из терминала.
 - [ ] 37. Убрать зависимость от апстрим-сервисов (crowdin, ko-fi, сайт, вместе-сервер) или явно оформить как опциональные.
 

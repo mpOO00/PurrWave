@@ -1,41 +1,24 @@
-# Windows portable build
+# PurrWave on Windows
 
-Extract `KittyTune-<version>-Windows-Portable-x64.zip` into a writable folder and
-open `KittyTune/KittyTune.exe`. Keep `app` and `runtime` beside the executable.
-The Java runtime is included; no installer or system Java is required.
+Extract `PurrWave-<version>-Windows-Portable-x64.zip` into a writable folder and
+open `PurrWave/PurrWave.exe`. Keep the bundled files in their extracted locations.
+The native executable runs without an installer or a system Java installation.
 
-SoundCloud protected playback (`ctr-encrypted-hls` streams) uses a native in-process Widevine CDM loader.
-It loads Chrome's Linux Widevine CDM module directly on Windows without WSL,
-virtual machines, or administrator privileges. Decrypted audio samples flow
-directly into the audio engine as clear PCM, so equalizers, DSP effects,
-and offline caching work seamlessly on protected tracks.
-See [the native CDM sidecar guide](SOUNDCLOUD_CDM_SIDECAR.md).
-
-The portable package uses the normal KittyTune profile in `%APPDATA%\KittyTune`
-and cache in `%LOCALAPPDATA%\KittyTuneCache`. It does not relocate settings into
-the extracted folder. Exit an older running version from its tray menu before
-starting another version, because single-instance handling can reopen the old
-process.
-
-When building inside a Codex workspace, test the portable ZIP after extracting it
-outside the workspace (for example, in Downloads). Workspace executables can inherit
-a Windows Low integrity label and then fail to create SQLite's temporary lock file
-in the normal user profile, and the app fails at startup. ZIP extraction into a normal user directory creates files with that directory's
-normal security metadata. Do not change the workspace's sandbox ACLs to work around it.
+The portable build uses `%APPDATA%\PurrWave` for its profile and
+`%LOCALAPPDATA%\PurrWaveCache` for its cache. Exit a running PurrWave instance
+from its tray menu before launching another build so the request reaches the
+intended executable.
 
 ## Build
 
-KittyTune ships as a GraalVM native executable: there is no Java runtime in the portable app or the installer.
-Building it needs a JDK 21+ to run Gradle, the Visual Studio Build Tools (C++ workload and Windows SDK) for
-native-image, Python 3 for the metadata generators in `native/generators`, and Node.js for the MSI. The Nucleus
-Gradle plugin downloads GraalVM CE itself.
+See the [build guide](BUILDING.md) for toolchain setup and commands for Kotlin
+compilation, the native executable, and the portable ZIP. To build an MSI from
+the same toolchain, run `.\gradlew.bat -PdesktopOnly=true packageGraalvmMsi`.
 
-```powershell
-.\scriptsuild-windows.ps1                       # tests + portable zip in release.\gradlew.bat packageGraalvmMsi -PdesktopOnly=true  # the installer
-```
+The application folder is `build/compose/binaries/<version>/main/graalvm-app/PurrWave`.
+The portable ZIP is written to `release/`.
 
-The app folder is `build/compose/binaries/<version>/main/graalvm-app/KittyTune`; `KittyTune.exe` there runs
-as is. `./gradlew run` still starts a JVM: that is the development loop, not what ships.
+Platform notes for protected playback are in the [CDM sidecar guide](SOUNDCLOUD_CDM_SIDECAR.md).
 
 ## Rendering and checks
 

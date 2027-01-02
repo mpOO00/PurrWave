@@ -1,10 +1,14 @@
-# KittyTune as a GraalVM native image
+# PurrWave as a GraalVM native image
 
-KittyTune ships as a GraalVM native executable on Windows, Linux and macOS. No package carries a Java runtime.
+PurrWave uses the upstream GraalVM native build on Windows, Linux and macOS. No package carries a Java runtime.
 The windows are Nucleus/Tao windows (no AWT window, native Wayland on Linux), and the Nucleus Gradle plugin builds
 and packages the image. `./gradlew run` still starts a JVM: that is the development loop, not what ships.
 
-## Status
+For current PurrWave build commands and Windows package paths, see the
+[build guide](../docs/BUILDING.md). The platform and performance notes below
+describe the upstream baseline.
+
+## Upstream status
 
 | | Windows | Linux | macOS |
 |---|---|---|---|
@@ -206,7 +210,7 @@ Tested on CachyOS (native Wayland / Hyprland) in both JVM (`./gradlew run`) and 
 - **Verified (`macOS 15.8.3`, `x86_64` VM without Metal GPU + BlackHole 2ch CoreAudio)**:
   - Bundled structure: `Contents/MacOS/KittyTune` (`373.05 MB`), externalized FFmpeg/JavaCPP/TFLite/JNA/SQLite libraries in
     `Contents/MacOS/` with `@loader_path` rpaths, `Contents/Helpers/KittyTune-NowPlaying-Helper.app` (`minos 12.0`),
-    `CFBundleURLTypes` (`sc`, `kittytune`), ad-hoc `codesign --verify --deep --strict` valid.
+    `CFBundleURLTypes` (`sc`, `purrwave`), ad-hoc `codesign --verify --deep --strict` valid.
   - Runtime non-Metal paths verified: JavaSound CoreAudio output (`BlackHole 2ch`), FFmpeg MP3 & HTTP HLS/AAC decoding,
     `TimeStretcher`, `LiveBeatTracker`, `libkittytune_audio_dsp.dylib`, SQLite DB, `TFLite` 2.21.0 (`macosx-x86_64`),
     graceful `OnnxHelper.isNativeRuntimeAvailable()` fallback to TFLite (since `onnxruntime` 1.31.1 omits `osx-x64`),

@@ -161,14 +161,14 @@ Want to update in the app? Start on [1.9.0](https://github.com/alan7383/KittyTun
 You’ll need Git and a JDK 21 or newer to run Gradle. A native build also needs Python 3 and your platform’s C/C++ toolchain. Packaging uses Node.js. The Nucleus plugin fetches the GraalVM toolchain. [Native build guide](native/README.md)
 
 ```bash
-git clone https://github.com/alan7383/KittyTuneDesktop.git
-cd KittyTuneDesktop
+git clone https://github.com/mpOO00/PurrWave.git
+cd PurrWave
 ./gradlew createGraalvmNativeDistributable -PdesktopOnly=true
 ```
 
 On Windows, run `.\gradlew.bat createGraalvmNativeDistributable -PdesktopOnly=true`. The app lands under `build/compose/binaries/` in `main/graalvm-app`. For everyday development, `./gradlew run -PdesktopOnly=true` runs the app on the development JVM.
 
-[Windows build guide](docs/WINDOWS.md) · [Documentation index](docs/README.md) · [Report a bug](https://github.com/alan7383/KittyTuneDesktop/issues)
+[Windows build guide](docs/WINDOWS.md) · [Documentation index](docs/README.md) · [Report a PurrWave bug](https://github.com/mpOO00/PurrWave/issues)
 
 ## Credits
 
