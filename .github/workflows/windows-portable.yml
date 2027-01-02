@@ -24,6 +24,18 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
+      - name: Generate icon formats from the PurrWave master
+        shell: pwsh
+        run: |
+          ./scripts/generate-app-icons.ps1 -Master src/main/resources/icons/kittytune.png -OutputDirectory build/generated-icon-check
+          $ico = [IO.File]::ReadAllBytes("$PWD/build/generated-icon-check/purrwave.ico")
+          $icns = [IO.File]::ReadAllBytes("$PWD/build/generated-icon-check/purrwave.icns")
+          $png = [Drawing.Image]::FromFile("$PWD/build/generated-icon-check/purrwave.png")
+          try {
+            if ([BitConverter]::ToUInt16($ico, 2) -ne 1 -or [BitConverter]::ToUInt16($ico, 4) -ne 7) { throw 'Invalid ICO' }
+            if ([Text.Encoding]::ASCII.GetString($icns, 0, 4) -ne 'icns') { throw 'Invalid ICNS' }
+            if ($png.Width -ne 512 -or $png.Height -ne 512) { throw 'Invalid PNG size' }
+          } finally { $png.Dispose() }
       - name: Test and package portable Windows app
         shell: pwsh
         run: ./scripts/build-windows.ps1 -JavaHome $env:JAVA_HOME
@@ -40,17 +52,17 @@ jobs:
               $reader = [IO.StreamReader]::new($entry.Open())
               try { return $reader.ReadToEnd() } finally { $reader.Dispose() }
             }
-            $version = (Read-Entry 'KittyTune/version.txt').Trim()
+            $version = (Read-Entry 'PurrWave/version.txt').Trim()
             $expected = [regex]::Match((Get-Content build.gradle.kts -Raw), '(?m)^version = "([^"]+)"').Groups[1].Value
             if ($version -ne $expected) { throw "version.txt says $version, the build $expected" }
-            if (!$archive.GetEntry('KittyTune/KittyTune.exe')) { throw 'Missing the native KittyTune.exe' }
-            if ($archive.Entries | Where-Object { $_.FullName -like 'KittyTune/runtime/*' -or $_.FullName -like '*.jar' }) {
+            if (!$archive.GetEntry('PurrWave/PurrWave.exe')) { throw 'Missing the native PurrWave.exe' }
+            if ($archive.Entries | Where-Object { $_.FullName -like 'PurrWave/runtime/*' -or $_.FullName -like '*.jar' }) {
               throw 'The portable app still carries a Java runtime or jars'
             }
           } finally { $archive.Dispose() }
       - uses: actions/upload-artifact@v7
         with:
-          name: KittyTune-Windows-Portable
+          name: PurrWave-Windows-Portable
           path: release/*
           if-no-files-found: error
       - uses: actions/upload-artifact@v7
