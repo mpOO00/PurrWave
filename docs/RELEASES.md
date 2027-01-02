@@ -13,7 +13,7 @@
 Сгенерируйте черновик заметок через git-cliff. Для первого выпуска форка диапазон начинается с последнего коммита апстрима. Для следующих выпусков используйте последний тег PurrWave в начале диапазона.
 
 ```powershell
-git-cliff --config cliff.toml --tag v3.0.0 --output build/purrwave-changelog.md ee0d95f4..HEAD
+git-cliff --offline --config cliff.toml --tag v3.0.0 --output build/purrwave-changelog.md ee0d95f4..HEAD
 ```
 
 Перенесите значимые для пользователей изменения в [шаблон](RELEASE_NOTES_TEMPLATE.md) и запишите, какие пакеты собраны и проверены. Перед публикацией проверьте запуск собранных пакетов и приложите их к релизу форка. [Команды git-cliff](https://git-cliff.org/docs/usage/args/)
